@@ -11,6 +11,14 @@
 
 # Contents
 
+* Presentation
+* **Block 0**: Tools. Python 3, PyCharm, Github
+* **Block 1**: Introduction to object-oriented programing
+* **Block 2**: Network Service Models
+* **Block 3**: Communication Protocols Programming (TCP/HTTP)
+* **Block 4**: Web Applications Programming
+* Final Project
+
 # Teachers
 
 * [Juan González-Gómez](https://github.com/Obijuan)
