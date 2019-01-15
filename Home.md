@@ -11,8 +11,8 @@
 
 # Teachers
 
-* Juan González-Gómez. Assistant professor
-* Boni García. Assistant professor
+* [Juan González-Gómez](https://github.com/Obijuan)
+* [Boni García](https://github.com/bonigarcia)
 
 # Students 
 
