@@ -38,7 +38,7 @@ TODO
 
 # Credits
 
-* [Alvaro del Castillo](https://github.com/acs). He designed and created the original content of this subject
+* [Alvaro del Castillo](https://github.com/acs). He designed and created the original content of this subject. Thanks a lot :-)
 
 # License
 
