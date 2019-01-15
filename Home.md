@@ -11,7 +11,7 @@
 
 # Contents
 
-* Presentation
+* **Presentation**
 * **Block 0**: Tools. Python 3, PyCharm, Github
 * **Block 1**: Introduction to object-oriented programing
 * **Block 2**: Network Service Models
