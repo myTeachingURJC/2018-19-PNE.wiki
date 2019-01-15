@@ -9,4 +9,10 @@
 * **Credits**: 6
 * **Description**: The subject will train the students the different techniques for programming computerized systems in network, in the field of Biomedicine
 
- 
+# Teachers
+
+* Juan González-Gómez. Assistant professor
+* Boni García. Assistant professor
+
+# Students 
+
