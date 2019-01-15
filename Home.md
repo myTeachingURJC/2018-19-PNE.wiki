@@ -30,8 +30,9 @@ TODO
 
 # Authors
 
-* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 * [Boni García](https://github.com/bonigarcia)
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
 
