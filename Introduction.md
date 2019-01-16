@@ -2,6 +2,6 @@
 
 * **Goals**: Introduce briefly the subject
 * **Slides**: 
-  * [Preview in Github](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/presentation/Introduction.pdf)
+  * [Preview in Github](https://github.com/myTeachingURJC/2018-19-PNE/blob/master/wiki/presentation/Introduction.pdf)
   * Download file: [Introduction.pdf](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/presentation/Introduction.pdf)
 
