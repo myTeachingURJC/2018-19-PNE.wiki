@@ -4,6 +4,15 @@
 * **Time**: 2h
 * **Date**: Tuesday, Jan-22nd-2019
 
+# Contents
+
+
+# Introduction to Github
+
+(TODO)
+
+# Using the PyCharm IDE
+
 # Authors
 
 * [Boni García](https://github.com/bonigarcia)
