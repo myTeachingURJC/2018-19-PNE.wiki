@@ -18,6 +18,8 @@
 * [Using the pycharm IDE](#using-the-pycharm-ide)
 * [End of the session](#end-of-the-session)
 * [Authors](#authors)
+* [Credits](#credits)
+* []()
 
 # Introduction to Github
 
