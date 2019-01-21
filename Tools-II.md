@@ -15,6 +15,14 @@ You are supposed to have an **account in github**, created in the [previous sess
 Follow the **instructions of the teachers** for the next **activities**: 
 
 * **Create your first repo in github**. The name should be **2018-19-PNE-practices** (NOTE: It is very important that you use exactly that name)
+  * Go to your **github page** and click on the **repositories tab**
+  * Click on the **NEW button** to create the repo
+  * Introduce the name (2018-19-PNE-practices) and brief description (Ex. Repo for storing my assingments for the Programming in Network environment subject)
+  * **Check** the box that says Initialize the repository with a README
+  * Add an **opensource license**, such as GPL v3
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s02_tools/github-01.png)
+
 
 # Authors
 
