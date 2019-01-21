@@ -85,6 +85,8 @@ A complete repo can be downloaded into your **local machine** in two ways:
 
 ## Projects related to Biomedical Engineering
 
+* **Exercise 3**: Search the github repositories for finding interesting projects related to biomedicion (use the keywords biomedicine, dna, drugs...)
+
 # Using the PyCharm IDE
 
 (TODO)
