@@ -74,7 +74,7 @@ Wiki pages allow us to write the **documentation of a project**, very easily. Th
 
 ## Downloading a complete repo
 
-A complete repo can be downloaded into your local machines in two ways:
+A complete repo can be downloaded into your **local machine** in two ways:
 
 * **Direct downloading**: Going to the code tap and clicking on the green button that says: Clone or Download. Then click on Download ZIP. You will get a compress file with all the project. You only have to decompress it into your computer
 
