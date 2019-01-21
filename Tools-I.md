@@ -44,7 +44,9 @@ Spend some time **navigating** through the project
 
 All the projects are stored in **Repositories**. Github let us navigate through the projects using a webpage. Let's have a look to the [FreeCAD project](https://www.freecadweb.org/). It is a tool for designing objects in **3D**, for later printing them using a **3D printer**
 
-* **Demo 1**: A simple demo of use of Freecad: Showing the URJC keychaing 
+* **Demo 1**: A simple demo of use of Freecad: Showing the Silicon Athoms and crystals
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s01_tools/Freecad-01.png)
 
 * **Exercise 1**: Can you find the Freecad project in Github?
 
