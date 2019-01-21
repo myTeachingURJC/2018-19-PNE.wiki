@@ -52,6 +52,25 @@ Now we will learn how to **access** to the new repo from pycharm. Follow the ins
   * You introduce changes in the hello.py
   * Once you are happy withe the changes, and everything works ok, you commit and pushed that changes into the repo
 
+## Exercise 1
+
+* Add more prints to the hello.py program. Check that the program is working fine, both by executing the full program and doing it step by step
+* Send the changes to the github repo
+* Check that the changes are already there
+
+## Exercise 2
+
+* Add the print_numbers.py file into your project (It should also store into the session-2 folder)
+* Upload the file into your github repo
+* Check that the file is there
+
+## Exercise 3
+
+* Add all the pending files from the session 1: sum.py, sumN.py, fibonaccy.py and fibonacci_sum.py
+* Upload them into your github repo
+
+## Exercise 4
+
 
 
 (TODO)
