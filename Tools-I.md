@@ -102,6 +102,12 @@ This is [my github page](https://github.com/Obijuan)
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s01_tools/obijuan-github-01.png)
 
+## Exercise: Your account in github
+
+* **Exercise 2**: Create your **account** in github. Then go to **Aula Virtual** and find the forum messaged with the subject: "Your account in Github". Response with your complete name and your github user
+
+¡Welcome! ¡You are now ready to start using Github!
+
 # Using the PyCharm IDE
 
 (TODO)
