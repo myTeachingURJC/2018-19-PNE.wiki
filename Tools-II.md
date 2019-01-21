@@ -71,9 +71,26 @@ Now we will learn how to **access** to the new repo from pycharm. Follow the ins
 
 ## Exercise 4
 
+Create a program for counting the **number of bases** presented in a **DNA sequence**. The user introduces a sequence of letter representing the DNA chain: CATGTAGACTAG. Our program should calculate the total length, and the number of bases that compound the sequence. In the previous sequence, the output should be:
 
+* Introduce the sequence: CATGTAGACTAG
+* Total length: 12
+* A: 4
+* C: 2
+* T: 3
+* G: 3
 
-(TODO)
+## Exercise 5 
+
+Repeat the exercise 4, but now the sequences should be read from an external file that can have sequeces in separated lines
+
+For example, the file should be something like this:
+
+AGTACACTGGT
+ACCAGTGTACT
+ATGGCCATTGTAATGGGCCGCTGAAAGGGTGCCCGATAG
+
+The program should open the file, count the total number of bases, and the number of the different bases
 
 # Authors
 
