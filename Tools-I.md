@@ -11,7 +11,7 @@
   * [Github repos](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Tools-I#github-repos)
   * [Organizations](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Tools-I#organizations)
   * [Github wikis](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Tools-I#github-wikis)
-  * [Downloading a complete repo](downloading-a-complete-repo)
+  * [Downloading a complete repo](#downloading-a-complete-repo)
 
 (TODO)
 
