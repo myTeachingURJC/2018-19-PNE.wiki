@@ -62,6 +62,13 @@ Let's have a look at one of those repos: [FreeCAD-library](https://github.com/Fr
 
 Github can render different type of files, making it easier to find the information you are looking for. For example, if you move to this folder: [soft-drink-can.stl](https://github.com/FreeCAD/FreeCAD-library/blob/master/Generic%20objects/soft-drink-can.stl) you will the **3D model** of a **soft-drink can**. You can also download the file very easily
 
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s01_tools/Freecad-02.png)
+
+## Downloading a complete repo
+(TODO)
+
+## Github wikis
+
 (TODO)
 
 # Using the PyCharm IDE
