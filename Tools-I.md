@@ -25,7 +25,9 @@ In this **subject** we will focus on the use of **Github**
 
 ## About Github
 
-Github currently store more than **90 Millions of projects**. These projects are **Opensource** and we are granted permission for studying, using and modifying them. You can find more information in the [Octoverse page](https://octoverse.github.com/)
+Currently Github stores more than **90 Millions of projects**. These projects are **Opensource** and we are granted permission for studying, using and modifying them. You can find more information in the [Octoverse page](https://octoverse.github.com/)
+
+(TODO)
 
 # Using the PyCharm IDE
 
