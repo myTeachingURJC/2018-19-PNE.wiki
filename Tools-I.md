@@ -17,6 +17,7 @@
   * [Your account in github](#exercise-your-account-in-github)
 * [Using the pycharm IDE](#using-the-pycharm-ide)
 * [End of the session](#end-of-the-session)
+* [Authors](#authors)
 
 # Introduction to Github
 
