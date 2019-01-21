@@ -84,7 +84,9 @@ A complete repo can be downloaded into your **local machine** in two ways:
 
 ### **Exercise 2**
 
- Download the repo asociated to this documentation (2018-19-PNE). Unzip it into your computer and have a look at the contents of the folders. Congrats! You've downloaded your first project from Github!
+ Download the repo asociated to this documentation (2018-19-PNE). Unzip it into your computer and have a look at the contents of the folders
+
+**Congrats!** You've downloaded your first project from Github!
 
 ## Projects related to Biomedical Engineering
 
