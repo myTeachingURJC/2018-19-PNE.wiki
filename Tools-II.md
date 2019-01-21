@@ -20,9 +20,12 @@ Follow the **instructions of the teachers** for the next **activities**:
   * Introduce the name (2018-19-PNE-practices) and brief description (Ex. Repo for storing my assingments for the Programming in Network environment subject)
   * **Check** the box that says Initialize the repository with a README
   * Add an **opensource license**, such as GPL v3
+  * Click on the **create repository** button
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s02_tools/github-01.png)
 
+
+(TODO)
 
 # Authors
 
