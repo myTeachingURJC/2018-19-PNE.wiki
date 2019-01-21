@@ -27,6 +27,18 @@ In this **subject** we will focus on the use of **Github**
 
 Currently Github stores more than **90 Millions of projects**. These projects are **Opensource** and we are granted permission for studying, using and modifying them. You can find more information in the [Octoverse page](https://octoverse.github.com/)
 
+* **Question 1**: Which are the Top 3 OpenSource projects? Find the answer in Octoverse
+* **Question 2**: Which are the Top 3 programming languages?
+
+Let's have a look, for example, at the [tensor flow project](https://github.com/tensorflow/tensorflow). In the Github page you will find a lot of useful information about the project: How it is organized in folder, the README file, the contributors, the source code
+
+Spend some time **navigating** through the project
+
+* **Question 3**: How many contributors are there up to now?
+* **Question 4**: How many contributions? (Commits)
+* **Question 5**: When was the latest contribution? By whom?
+* **Question 6**: Can you find some python files?
+
 (TODO)
 
 # Using the PyCharm IDE
