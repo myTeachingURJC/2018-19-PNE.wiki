@@ -8,6 +8,11 @@
 
 * [Github](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Tools-II#github)
 * [Pycharm-github](#pycharm--github)
+  * [Exercise 1](#exercise-1)
+  * [Exercise 2](#exercise-2)
+  * [Exercise 3](#exercise-3)
+  * [Exercise 4](#exercise-4)
+  * [Exercise 5](#exercise-5)
 * [End of the session](#end-of-the-session)
 * [Authors](#authors)
 * [Credits](#credits)
