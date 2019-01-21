@@ -7,6 +7,7 @@
 # Contents
 
 * [Github](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Tools-II#github)
+* [Pycharm-github](#pycharm--github)
 
 TODO
 
