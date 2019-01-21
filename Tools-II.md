@@ -94,9 +94,9 @@ Repeat the exercise 4, but now the sequences should be read from an external fil
 
 For example, the file should be something like this:
 
-AGTACACTGGT
-ACCAGTGTACT
-ATGGCCATTGTAATGGGCCGCTGAAAGGGTGCCCGATAG
+AGTACACTGGT  
+ACCAGTGTACT  
+ATGGCCATTGTAATGGGCCGCTGAAAGGGTGCCCGATAG  
 
 The program should open the file, count the total number of bases, and the number of the different bases
 
