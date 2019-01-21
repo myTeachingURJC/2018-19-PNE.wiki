@@ -80,7 +80,9 @@ A complete repo can be downloaded into your **local machine** in two ways:
 
 * **Cloning a repo**: The other way is called **Clone**. It is the method we will use in the next sessions for linking our local proyect with the one located in Github
 
+* **Exercise 2**: Download the repo asociated to this documentation (2018-19-PNE). Unzip it into your computer and have a look at the contents of the folders. Congrats! You've downloaded your first project from Github!
 
+## Projects related to Biomedical Engineering
 
 # Using the PyCharm IDE
 
