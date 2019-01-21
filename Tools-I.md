@@ -9,6 +9,7 @@
 * [Introduction to Github](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Tools-I#introduction-to-github)
   * [About Github](#about-github)
   * [Github repos](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Tools-I#github-repos)
+  * [Organizations](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Tools-I#organizations)
 
 (TODO)
 
@@ -59,7 +60,7 @@ An organization is a **group of repos**. For example, the FreeCAD project shown 
 
 Let's have a look at one of those repos: [FreeCAD-library](https://github.com/FreeCAD/FreeCAD-library). It contains a lot of 3D models, contributed by people from all around the wold
 
-Github can render different type of files, making it easier to find the information you are looking for. For example, if you move to this folder: [oft-drink-can.stl](https://github.com/FreeCAD/FreeCAD-library/blob/master/Generic%20objects/soft-drink-can.stl) you will the **3D model** of a **soft-drink can**. You can also download the file very easily
+Github can render different type of files, making it easier to find the information you are looking for. For example, if you move to this folder: [soft-drink-can.stl](https://github.com/FreeCAD/FreeCAD-library/blob/master/Generic%20objects/soft-drink-can.stl) you will the **3D model** of a **soft-drink can**. You can also download the file very easily
 
 (TODO)
 
