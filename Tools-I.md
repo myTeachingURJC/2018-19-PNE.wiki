@@ -87,6 +87,20 @@ A complete repo can be downloaded into your **local machine** in two ways:
 
 * **Exercise 3**: Search the github repositories for finding interesting projects related to biomedicion (use the keywords biomedicine, dna, drugs...)
 
+* **Exercise 4**: Have a look at [this project](https://github.com/allanino/DNA)
+  * **Question 4-1**: What's this project about?
+  * **Question 4-2**: How many contributors are there?
+  * **Question 4-3**: When was the last contribution done?
+  * **Question 4-4**: Which program language is used?
+
+## Your page in github
+
+Each **developer** has its own **github page** in wich you can see the **repos**, **activity** and the **organizations** in which he/she is involved
+
+This is [my github page](https://github.com/Obijuan)
+
+
+
 # Using the PyCharm IDE
 
 (TODO)
