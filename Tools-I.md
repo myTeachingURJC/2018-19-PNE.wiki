@@ -67,10 +67,17 @@ Github can render different type of files, making it easier to find the informat
 
 ## Github wikis
 
-What you are **reading now**, this session, is located in a **wiki page** of a Github Repo. Check the top of the page. You will see that you are in the wiki tab, but there are more tabs. If you want to see the folders, go to the Code tab.
+What you are **reading now**, this session, is located in a **wiki page** of a Github Repo. Check the top of the page. You will see that you are in the **wiki tab**, but there are more tabs. If you want to see the folders, go to the **Code tab**
+
+Wiki pages allow us to write the **documentation of a project**, very easily. The pages should be written using the [Markdown format](https://guides.github.com/features/mastering-markdown/)
 
 ## Downloading a complete repo
-(TODO)
+
+A complete repo can be downloaded into your local machines in two ways:
+
+* **Direct downloading**: Going to the code tap and clicking on the green button that says: Clone or Download. Then click on Download ZIP. You will get a compress file with all the project. You only have to decompress it into your computer
+
+* **Cloning a repo**: The other way is called **Clone**. It is the method we will use in the next sessions for linking our local proyect with the one located in Github
 
 
 
