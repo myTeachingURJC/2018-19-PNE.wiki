@@ -1,4 +1,4 @@
-# Session 1: Tools
+# Session 2: Tools
 
 * **Goals**: Learn how to use Github inside pycharm
 * **Time**: 2h
