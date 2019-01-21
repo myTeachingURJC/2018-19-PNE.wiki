@@ -24,6 +24,10 @@ Follow the **instructions of the teachers** for the next **activities**:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s02_tools/github-01.png)
 
+Once created, you should see something like this:
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s02_tools/github-02.png)
+
 
 (TODO)
 
