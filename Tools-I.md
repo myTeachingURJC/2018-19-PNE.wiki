@@ -67,7 +67,7 @@ Github can render different type of files, making it easier to find the informat
 
 ## Github wikis
 
-What you are **reading now**, this session, is located in a **wiki page** of a Github Repo
+What you are **reading now**, this session, is located in a **wiki page** of a Github Repo. Check the top of the page. You will see that you are in the wiki tab, but there are more tabs. If you want to see the folders, go to the Code tab.
 
 ## Downloading a complete repo
 (TODO)
