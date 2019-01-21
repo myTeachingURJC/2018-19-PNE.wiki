@@ -117,20 +117,32 @@ For developing in python we are going to use the [PyCharm IDE](https://www.jetbr
 * **Open** the pycharm environment (Go to actividades and write pycharm. Select the Pycharm community edition (PC))
 
 * **Create** a new project: **PNE_session-1**
-* **Example 1**: Hello world (hello.py)
+* **Example 1**: Hello world (**hello.py**)
   * Execute it serveral times
   * Debug the hello world program step by step (Using the **STEP OVER** button)
-* **Example 2**: Print the numbers from 1 to 20. One number per line (print_numbers.py)
+* **Example 2**: Print the numbers from 1 to 20. One number per line (**print_numbers.py**)
   * Execute it
   * Execute it step by step (Using the **STEP OVER** button)
-* **Exercise 3**: Write a python program, using pycharm, that perform the sum of the first 100 integer numbers (1+2+3...+100). Do it from the main program (sum.py)
-* **Exercise 4**: Create a function called sum(n), which calculates the sum of the n first integers and returns the result. The main program should ask the user for the numbers to sum, and print the result (sumN.py)
+* **Exercise 3**: Write a python program, using pycharm, that perform the sum of the first 100 integer numbers (1+2+3...+100). Do it from the main program (**sum.py**)
+* **Exercise 4**: Create a function called sum(n), which calculates the sum of the n first integers and returns the result. The main program should ask the user for the numbers to sum, and print the result (**sumN.py**)
    * Execute with different values of n
    * Execute step by step
 * Learning about the **STEP INTO**: Execute step by step, but using the step INTO button
 * Execute it using a **Breakpoint** inside the sum function
-* **Exercise 5**: Write a program, called fibonacci.py, that calculates the nth term of the fibonacci series. You should implement the function fibonacci(N) and call it from the main program. The user should introduce the number of term to calculate
+* **Exercise 5**: Write a program, called fibonacci.py, that calculates the nth term of the fibonacci series. You should implement the function fibonacci(n) and call it from the main program. The user should introduce the number of term to calculate
 * **Exercise 6**: Write a program (fibonacci_sum.py) for adding all the fibonacci terms from 1 to n. It should call the previous fibonacci function. Ask the user to input the n value
+
+# END of the session
+
+At the **end of this session** you should have the following python programs:
+* hello.py
+* print_numbers.py
+* sum.py
+* sumN.py
+* fibonacci.py
+* fibonacci_sum.py
+
+Keep them. In the next session we will upload them into github
 
 # Authors
 
