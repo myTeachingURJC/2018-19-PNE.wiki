@@ -82,11 +82,13 @@ A complete repo can be downloaded into your **local machine** in two ways:
 
 * **Cloning a repo**: The other way is called **Clone**. It is the method we will use in the next sessions for linking our local proyect with the one located in Github
 
-* **Exercise 2**: Download the repo asociated to this documentation (2018-19-PNE). Unzip it into your computer and have a look at the contents of the folders. Congrats! You've downloaded your first project from Github!
+### **Exercise 2**
+
+ Download the repo asociated to this documentation (2018-19-PNE). Unzip it into your computer and have a look at the contents of the folders. Congrats! You've downloaded your first project from Github!
 
 ## Projects related to Biomedical Engineering
 
-* **Exercise 3**: Search the github repositories for finding interesting projects related to biomedicion (use the keywords biomedicine, dna, drugs...)
+* **Exercise 3**: Search the github repositories for finding interesting projects related to biomedicine (use the keywords biomedicine, dna, drugs...)
 
 * **Exercise 4**: Have a look at [this project](https://github.com/allanino/DNA)
   * **Question 4-1**: What's this project about?
@@ -104,7 +106,7 @@ This is [my github page](https://github.com/Obijuan)
 
 ## Exercise: Your account in github
 
-* **Exercise 2**: Create your **account** in github. Then go to **Aula Virtual** and find the forum messaged with the subject: "Your account in Github". Response with your complete name and your github user
+* **Exercise 4**: Create your **account** in github. Then go to **Aula Virtual** and find the forum messaged with the subject: "Your account in Github". Response with your complete name and your github user
 
 ¡Welcome! ¡You are now ready to start using Github!
 
