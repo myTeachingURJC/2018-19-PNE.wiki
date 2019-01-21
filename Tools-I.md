@@ -17,8 +17,6 @@
   * [Your account in github](#exercise-your-account-in-github)
 * [Using the pycharm IDE](#using-the-pycharm-ide)
 
-(TODO)
-
 # Introduction to Github
 
 Modern **programming projects** have thousand of lines of code and hundred of **developers** working on them. It is necessary to use **powerful tools** to manage it: [The revision control systems](https://en.wikipedia.org/wiki/Repository_(version_control)). The projects are located into a **repository**
