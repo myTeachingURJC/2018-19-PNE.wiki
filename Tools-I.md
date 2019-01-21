@@ -153,10 +153,10 @@ At the **end of this session** you should have the following python programs:
 Keep them. In the next session we will upload them into github
 
 * **You should also know the following**:
- * How to create a new project with pycharm
- * How to add new python files to a pycharm project
- * How to execute python program from pycharm
- * How to execute python programs step by step (debugging)
+  * How to create a new project with pycharm
+  * How to add new python files to a pycharm project
+  * How to execute python program from pycharm
+  * How to execute python programs step by step (debugging)
 
 # Authors
 
