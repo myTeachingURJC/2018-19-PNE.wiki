@@ -49,6 +49,17 @@ All the projects are stored in **Repositories**. Github let us navigate through 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s01_tools/Freecad-01.png)
 
 * **Exercise 1**: Can you find the Freecad project in Github?
+* **Question 7**: How many contributors are there up to now?
+* **Question 8**: When was the latest contribution? By whom?
+* **Question 9**: What programming language is used mostly?
+
+## Organizations
+
+An organization is a **group of repos**. For example, the FreeCAD project shown before, has different repositories, all of them belongs to the **FreeCAD organization**
+
+Let's have a look at one of those repos: [FreeCAD-library](https://github.com/FreeCAD/FreeCAD-library). It contains a lot of 3D models, contributed by people from all around the wold
+
+Github can render different type of files, making it easier to find the information you are looking for. For example, if you move to this folder: [oft-drink-can.stl](https://github.com/FreeCAD/FreeCAD-library/blob/master/Generic%20objects/soft-drink-can.stl) you will the **3D model** of a **soft-drink can**. You can also download the file very easily
 
 (TODO)
 
