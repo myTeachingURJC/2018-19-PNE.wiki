@@ -8,8 +8,10 @@
 
 * [Github](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Tools-II#github)
 * [Pycharm-github](#pycharm--github)
-
-TODO
+* [End of the session](#end-of-the-session)
+* [Authors](#authors)
+* [Credits](#credits)
+* [License](#license)
 
 # Github
 
@@ -92,6 +94,15 @@ ACCAGTGTACT
 ATGGCCATTGTAATGGGCCGCTGAAAGGGTGCCCGATAG
 
 The program should open the file, count the total number of bases, and the number of the different bases
+
+# End of the session
+
+What you should be able to do:
+
+* Create repos in github
+* Clone the repos and work with them in Pycharm
+* Modify the python files and upload the changes to the github repo
+* Add new python files and upload them to the github repo
 
 # Authors
 
