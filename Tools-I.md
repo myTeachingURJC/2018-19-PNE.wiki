@@ -112,11 +112,22 @@ This is [my github page](https://github.com/Obijuan)
 
 # Using the PyCharm IDE
 
-(TODO)
+For developing in python we are going to use the [PyCharm IDE](https://www.jetbrains.com/pycharm/download/?gclid=Cj0KCQiA-JXiBRCpARIsAGqF8wU4k1AvuaMc2tQ7gsbn23gdFIMNlczsnPDi-WyXa-cKkdUgxcbW7hYaAn2uEALw_wcB&gclsrc=aw.ds#section=linux) (Community edition) It is already install in the Linux machines in the 106 Lab
 
-# Stuff you should have learn
-
-(TODO)
+* Create a new project: PNE_session-1
+* Example 1: Hello world
+  * Execute it serveral times
+  * Debuging the hello world program step by step
+* Example 2: Print the numbers from 1 to 20. One number by line
+  * Execute it
+  * Execute it step by step
+* Exercise 3: Write a python program, using pycharm, that perform the sum of the first 100 integer numbers (1+2+3...+100). Do it from the main program 
+* Exercise 4: Create a function called sum(N), which calculates the sum of the N first integers and returns the result. The main program should ask the user for the numbers to sum, and print the result
+   * Execute with different values of N
+   * Execute step by step
+* Learning about the STEP INTO: Execute step by step, but using the step INTO button
+* Execute it using a Breakpoint inside the sum function
+* Exercise 5: Write a program, called fibonacci, that calculates the sun of the first N terms of the fibonacci series. You should implement the function fibonacci_sum(N) and call it from the main program. The user introduce the number of term to sum
 
 # Authors
 
