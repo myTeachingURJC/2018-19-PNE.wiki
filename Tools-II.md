@@ -30,6 +30,29 @@ Once created, you should see something like this:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s02_tools/github-02.png)
 
+**Congrats!** You have created your first repo!
+
+# Pycharm + Github
+
+Now we will learn how to **access** to the new repo from pycharm. Follow the instructions give by your teacher
+
+* Launch the pycharm environment
+* Click on the option "Check out from Version Control" and select "GIT". What we want to do is to download the new repo into our local machine, for working on it
+* We have to enter the URL of the new repo. Got to github and enter into the 2018-19-PNE-practices repo. Press the green boton (Clone or download) and copy the link you find there
+* Paste the link on the URL entry in the pycharm windows and click the blue button "Clone"
+* Select the PycharmProjects folder for storing the project
+* We add the hello world example that we created in the previous session. Using the file manager, copy the file hello.py into the session-2 folder in the 2019-19-PNE-practises project. We are using the folder session 2 for storing all the files added in this second session
+* Execute the hello world program for making sure everything is ok
+* Now is time to add this file to our repo. First we have to add it locally. Select the file and click on the add option. We've told the pycharm that the hello.py is part of our project inside the repo
+* Perform the contribution: VCS/Commit. Whenever with make a contribution, is mandatory to write a short message indicating what we have done
+* Click the button that says "Commit and push"
+* As it is the first time we are pushing commits into our repo, the pycharm will ask for the github password
+* Let's check if the hello.py file is already in github: It should be there. Contrats! You've done your first contribution to a github repo!
+* Now you are ready to continue working on the hello.py. The workflow is as follows:
+  * You introduce changes in the hello.py
+  * Once you are happy withe the changes, and everything works ok, you commit and pushed that changes into the repo
+
+
 
 (TODO)
 
