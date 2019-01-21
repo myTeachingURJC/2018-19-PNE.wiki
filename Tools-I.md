@@ -15,6 +15,7 @@
   * [Projects related to Biomedical engineering](#projects-related-to-biomedical-engineering)
   * [Your github page](#your-page-in-github)
   * [Your account in github](#exercise-your-account-in-github)
+* [Using the pycharm IDE](#using-the-pycharm-ide)
 
 (TODO)
 
