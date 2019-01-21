@@ -64,12 +64,14 @@ Github can render different type of files, making it easier to find the informat
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s01_tools/Freecad-02.png)
 
+## Github wikis
+
+What you are **reading now**, this session, is located in a **wiki page** of a Github Repo
+
 ## Downloading a complete repo
 (TODO)
 
-## Github wikis
 
-(TODO)
 
 # Using the PyCharm IDE
 
