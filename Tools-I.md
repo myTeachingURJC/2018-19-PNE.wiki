@@ -39,6 +39,14 @@ Spend some time **navigating** through the project
 * **Question 5**: When was the latest contribution? By whom?
 * **Question 6**: Can you find some python files?
 
+## Github Repos
+
+All the projects are stored in **Repositories**. Github let us navigate through the projects using a webpage. Let's have a look to the [FreeCAD project](https://www.freecadweb.org/). It is a tool for designing objects in **3D**, for later printing them using a **3D printer**
+
+* **Demo 1**: A simple demo of use of Freecad: Showing the URJC keychaing 
+
+* **Exercise 1**: Can you find the Freecad project in Github?
+
 (TODO)
 
 # Using the PyCharm IDE
