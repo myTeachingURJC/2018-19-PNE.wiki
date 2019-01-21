@@ -100,7 +100,7 @@ Each **developer** has its own **github page** in wich you can see the **repos**
 
 This is [my github page](https://github.com/Obijuan)
 
-
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s01_tools/obijuan-github-01.png)
 
 # Using the PyCharm IDE
 
