@@ -19,7 +19,7 @@
 * [End of the session](#end-of-the-session)
 * [Authors](#authors)
 * [Credits](#credits)
-* []()
+* [License](#license)
 
 # Introduction to Github
 
