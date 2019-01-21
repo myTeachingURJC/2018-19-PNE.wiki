@@ -116,11 +116,11 @@ For developing in python we are going to use the [PyCharm IDE](https://www.jetbr
 
 * **Open** the pycharm environment (Go to actividades and write pycharm. Select the Pycharm community edition (PC))
 
-* Create a new project: PNE_session-1
-* Example 1: Hello world
+* **Create** a new project: **PNE_session-1**
+* **Example 1**: Hello world (hello.py)
   * Execute it serveral times
-  * Debuging the hello world program step by step
-* Example 2: Print the numbers from 1 to 20. One number by line
+  * Debug the hello world program step by step (Using the **STEP OVER** button)
+* **Example 2**: Print the numbers from 1 to 20. One number per line (numbers.py)
   * Execute it
   * Execute it step by step (Using the **STEP OVER** button)
 * Exercise 3: Write a python program, using pycharm, that perform the sum of the first 100 integer numbers (1+2+3...+100). Do it from the main program 
