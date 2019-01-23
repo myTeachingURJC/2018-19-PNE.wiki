@@ -109,9 +109,9 @@ What you should be able to do:
 * Modify the python files and upload the changes to the github repo
 * Add new python files and upload them to the github repo
 
-# Nerds stuff
+# News
 
-* [Towards Low Cost Biomedical imaging](https://hackaday.com/2019/01/07/towards-low-cost-biomedical-imaging/)
+* Have a look a this article, from Jan-7th-2019: [Towards Low Cost Biomedical imaging](https://hackaday.com/2019/01/07/towards-low-cost-biomedical-imaging/)
 
 # Authors
 
