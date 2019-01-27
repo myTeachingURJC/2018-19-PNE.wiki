@@ -8,4 +8,12 @@
 
 TODO
 
+# Practice 0
+
+During the previous sesions (1 and 2) we learn how to use **github** and **pycharm**. We were pricticing with simple **python programs**. During the next two sessions (3 and 4) you will have time to **finish the exercises** in the Laboratory and to organize your files
+
+## 2018-19-PNE github repository
+
+
+
 # 
