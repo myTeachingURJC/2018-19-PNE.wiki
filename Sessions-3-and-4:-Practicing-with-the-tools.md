@@ -16,8 +16,8 @@ During the previous sesions (1 and 2) we learn how to use **github** and **pycha
 
 * session2/*.py
 * P0
-  * hello.py
-  * 
+  * **hello.py**:  Hello world example. Just print some strings
+  * **print_numbers.py**. Printing the numbers from 1 to 20, one number per line
 
 
 # 
