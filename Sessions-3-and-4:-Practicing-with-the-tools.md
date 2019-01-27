@@ -14,6 +14,10 @@ During the previous sesions (1 and 2) we learn how to use **github** and **pycha
 
 ## 2018-19-PNE github repository
 
+* session2/*.py
+* P0
+  * hello.py
+  * 
 
 
 # 
