@@ -22,6 +22,8 @@ During the previous sesions (1 and 2) we learn how to use **github** and **pycha
   * **sum_n.py**. Adding the numbers from 1 to n, where n is a parameter defined in the code. It should be implemented by calling a function that perform the addition of the n first integers numbers (1+2+3+...+n)
   * **fibonacci.py**. It prints the first n terms of the fibonacci series. The n parameter is a constant inside de code
   * **fibonacci_sum.py**. Adding the fibonacci terms from 1 to n. The n parameter should be enter by the user
+  * **dna_count.py**. Count the number of bases in a DNA sequence. The sequence is input by the user
+  * **dna_count_file.py**. The same as dna_count, but the sequence is read from the dna.txt file
 
 
 
