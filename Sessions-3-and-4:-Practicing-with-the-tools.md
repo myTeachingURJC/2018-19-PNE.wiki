@@ -19,5 +19,7 @@ During the previous sesions (1 and 2) we learn how to use **github** and **pycha
   * **hello.py**:  Hello world example. Just print some strings
   * **print_numbers.py**. Printing the numbers from 1 to 20, one number per line
   * **sum_100.py**. Adding the numbers from 1 to 100 and printing the result
+  * **sum_n.py**. Adding the numbers from 1 to n, where n is a parameter defined in the code. It should be implemented by calling a function that perform the addition of the n first integers numbers (1+2+3+...+n)
+
 
 # 
