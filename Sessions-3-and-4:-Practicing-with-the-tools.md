@@ -12,6 +12,7 @@
 * [Introduction to the ensemble web database](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Sessions-3-and-4:-Practicing-with-the-tools#introduction-to-the-ensemble-web-database)
   * [Formats](#formats)
   * [Activities](#activities)
+* [Practico 0 extra](#practice-0-extra-extra)
 
 # Practice 0
 
@@ -80,7 +81,7 @@ Just to **get familiar** with the **Ensembl web page**, Let's play a little bit:
 * Go to your computer local file manager and open the file 
 * Congrats! You've downloaded your fist gene sequence! :-)
 
-# Practice 0-Extra (Extra)
+# Practice 0-extra (Optional)
 
 If you **have finished the practice 0**, and you want to learn more, we are proposing you these two **extra exercises** that are **optional**
 
