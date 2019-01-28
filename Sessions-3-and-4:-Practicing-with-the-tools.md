@@ -12,7 +12,7 @@
 * [Introduction to the ensemble web database](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Sessions-3-and-4:-Practicing-with-the-tools#introduction-to-the-ensemble-web-database)
   * [Formats](#formats)
   * [Activities](#activities)
-* [Practico 0 extra](#practice-0-extra-extra)
+* [Practico 0 extra (Optional)](#practice-0-extra-optional)
 
 # Practice 0
 
