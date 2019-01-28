@@ -42,7 +42,7 @@ Inside the **P0 folder** you should have the files of the **Practice 0**
 
 # Introduction to the Ensemble web database
 
-[ensembl.org](http://www.ensembl.org/index.html) is one of several well known **genome browsers** for the retrieval of **genomic information**. It can be directly used from the **web page**. But, It can also be used by accessing directly to its **databases** by means of an [Rest API](https://github.com/Ensembl/ensembl-rest/wiki)
+[ensembl.org](http://www.ensembl.org/index.html) is one of several well known **genome browsers** for the retrieval of **genomic information**. It can be directly used from the **web page**. But, It can also be used by accessing directly to its **databases** by means of a [Rest API](https://github.com/Ensembl/ensembl-rest/wiki)
 
 
 
