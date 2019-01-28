@@ -44,6 +44,6 @@ Inside the **P0 folder** you should have the files of the **Practice 0**
 
 [ensembl.org](http://www.ensembl.org/index.html) is one of several well known **genome browsers** for the retrieval of **genomic information**. It can be directly used from the **web page**. But, It can also be used by accessing directly to its **databases** by means of a [Rest API](https://github.com/Ensembl/ensembl-rest/wiki)
 
-
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s03-s04_tools/p0-03.png)
 
 
