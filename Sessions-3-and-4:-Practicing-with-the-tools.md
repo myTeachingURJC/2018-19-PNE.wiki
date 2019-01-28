@@ -66,10 +66,36 @@ As Engineers we should **understand that formats**, and to be able to **create p
 
 ## Activities
 
-Just to **get familiar** with the Ensembl web page, Let's play a little bit:
+Just to **get familiar** with the **Ensembl web page**, Let's play a little bit:
 
-* ddd
+* Enter into the [ensembl.org](http://www.ensembl.org/index.html) web page and have a look (5 minutes)
+* Go to the [Chromosome](https://en.wikipedia.org/wiki/Chromosome) page in wikipedia. Find the link to the human chromosome 10 and enter into its page
+* Have a look to the right. can you find the link of the Chromosome 10 in Ensamb? Enter into it and play (5 minutos)
+* From the chromosome 10 Wikipedia page: find the FRAT1 gene. Enter into the page
+* FRAT1 page: Can you find the link to the Ensambl database? Enter into it
+* Let's download the data of the FRAT1 gene. Click on the Export data (on the left)
+* Then click on next. Select the text format (for example)
+* You will see the FRAT1 gene in FASTA format in the browser
+* LEt's save that information into a file. Go back and right click on the text link. Click on **save link as**. Save the file as FRAT1.txt
+* Go to your computer local file manager and open the file 
+* Congrats! You've downloaded your fist gene sequence! :-)
 
 # Practice 0-Extra (Extra)
+
+If you **have finished the practice 0**, and you want to learn more, we are proposing you these two **extra exercises** that are **optional**
+
+* You should store them in **your repository**, inside the **P0-extra** folder (at the same level than the P0 folder)
+
+## Extra exercise 1
+
+* **Download** the file corresponding to the **CPLX2 gene** located in the **human chromosome number 5** (name it as CPLX2.txt)
+* Make a python program (CPLX2_print.py) that opens that file and **print all the data contained** in it
+* Add the two files **CPLX2.txt** and **CPLX2_print.py** to your github repo, in the **P0-extra** folder
+
+## Extra exercise 2
+
+* Create a **python program** that opens the **CPLX2.txt** file and **count the number of bases**: A,C,T and G. You should **ignore the lines** that start with the **">" character** (these lines contain information about the sequence, but they are not part of the gene). Name the program as CPLX2_count.py
+* Upload the program into your github account, in the P0-extra folder
+
 
 
