@@ -46,7 +46,10 @@ Inside the **P0 folder** you should have the files of the **Practice 0**
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s03-s04_tools/p0-03.png)
 
-As **BIO-specialists**, you should be able to use the databases and understand the underlying concepts: genome, DNA, bases... And as **BIO-engineers**, you should understand the **technology behind these databases**: the networks, the **internet architecture**, the **protocols**, the **formats**... and how to create **applications** that can access this databases. This is what this subject: the **Programming in Network Environments**, is about
+As **BIO-specialists**, you should be able to use the databases and understand the underlying concepts: genome, DNA, bases and so on. Concepts that computer scientists and Electronic Engineers are not familiar with
+
+As **Engineers**, you should understand the **technology behind these databases**: the networks, the **internet architecture**, the **protocols**, the **formats**... and how to create **applications** that can access this databases. This is what this subject: the **Programming in Network Environments**, is about
+
 
 
 
