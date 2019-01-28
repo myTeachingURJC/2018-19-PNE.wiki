@@ -31,4 +31,6 @@ During the previous sesions (1 and 2) we learn how to use **github** and **pycha
 | **dna_count.py** | Count the number of bases in a DNA sequence. The sequence is input by the user |
 | **dna_count_file.py** | The same as dna_count, but the sequence is read from the dna.txt file |
 
+This is how your **github 2018-19-PNE repo** should look like:
 
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s03-s04_tools/p0-01.png)
