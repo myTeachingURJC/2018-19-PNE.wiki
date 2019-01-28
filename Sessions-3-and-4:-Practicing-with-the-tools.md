@@ -37,4 +37,5 @@ This is how your **github 2018-19-PNE repo** should look like:
 
 Inside the **P0 folder** you should have the files of the Practice 0
 
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s03-s04_tools/p0-02.png)
 
