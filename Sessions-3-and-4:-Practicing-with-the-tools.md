@@ -98,5 +98,24 @@ If you **have finished the practice 0**, and you want to learn more, we are prop
 * Create a **python program** that opens the **CPLX2.txt** file and **count the number of bases**: A,C,T and G. You should **ignore the lines** that start with the **">" character** (these lines contain information about the sequence, but they are not part of the gene). Name the program as CPLX2_count.py
 * Upload the program into your github account, in the P0-extra folder
 
+# Authors
 
+* [Boni García](https://github.com/bonigarcia)
+
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
+# Credits
+
+* [Alvaro del Castillo](https://github.com/acs). He designed and created the original content of this subject. Thanks a lot :-)
+
+# License
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
+
+# Links
+
+* [Universidad Rey Juan Carlos de Madrid](https://www.urjc.es/)
+* [Escuela Técnica Superior de Ingeniería de Telecomunicaciones (URJC)](https://www.urjc.es/universidad/facultades/escuela-tecnica-superior-de-ingenieria-de-las-telecomunicaciones/content/etsit-escuela-tecnica-superior-de-ingenieria-de-telecomunicacion)
 
