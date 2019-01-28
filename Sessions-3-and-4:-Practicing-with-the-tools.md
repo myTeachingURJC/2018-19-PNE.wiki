@@ -13,6 +13,10 @@
   * [Formats](#formats)
   * [Activities](#activities)
 * [Practico 0 extra (Optional)](#practice-0-extra-optional)
+* [Authors](#authors)
+* [Credits](#credits)
+* [License](#license)
+
 
 # Practice 0
 
