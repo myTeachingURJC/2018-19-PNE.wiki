@@ -11,7 +11,7 @@
 * [Practice 0](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Sessions-3-and-4:-Practicing-with-the-tools#practice-0)
 * [Introduction to the ensemble web database](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Sessions-3-and-4:-Practicing-with-the-tools#introduction-to-the-ensemble-web-database)
   * [Formats](#formats)
-  * []()
+  * [Activities](#activities)
 
 # Practice 0
 
