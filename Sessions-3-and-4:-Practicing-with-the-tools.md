@@ -1,6 +1,8 @@
 # Sessions 3 and 4. Week 2: Tools
 
-* **Goals**: Pricticing with github and pycharm
+* **Goals**: 
+  * Brief introduction to the [Ensembl](http://www.ensembl.org/index.html) gnome browser
+  * Pricticing with github and pycharm
 * **Time**: 4h
 * **Dates**: Week 2: Tuesday, Jan-29th. Wednesday, Jan-30th
 
@@ -12,20 +14,21 @@ TODO
 
 During the previous sesions (1 and 2) we learn how to use **github** and **pycharm**. We were pricticing with simple **python programs**. During the next two sessions (3 and 4) you will have time to **finish the exercises** in the Laboratory and to organize your files
 
-## 2018-19-PNE github repository
+* **Goals**:
+  * Finish the exercises proposed in sessions 1 and 2
+  * You should **place all the files** in the **P0** folder in your **2018-19-PNE-practices** github repository
 
-* session2/*.py
-* P0
-  * **hello.py**:  Hello world example. Just print some strings
-  * **print_numbers.py**. Printing the numbers from 1 to 20, one number per line
-  * **sum_100.py**. Adding the numbers from 1 to 100 and printing the result
-  * **sum_n.py**. Adding the numbers from 1 to n, where n is a parameter defined in the code. It should be implemented by calling a function that perform the addition of the n first integers numbers (1+2+3+...+n)
-  * **fibonacci.py**. It prints the first n terms of the fibonacci series. The n parameter is a constant inside de code
-  * **fibonacci_sum.py**. Adding the fibonacci terms from 1 to n. The n parameter should be enter by the user
-  * **dna_count.py**. Count the number of bases in a DNA sequence. The sequence is input by the user
-  * **dna_count_file.py**. The same as dna_count, but the sequence is read from the dna.txt file
+* Recap of files you should have in your **P0 Folder**
+
+| Python script name | Description |
+|--------------------|-------------|
+| **hello.py** | Hello world example. Just print some strings |
+| **print_numbers.py** | Printing the numbers from 1 to 20, one number per line |
+| **sum_100.py**  | Adding the numbers from 1 to 100 and printing the result |
+| **sum_n.py** | Adding the numbers from 1 to n, where n is a parameter defined in the code. It should be implemented by calling a function that perform the addition of the n first integers numbers (1+2+3+...+n) |
+| **fibonacci.py** | It prints the first n terms of the fibonacci series. The n parameter is a constant inside de code |
+| **fibonacci_sum.py** | Adding the fibonacci terms from 1 to n. The n parameter should be enter by the user |
+| **dna_count.py** | Count the number of bases in a DNA sequence. The sequence is input by the user |
+| **dna_count_file.py** | The same as dna_count, but the sequence is read from the dna.txt file |
 
 
-
-
-# 
