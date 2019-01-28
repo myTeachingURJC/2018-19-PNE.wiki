@@ -52,7 +52,22 @@ As **BIO-specialists**, you should be able to use the databases and understand t
 
 As **Engineers**, you should understand the **technology behind these databases**: the networks, the **internet architecture**, the **protocols**, the **formats**... and how to create **applications** that can access this databases. This is what this subject: the **Programming in Network Environments**, is about
 
+## Formats
 
+The information located in the databases is available in **different formats**. The most important are:
 
+* [FASTA](https://en.wikipedia.org/wiki/FASTA_format): for representing either nucleotide sequences or peptide sequences. This is a format used in Bioinformatics applications
+* [JSON](https://en.wikipedia.org/wiki/JSON): Generic format for representing any data object
+* [XML](https://en.wikipedia.org/wiki/XML): is a markup language that defines a set of rules for encoding documents in a format that is both human-readable and machine-readable
+
+As Engineers we should **understand that formats**, and to be able to **create programs** for **reading** data in those formats, and to **write** information with them
+
+## Activities
+
+Just to **get familiar** with the Ensembl web page, Let's play a little bit:
+
+* ddd
+
+# (Optional) Practice 0-Extra
 
 
