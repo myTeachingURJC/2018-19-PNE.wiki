@@ -1,7 +1,7 @@
 # Sessions 3 and 4. Week 2: Tools
 
 * **Goals**: 
-  * Brief introduction to the [Ensembl](http://www.ensembl.org/index.html) gnome browser
+  * Brief introduction to the [Ensembl](http://www.ensembl.org/index.html) genome browser
   * Pricticing with github and pycharm
 * **Time**: 4h
 * **Dates**: Week 2: Tuesday, Jan-29th. Wednesday, Jan-30th
