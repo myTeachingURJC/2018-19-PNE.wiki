@@ -70,6 +70,6 @@ Just to **get familiar** with the Ensembl web page, Let's play a little bit:
 
 * ddd
 
-# (Optional) Practice 0-Extra
+# Practice 0-Extra (Extra)
 
 
