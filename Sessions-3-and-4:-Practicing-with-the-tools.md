@@ -34,3 +34,7 @@ During the previous sesions (1 and 2) we learn how to use **github** and **pycha
 This is how your **github 2018-19-PNE repo** should look like:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s03-s04_tools/p0-01.png)
+
+Inside the **P0 folder** you should have the files of the Practice 0
+
+
