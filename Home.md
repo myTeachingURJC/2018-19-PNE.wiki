@@ -38,10 +38,12 @@
 * [Amanda Roman Roman](https://github.com/aromanroman) (Wrong repo name)
 * [Eloy Pérez Gómez](https://github.com/epgomez)
 * [Luis Enrique Peñalver Prieto](https://github.com/luisen4)
+* [Sejin Yi Yoo](https://github.com/sejinwls)
 -----
 
 
-* [](https://github.com/)
+
+
 * [](https://github.com/)
 * [](https://github.com/)
 * [](https://github.com/)
