@@ -53,7 +53,15 @@
 * [Milei Solbes Kitagaki](https://github.com/msolbes)
 * [Irene Acevedo Gallego](https://github.com/ireneacevedo)
 * [Lucia Schmidt Santiago](https://github.com/schmidtlucia)
+* [Blanca Delgado Bonet](https://github.com/BlancaDelgado)
+* [Maria Eugenia Carrillo](https://github.com/marucg)
+* [Claudia Helena Pérez García](https://github.com/clauhp)
+* [Paula Arias Martínez](https://github.com/paularimart)
+* [Verónica López González](https://github.com/veronicalg)
 -----   
+ 
+     
+
 
 * [](https://github.com/)
 * [](https://github.com/)
@@ -75,27 +83,7 @@
 * [](https://github.com/)
 * [](https://github.com/)
 * [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)   
+
 
 TODO
 
