@@ -39,16 +39,17 @@
 * [Eloy Pérez Gómez](https://github.com/epgomez)
 * [Luis Enrique Peñalver Prieto](https://github.com/luisen4)
 * [Sejin Yi Yoo](https://github.com/sejinwls)
+* [Antonio Manuel Ramirez Marquez](https://github.com/RealARamirez)
+* [Paula Canora Rhodes](https://github.com/canorapaula)
+* [Claudia Ramos](https://github.com/claudiar00)
+* [Juan Basilio de la Torre Mosquera](https://github.com/baasi)
+* [Ana Guil](https://github.com/anaguil)
+* [Blanca Rodríguez González](https://github.com/brodgon)
+* [Andrea Matamoros Alonso](https://github.com/amapy)
 -----
+ 
 
 
-
-
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
 * [](https://github.com/)
 * [](https://github.com/)
 * [](https://github.com/)
