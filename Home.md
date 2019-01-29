@@ -34,14 +34,13 @@
 * [Dafne Lozano Paredes](https://github.com/dafnelp)
 * [Marta Ojeda Velázquez](https://github.com/martaojeda) (No repo created yet)
 * [Robert Inigo Kusina](https://github.com/RobertKusina) (No repo created yet)
+* [Aldo Ojeda](https://github.com/Aldo512) (No repo created yet)
+* [Amanda Roman Roman](https://github.com/aromanroman) (Wrong repo name)
+* [Eloy Pérez Gómez](https://github.com/epgomez)
+* [Luis Enrique Peñalver Prieto](https://github.com/luisen4)
 -----
 
-   
 
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
 * [](https://github.com/)
 * [](https://github.com/)
 * [](https://github.com/)
