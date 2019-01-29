@@ -32,9 +32,10 @@
 * [Angele Carole Biloah Ntsama](https://github.com/angelecarole)
 * [Paula Garcia Ramos](https://github.com/paugarciar)    
 * [Dafne Lozano Paredes](https://github.com/dafnelp)
-* [Marta Ojeda Velázquez](https://github.com/martaojeda) (Ningún repo todavía)
+* [Marta Ojeda Velázquez](https://github.com/martaojeda) (No repo created yet)
+* [Robert Inigo Kusina](https://github.com/RobertKusina) (No repo created yet)
 -----
- 
+
    
 
 * [](https://github.com/)
