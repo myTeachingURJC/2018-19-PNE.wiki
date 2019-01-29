@@ -46,13 +46,13 @@
 * [Ana Guil](https://github.com/anaguil)
 * [Blanca Rodríguez González](https://github.com/brodgon)
 * [Andrea Matamoros Alonso](https://github.com/amapy)
+* [Sara Valiente Jaén](https://github.com/saravalij)
+* [Alba Ruiz Vinuesa](https://github.com/albaruvi)
+* [Pablo Martínez](https://github.com/paabblo) (No repo created yet)
 -----
- 
+    
 
 
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
 * [](https://github.com/)
 * [](https://github.com/)
 * [](https://github.com/)
