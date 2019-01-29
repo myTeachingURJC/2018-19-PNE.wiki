@@ -49,14 +49,12 @@
 * [Sara Valiente Jaén](https://github.com/saravalij)
 * [Alba Ruiz Vinuesa](https://github.com/albaruvi)
 * [Pablo Martínez](https://github.com/paabblo) (No repo created yet)
------
-    
+* [Alba Gomez](https://github.com/albagomezz)
+* [Milei Solbes Kitagaki](https://github.com/msolbes)
+* [Irene Acevedo Gallego](https://github.com/ireneacevedo)
+* [Lucia Schmidt Santiago](https://github.com/schmidtlucia)
+-----   
 
-
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
 * [](https://github.com/)
 * [](https://github.com/)
 * [](https://github.com/)
