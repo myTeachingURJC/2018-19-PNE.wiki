@@ -70,21 +70,14 @@
 * [Eduardo Martínez Mariño](https://github.com/edumarmar)
 * [Hugo Alcalde](https://github.com/hugoalcalde)
 * [Natalia Trigueros Alegre](https://github.com/nattrigueros) 
------   
- 
-
-
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-* [](https://github.com/)
-
-
-TODO
+* [Esther Enríquez Díaz](https://github.com/estherenrdi)
+* [Alberto Caballero Vinuesa](https://github.com/albertocv24)
+* [David Castro Pérez](https://github.com/Castro99)
+* [Ramón Sánchez Quijada](https://github.com/ramonsq)
+* [Marta Martín](https://github.com/martamartiin)
+* [Carlos Alcoba Nuñez](https://github.com/calcoba)
+* [Gema Benito Baz](https://github.com/gemabbaz)
+* [Adrian Espinosa Gomez](https://github.com/Adriespi) 
 
 # Authors
 
