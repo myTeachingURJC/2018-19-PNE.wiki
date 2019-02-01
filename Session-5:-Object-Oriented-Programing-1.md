@@ -12,6 +12,21 @@
 * [Credits](#credits)
 * [License](#license)
 
+# Introduction
+
+All the python programs that you have developed so far use the **classical paradigm** of the [procedural programming](https://en.wikipedia.org/wiki/Procedural_programming). The main idea is to use **functions** that can be called at any point during the program's execution
+
+The problem you have to solve is divided into smaller parts, implemented  using **functions**, **data structures** and **variables** 
+
+On the contrary, the [object oriented paradigm](https://en.wikipedia.org/wiki/Object-oriented_programming) tries to model the problems by means of defining **objects** that interact between them. Each object has **attributes** and **methods**. The main advantages are the **encapsulation** and the **reusability** of the code
+
+# Working with sequences
+
+For **learning** the main concepts we will focused on **examples** for working with **nucleotides sequences**. In practice 0 some exercises were proposed
+
+First, we will study some examples using **procedural programing**. Then we will implement them using the **object oriented paradigm**
+
+
 # Draft
 
 * [acs](https://github.com/acs/python-red/blob/master/Classes-en.ipynb)
