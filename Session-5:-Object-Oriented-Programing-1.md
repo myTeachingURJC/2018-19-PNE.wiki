@@ -32,6 +32,8 @@ For **modeling a sequence** we use strings with the characters A, C, T and G, co
 
 ## Example 1: counting bases
 
+ex-1.py (example)
+
 
 
 # Draft
