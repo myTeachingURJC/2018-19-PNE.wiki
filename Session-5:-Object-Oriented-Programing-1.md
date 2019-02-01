@@ -26,6 +26,11 @@ For **learning** the main concepts we will focused on **examples** for working w
 
 First, we will study some examples using **procedural programing**. Then we will implement them using the **object oriented paradigm**
 
+For **modeling a sequence** we use strings with the characters A, C, T and G, corresponding to the four bases. Then we define functions for doing the job
+
+## Example 1: counting bases
+
+
 
 # Draft
 
