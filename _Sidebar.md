@@ -6,3 +6,6 @@
 
 ### Week 2: Practice 0
 [S3-S4: Tools III](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Sessions-3-and-4:-Practicing-with-the-tools)
+
+### Week 3: Practice 1
+[S5: OOP-1](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-5:-Object-Oriented-Programing-1)
