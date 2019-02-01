@@ -7,6 +7,7 @@
 # Contents
 
 * [Introduction](#introduction)
+* [Working with sequences](#working-with-sequences)
 (TODO)
 
 * [Authors](#authors)
