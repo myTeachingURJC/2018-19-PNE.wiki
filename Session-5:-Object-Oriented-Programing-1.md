@@ -4,7 +4,7 @@
 * **Duration**: 2h
 * **Date**: Week 2: Tuesday, Feb-5th-2019
 
-# Contents
+## Contents
 
 * [Introduction](#introduction)
 * [Working with sequences](#working-with-sequences)
@@ -14,7 +14,7 @@
 * [Credits](#credits)
 * [License](#license)
 
-# Introduction
+## Introduction
 
 All the python programs that you have developed so far use the **classical paradigm** of the [procedural programming](https://en.wikipedia.org/wiki/Procedural_programming). The main idea is to use **functions** that can be called at any point during the program's execution
 
@@ -22,7 +22,7 @@ The problem you have to solve is divided into smaller parts, implemented  using 
 
 On the contrary, the [object oriented paradigm](https://en.wikipedia.org/wiki/Object-oriented_programming) tries to model the problems by means of defining **objects** that interact between them. Each object has **attributes** and **methods**. The main advantages are the **encapsulation** and the **reusability** of the code
 
-# Working with sequences
+## Working with sequences
 
 For **learning** the main concepts we will focused on **examples** for working with **nucleotides sequences**. In practice 0 some exercises were proposed
 
