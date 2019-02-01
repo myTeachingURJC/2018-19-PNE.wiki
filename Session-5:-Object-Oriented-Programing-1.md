@@ -16,6 +16,7 @@
 
 * [acs](https://github.com/acs/python-red/blob/master/Classes-en.ipynb)
 * [Gregorio](https://github.com/gregoriorobles/ptavi-p2)
+* [Awesome python](https://github.com/vinta/awesome-python)
 
 # Authors
 
