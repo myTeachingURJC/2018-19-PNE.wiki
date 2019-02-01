@@ -8,6 +8,7 @@
 
 * [Introduction](#introduction)
 * [Working with sequences](#working-with-sequences)
+  * [Example 1: Counting bases](#example-1-counting-bases)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
