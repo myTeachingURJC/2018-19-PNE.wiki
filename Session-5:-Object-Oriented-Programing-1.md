@@ -8,8 +8,7 @@
 
 * [Introduction](#introduction)
 * [Working with sequences](#working-with-sequences)
-(TODO)
-
+* (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
 * [License](#license)
