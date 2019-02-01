@@ -32,6 +32,8 @@ For **modeling a sequence** we use strings with the characters A, C, T and G, co
 
 ## Example 1: counting bases
 
+Imagine we want to count the A bases in a sequence, and get the percentage of them over the total number of bases. We model the sequence as a **string**, we create a **function** for counting As and calculate the percentage:
+
 ```python
 def count_a(seq):
     """Counting the number of As in the string"""
@@ -57,8 +59,11 @@ print("This sequence is {} bases in length".format(tl))
 print("The percentages of As is {}%".format(round(100.0 * na/tl, 1)))
 ```
 
+There are funcions on one hand, and variables in the other. They are not related. Are completely independent. Is there a better way to organize it?. Maybe it will be better if we could work with the sequences as objects
 
+(example)
 
+## Modelling the sequences with ob
 
 # Draft
 
