@@ -4,6 +4,7 @@
   * Practicing with pycharm: create folders, adding files, running, debugging. We already know how to do it, but we need to practice it more
   * Practicing with github: Adding new files to the project, commintting and pushing the changes into our github account
   * Present some concepts of the object oriented paradigm, by doing: Classes, objects, methods, inheritance...
+  * Learn how to separate programs into different files
 * **Duration**: 2h
 * **Date**: Week 2: Tuesday, Feb-5th-2019
 
