@@ -13,6 +13,7 @@
 * [Working with sequences](#working-with-sequences)
   * [Example 1: Counting bases](#example-1-counting-bases)
   * [Activity 1: running the example 1](#activity-1-running-the-example-1)
+  * [Activity 2: Debuggind the example 2](#activity-2-debugging-the-example-1)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
