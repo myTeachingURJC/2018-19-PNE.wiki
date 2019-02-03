@@ -213,14 +213,48 @@ It is better to think of a sequence as an **object** with some attributes (like 
 
 ### Examples of use
 
-Image that we have already defined an **object** called **Seq** (we still do not know how to do it), that represent a sequence of bases. Here there are some examples of how these objects can be used:
+Image that we have already defined an **object** called **Seq** (we still do not know how to do it), that represent a **sequence of bases**. Here there are some examples of how these objects can be used:
 
-```
+```python
 # Create an new sequence and store it in the s1 object
 s1 = Seq("AGTACACTGGT")
+
+# Create another sequence and store it in the s2 object
+s2 = Seq("CGTAAC")
 ```
 
+Now we can **ask directly** the objects for some information, like their lengths:
 
+```python
+# Get the sequence length (by asking the object)
+l1 = s1.len()   # Hey object 1! give me your length!
+l2 = s2.len()   # Hey object 2! give me your length!
+
+# Print the results
+print("Total lenght of sequence 1: {}".format(l1))
+print("Total length of sequence 2: {}".format(l2))
+```
+
+We can also **print** the object itself. In this case the sequence of bases is printed:
+
+```python
+print("The sequence 1 is: {}".format(s1))
+print("The sequence 2 is: {}".format(s2))
+```
+
+Or we can create **new sequences** from them:
+
+```python
+# Calculate the complement sequence of s1
+s3 = s1.complement()
+print("Sequence 1: {}".format(s1))
+print("  Complement sequence: {}".format(s3))
+```
+With the **object oriented approach**, some problems are a way much easier to **model** than using the procedural approach. Let's learn how can be create and define our own objects
+
+### The Classes
+
+(TODO)
 
 # Draft
 
