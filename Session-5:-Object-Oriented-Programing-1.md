@@ -24,7 +24,7 @@ On the contrary, the [object oriented paradigm](https://en.wikipedia.org/wiki/Ob
 
 ## Working with sequences
 
-For **learning** the main concepts we will focused on **examples** for working with **nucleotides sequences**. In practice 0 some exercises were proposed
+For **learning** the main concepts we will focus on **examples** for working with **nucleotides sequences**. In practice 0 some exercises were proposed about this topic
 
 First, we will study some examples using **procedural programing**. Then we will implement them using the **object oriented paradigm**
 
