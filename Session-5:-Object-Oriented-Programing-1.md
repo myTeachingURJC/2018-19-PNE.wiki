@@ -91,6 +91,18 @@ The percentages of As is 27.3%
 
 ## Activity 3: Debugging the count_a() function
 
+Notice that during the previous step by step execution of the example 1, we did not step into the **count_a()** function to see how it works. When we use the **step over** option, the debugger did not enter into the functions, but rather execute them and show the results
+
+* Use the same breakpoint than in the activity 3
+* Start debugging the code. Use the Step over option to execute step by step (like before)
+* When the line "na = count_a(s)" is highlighted stop. We want to step into it to see how it works. Click on the **step into** icon (or press the F7 key)
+* The debugger will enter into the count_a() functions and the first line will be highlighted
+* Check how a new variable appear: result. It will count the number of the As detected. Initially it is set to 0
+* Use the Step over icon to execute step by step. 
+* The b variable contains the current base of the sequence, to be analyzed
+* Continue debugging. Before Stepping over, **try to determine what the program will do**, based on the current value of the variables. And then check it by **stepping over it**
+* Once the return instruction is executed on the **count_a()** function, the program will continue its execution on the same line were the function was invoked
+* Continue the step by step execution until the program is finished
 
 
 (TODO)
