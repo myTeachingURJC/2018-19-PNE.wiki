@@ -122,6 +122,9 @@ This sequence is 2 bases in length
 The percentages of As is 100.0%
 ```
 
+* **What happens when you enter the null string?** (Just press enter when prompted for the sequence). Try it
+
+
 (TODO)
 
 There are funcions on one hand, and variables in the other. They are not related. Are completely independent. Is there a better way to organize it?. Maybe it will be better if we could work with the sequences as objects. Let's do it
