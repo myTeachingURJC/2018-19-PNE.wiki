@@ -14,6 +14,7 @@
   * [Example 1: Counting bases](#example-1-counting-bases)
   * [Activity 1: running the example 1](#activity-1-running-the-example-1)
   * [Activity 2: Debugging the example 2](#activity-2-debugging-the-example-1)
+  * [Activity 3: Debugging the count_a function](#activity-3-debugging-the-count_a-function)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
