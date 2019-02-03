@@ -24,6 +24,7 @@
   * [The init method](#the-init-method)
   * [Adding data: attribute strbases](#adding-data-attribute-strbases)
   * [Adding methods: len()](#adding-methods-len)
+  * [Inheritance](#inheritance)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
