@@ -113,6 +113,14 @@ The program seems to work ok. **Do you think it is bug-free?**
 
 * Modify the previous program so that **the sequence is manually enter by the user**. Save this program as **ex-1-user.py**
 * Run the program for different sequences (For example: AAAAAA,  TGTCTC, TTAA...)
+* This is an example of the execution:
+
+```
+Enter the sequence: AA
+There are 2 As in the sequence
+This sequence is 2 bases in length
+The percentages of As is 100.0%
+```
 
 (TODO)
 
