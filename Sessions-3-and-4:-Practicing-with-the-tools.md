@@ -2,7 +2,7 @@
 
 * **Goals**: 
   * Brief introduction to the [Ensembl](http://www.ensembl.org/index.html) genome browser
-  * Pricticing with github and pycharm
+  * Practicing with github and pycharm
 * **Time**: 4h
 * **Dates**: Week 2: Tuesday, Jan-29th. Wednesday, Jan-30th
 
