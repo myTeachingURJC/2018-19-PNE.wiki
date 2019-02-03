@@ -20,6 +20,7 @@
   * [Exercise 2: Working with two sequences](#exercise-2-working-with-two-sequences)
 * [Modelling the sequences with object oriented programming](#modelling-the-sequences-with-object-oriented-programming)
   * [Examples of use](#examples-of-use)
+  * [The classes](#the-classes)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
