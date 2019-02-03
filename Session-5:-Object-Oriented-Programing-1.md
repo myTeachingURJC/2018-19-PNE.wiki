@@ -22,6 +22,7 @@
   * [Examples of use](#examples-of-use)
   * [The classes](#the-classes)
   * [The init method](#the-init-method)
+  * [Adding data: attribute strbases](#adding-data-attribute-strbases)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
