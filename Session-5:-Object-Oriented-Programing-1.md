@@ -329,7 +329,8 @@ class Seq:
     def __init__(self, strbases):
         print("New sequence created!")
 
-        # Initialize the sequence with the value passed as argument when creating the object
+        # Initialize the sequence with the value 
+        # passed as argument when creating the object
         self.strbases = strbases
 
 
