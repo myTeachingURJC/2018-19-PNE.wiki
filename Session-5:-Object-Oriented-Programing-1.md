@@ -1,6 +1,9 @@
 # Session 5. Week 3: Object Oriented Programming 1
 
 * **Goals**: 
+  * Practicing with pycharm: create folders, adding files, running, debugging. We already know how to do it, but we need to practice it more
+  * Practicing with github: Adding new files to the project, commintting and pushing the changes into our github account
+  * Present some concepts of the object oriented paradigm, by doing: Classes, objects, methods, heritage, static methods...
 * **Duration**: 2h
 * **Date**: Week 2: Tuesday, Feb-5th-2019
 
@@ -59,7 +62,9 @@ print("This sequence is {} bases in length".format(tl))
 print("The percentages of As is {}%".format(round(100.0 * na/tl, 1)))
 ```
 
-* **Activity 1**: In your **2018-19-PNE** pycharm project, create a new folder called **session-5**. Write the example 1 program into the file **ex-1.py** and execute it. You should see in the **console** this result:
+## Activity 1: running the example 1
+
+In your **2018-19-PNE** pycharm project, create a new folder called **session-5**. Write the example 1 program into the file **ex-1.py** and execute it. You should see in the **console** this result:
 
 ```
 There are 3 As in the sequence
