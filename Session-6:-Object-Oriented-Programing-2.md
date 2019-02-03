@@ -21,7 +21,7 @@
   * **complement()**:  It returns a new sequence, that is the complement of the object's sequence (Tip: Calculate first the complement string and then return a object created from this string. Use a diccionary calculating the complement
   * **reverse()**: Return a new sequence that is the reverse of the current sequence
   * **count(base)**: Return the number of times the base "base" appears in the sequence
-  * **percentage(base)**: Return the percentage of the base "base" over the total bases
+  * **perc(base)**: Return the percentage of the base "base" over the total bases
 * The **Seq** class should implement the attribute **strbase**, with the sequence as a string (the same that is shown in the examples)
 * The **main program** is located in the file: **Seq_main.py**
 * The **main program** should create 4 sequences. The first two are created directly my invoking the Seq method with their string sequence
@@ -30,8 +30,8 @@
 * The **main program** should print the following **information** for every sequence:
   * The sequence string
   * The total length
-  * The number of every bases
-  * The percentage of every base
+  * The number of bases of every type
+  * The percentage of bases of every type
 
 
 # Practice 1-extra (Optional)
