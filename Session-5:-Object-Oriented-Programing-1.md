@@ -304,6 +304,17 @@ print("Testing the sequence objects")
 
 ```
 
+* Execute this program
+
+When the s1 object is created, the string "New sequence created!" is printed. The same happens when the s2 object is also created. The output of the progra is:
+
+```
+New sequence created!
+New sequence created!
+Testing the sequence objects
+```
+
+
 
 (TODO)
 
