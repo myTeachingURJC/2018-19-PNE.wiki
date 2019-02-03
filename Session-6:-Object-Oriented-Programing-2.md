@@ -23,6 +23,16 @@
   * **count(base)**: Return the number of times the base "base" appears in the sequence
   * **percentage(base)**: Return the percentage of the base "base" over the total bases
 * The **Seq** class should implement the attribute **strbase**, with the sequence as a string (the same that is shown in the examples)
+* The **main program** is located in the file: **Seq_main.py**
+* The **main program** should create 4 sequences. The first two are created directly my invoking the Seq method with their string sequence
+* The sequence 3 is created by invoking the complement() method in the sequence 1
+* The sequence 4 is created by invoking the reverse() method in the sequence 4
+* The **main program** should print the following **information** for every sequence:
+  * The sequence string
+  * The total length
+  * The number of every bases
+  * The percentage of every base
+
 
 # Practice 1-extra (Optional)
 
