@@ -18,6 +18,7 @@
   * [Activity 4: Sequence enter by the user](#activity-4-sequence-enter-by-the-user) 
   * [Exercise 1: Counting all the bases](#exercise-1-counting-all-the-bases)
   * [Exercise 2: Working with two sequences](#exercise-2-working-with-two-sequences)
+* [Modelling the sequences with object oriented programming](#modelling-the-sequences-with-object-oriented-programming)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
