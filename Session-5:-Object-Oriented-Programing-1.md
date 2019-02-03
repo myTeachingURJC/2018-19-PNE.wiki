@@ -256,7 +256,7 @@ With the **object oriented approach**, some problems are a way much easier to **
 
 ### The Classes
 
-The **class** is what define how the objects behave. Let's create a minimum class for working with sequences. We start by defining an empty class:
+A [class](https://en.wikipedia.org/wiki/Class_(computer_programming)) is the template we use for creating objects. Inside the class we define all the methods of the objects of that class, and we program their behaviour. Let's create a minimum class for working with sequences. We start by defining an empty class:
 
 ```python
 class Seq:
