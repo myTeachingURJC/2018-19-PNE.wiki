@@ -480,6 +480,28 @@ Notice that even though **we have not defined any method in the Class Gene**, we
 
 ## Working in separate files: import
 
+Usually we separate the project into different files. Let's practice with the hello world program:
+
+* Create a new file called **Hello.py** with a "hello world function"
+
+```python
+def hello():
+    print("Hello from the Hello module!!.......")
+
+``` 
+
+* Create the file **hello_main.py** with the main program that invokes the hello() function
+
+```python
+from Hello import hello
+
+print("hello main")
+hello()
+print("End")
+```
+
+
+
 (TODO)
 
 # Draft
