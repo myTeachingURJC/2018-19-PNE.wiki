@@ -478,6 +478,7 @@ Sequence 2: CGTAAC
 
 Notice that even though **we have not defined any method in the Class Gene**, we can create a Gene in the same way we create a Sequence. This is due to the **inheritance**. The Gene objects **inheritate** the methods and attributes from the sequence class (that is called their base class)
 
+## Working in separate files: import
 
 (TODO)
 
