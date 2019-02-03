@@ -23,6 +23,7 @@
   * [The classes](#the-classes)
   * [The init method](#the-init-method)
   * [Adding data: attribute strbases](#adding-data-attribute-strbases)
+  * [Adding methods: len()](#adding-methods-len)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
