@@ -362,7 +362,7 @@ Testing the sequence objects
 
 ###  Adding methods: len()
 
-Let's add a new method, that we will call len() for calculating the length of the sequence. As it is a method, the first parameter must be **self**. For calculating the length, we will use the len() function (because in this example the type we are using for storing the bases is a string)
+Let's add a new method, that we will name as **len()** for calculating the **length of the sequence**. As it is a method, the first parameter must be **self**. For calculating the length, we will use the **len()** function (because in this example the type we are using for storing the bases is a string)
 
 ```python
 class Seq:
