@@ -32,6 +32,28 @@
   * The total length
   * The number of bases of every type
   * The percentage of bases of every type
+* This is an **example** of the output:
+```
+Sequence 1: AGTACACTGGT
+  Length: 11
+  Bases count: A:3, T:3, C:2, G:3
+  Bases percentage: A:27.3%, T:27.3%, C:18.2%, G:27.3%
+
+Sequence 2: CGTAAC
+  Length: 6
+  Bases count: A:2, T:1, C:2, G:1
+  Bases percentage: A:33.3%, T:16.7%, C:33.3%, G:16.7%
+
+Sequence 3: TCATGTGACCA
+  Length: 11
+  Bases count: A:3, T:3, C:3, G:2
+  Bases percentage: A:27.3%, T:27.3%, C:27.3%, G:18.2%
+
+Sequence 4: ACCAGTGTACT
+  Length: 11
+  Bases count: A:3, T:3, C:3, G:2
+  Bases percentage: A:27.3%, T:27.3%, C:27.3%, G:18.2%
+```
 
 
 # Practice 1-extra (Optional)
