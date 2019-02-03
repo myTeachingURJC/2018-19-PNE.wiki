@@ -79,6 +79,13 @@ The percentages of As is 27.3%
 
 * **NOTE**: Writing programs is **not** so dificult. Finding bugs (debugging) can be **very very very hard!** Is where you will spend most of your time. For that reason, it is very important to write the programs very clearly, structuring very well the data, adding comments, and executing it step by step from the very beginning. This will save you a lot of time and problems
 
+* Place a **breakpoint** (red dot) in the first line of the main program
+* Start the debugging process by clicking on the right bug in the top
+* The line to be executed will be highlighted (When it is highlighted it means that it will be executed in the next step)
+* Press the **Step over** icon (or press the F8 key) for executing only the current line
+* If a new variable has been created in that line, it will appears on the **Variables window**, inside the **Debugger tab**. Have a look a it: It will show you the name of the variable, the type and its current value. * The value of the already created variables will also be shown in your code
+* When you want to see what has been printed on the console, just click on the Console Tab. You can change from the console to the Debugger tab whenever you want
+
 (TODO)
 
 There are funcions on one hand, and variables in the other. They are not related. Are completely independent. Is there a better way to organize it?. Maybe it will be better if we could work with the sequences as objects. Let's do it
