@@ -304,9 +304,9 @@ print("Testing the sequence objects")
 
 ```
 
-* Execute this program
+* **Execute this program**
 
-When the s1 object is created, the string "New sequence created!" is printed. The same happens when the s2 object is also created. The output of the progra is:
+When the s1 object is created, the string "New sequence created!" is printed. The same happens when the s2 object is also created. The **output** of the program is:
 
 ```
 New sequence created!
@@ -314,6 +314,9 @@ New sequence created!
 Testing the sequence objects
 ```
 
+* Execute it **step by step**, using the **step over** command
+
+* Execute it **step by step** using the **step into** command every time. Check that the debugger enters into the Class and execute the __init__ method
 
 
 (TODO)
