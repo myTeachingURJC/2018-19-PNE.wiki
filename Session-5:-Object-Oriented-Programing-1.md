@@ -412,6 +412,9 @@ Sequence 2: CGTAAC
   Length: 6
 ```
 
+### Inheritance
+
+
 
 (TODO)
 
