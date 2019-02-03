@@ -504,14 +504,10 @@ print("End")
 
 * **Execute the Hello_main.py** program and check that everything is working fine
 
-(TODO)
+The same can be done with the classes. Usually the classes are located in different files
 
-# Draft
 
-* [acs](https://github.com/acs/python-red/blob/master/Classes-en.ipynb)
-* [Gregorio](https://github.com/gregoriorobles/ptavi-p2)
-* [Awesome python](https://github.com/vinta/awesome-python)
-* [biopython](http://biopython.org/DIST/docs/tutorial/Tutorial.html)
+
 
 # Authors
 
