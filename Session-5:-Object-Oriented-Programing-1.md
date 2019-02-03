@@ -59,7 +59,7 @@ print("This sequence is {} bases in length".format(tl))
 print("The percentages of As is {}%".format(round(100.0 * na/tl, 1)))
 ```
 
-* **Activity 1**: In your **2018-19-PNE** pycharm project, create a new folder called **session-5**. Write the example 1 program into the file **ex-1.py** and execute it. You should see in the console the this result:
+* **Activity 1**: In your **2018-19-PNE** pycharm project, create a new folder called **session-5**. Write the example 1 program into the file **ex-1.py** and execute it. You should see in the **console** this result:
 
 ```
 There are 3 As in the sequence
