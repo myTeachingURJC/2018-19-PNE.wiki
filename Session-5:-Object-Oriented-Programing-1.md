@@ -123,6 +123,15 @@ The percentages of As is 100.0%
 ```
 
 * **What happens when you enter the null string?** (Just press enter when prompted for the sequence). Try it
+* Execute the code step by step until you find the place were the error ocurrs
+* **Solve the problem**. When the user just press enter, the given result should be the same as if there were no As in the sequence:
+
+```
+Enter the sequence: 
+There are 0 As in the sequence
+This sequence is 0 bases in length
+The percentages of As is 0%
+```
 
 
 (TODO)
