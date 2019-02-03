@@ -318,6 +318,11 @@ Testing the sequence objects
 
 * Execute it **step by step** using the **step into** command every time. Check that the debugger enters into the Class and execute the __init__ method
 
+### Adding data: attribute strbases
+
+For representing a **sequence** we will use a string that is store in every object. We will call this string as strbases. The data stored in the objects is referred as **attributes**
+
+ 
 
 (TODO)
 
