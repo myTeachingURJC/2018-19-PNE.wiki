@@ -165,9 +165,44 @@ Base G
 
 ## Exercise 2: Working with two sequences
 
-(TODO)
+* Create program exercise-2.py based on the exercise 1
+* It will ask the user for entering 2 sequences
+* It should print the information for the two sequences: the length, the number of every base and the percentage of every base
+* Implement it by creating a list with the two sequences and printing the results for every sequence on the list. No new funcions are needed. Do in withing the main program
+* **Example of the output**:
 
-* Modify the program for counting bases of two sequences enter by the user
+```
+Enter the sequence 1: ACTG
+Enter the sequence 2: AACCTTGG
+
+Sequence 1 is 4 bases in length
+Base A
+  Counter: 1
+  Percentage: 25.0
+Base T
+  Counter: 1
+  Percentage: 25.0
+Base C
+  Counter: 1
+  Percentage: 25.0
+Base G
+  Counter: 1
+  Percentage: 25.0
+
+Sequence 2 is 8 bases in length
+Base A
+  Counter: 2
+  Percentage: 25.0
+Base T
+  Counter: 2
+  Percentage: 25.0
+Base C
+  Counter: 2
+  Percentage: 25.0
+Base G
+  Counter: 2
+  Percentage: 25.0
+```
 
 ## Modelling the sequences with object oriented programming
 
