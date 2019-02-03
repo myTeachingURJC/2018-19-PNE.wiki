@@ -59,7 +59,15 @@ print("This sequence is {} bases in length".format(tl))
 print("The percentages of As is {}%".format(round(100.0 * na/tl, 1)))
 ```
 
-There are funcions on one hand, and variables in the other. They are not related. Are completely independent. Is there a better way to organize it?. Maybe it will be better if we could work with the sequences as objects
+** **Activity 1**: In your **2018-19-PNE** pycharm project, create a new folder called **session-5**. Write the example 1 program into the file **ex-1.py** and execute it. You should see in the console the this result:
+
+```
+There are 3 As in the sequence
+This sequence is 11 bases in length
+The percentages of As is 27.3%
+```
+
+There are funcions on one hand, and variables in the other. They are not related. Are completely independent. Is there a better way to organize it?. Maybe it will be better if we could work with the sequences as objects. Let's do it
 
 (example)
 
