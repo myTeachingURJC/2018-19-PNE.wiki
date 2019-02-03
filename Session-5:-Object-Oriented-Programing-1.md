@@ -140,11 +140,14 @@ The percentages of As is 0%
 
 (TODO)
 
+* Modify the program for counting the other 3 bases
+* Modify the program for counting bases of two sequences enter by the user
+
 There are funcions on one hand, and variables in the other. They are not related. Are completely independent. Is there a better way to organize it?. Maybe it will be better if we could work with the sequences as objects. Let's do it
 
 (example)
 
-## Modelling the sequences with ob
+## Modelling the sequences with object oriented programming
 
 # Draft
 
