@@ -511,8 +511,8 @@ The same can be done with the classes. Usually the classes are located in differ
 ### Exercise 3: Sequence examples in separated files
 
 * Move the **count_bases()** function developed at exercises 1 and 2 into a separated file: **Bases.py**
-* Move the example 1 main program into the file example-1-2.py. It should call the count_bases() function rom the Bases module
-* Do the same with the example 2 main program: file example-2-2.py
+* Move the example 1 main program into the file **example-1-2.py**. It should call the **count_bases()** function from the Bases module
+* Do the same with the example 2 main program: file **example-2-2.py**
 
 # Authors
 
