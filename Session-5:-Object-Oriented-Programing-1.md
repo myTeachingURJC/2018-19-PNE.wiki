@@ -123,6 +123,9 @@ The percentages of As is 100.0%
 ```
 
 * Add this file to your **github project**. Commit it and push it. Then continue with the activity
+
+---
+
 * **What happens when you enter the null string?** (Just press enter when prompted for the sequence). Try it
 * Execute the code step by step until you find the place were the error ocurrs
 * **Solve the problem**. When the user just press enter, the given result should be the same as if there were no As in the sequence:
