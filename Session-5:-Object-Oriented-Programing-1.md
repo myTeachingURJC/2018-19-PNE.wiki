@@ -272,9 +272,17 @@ When the class is defined, we can create objects of this class as shown here:
 s1 = Seq()
 
 # Create another object of the Class Seq
-s1 = Seq())
+s2 = Seq())
+
+print("Test"
 ```
- 
+
+* **Execute this program step by step**. Check that there appears two variables, **s1** and **s2**, in the **Variables window** of the **Debuggger tab**
+
+```
+s1 = {Seq} <__main__.Seq object at 0x7f5a5077cc18>
+s2 = {Seq} <__main__.Seq object at 0x7f5a5075be48>
+``` 
 
 (TODO)
 
