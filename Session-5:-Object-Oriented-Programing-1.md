@@ -347,7 +347,7 @@ print("Sequence 1: {}".format(str1))
 print("Sequence 2: {}".format(str2))
 print("Testing the sequence objects")
 ```
-* **Execute the program**. The output should be:
+* **Execute the program**. The output is:
 
 ```
 New sequence created!
@@ -356,6 +356,8 @@ Sequence 1: AGTACACTGGT
 Sequence 2: CGTAAC
 Testing the sequence objects
 ```
+
+* **Execute the program step by step** and examine the objects s1 and s2. Check that they both have the attribute strbases
 
 (TODO)
 
