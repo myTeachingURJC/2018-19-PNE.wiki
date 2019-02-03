@@ -6,7 +6,7 @@
   * Learn some concepts from the object oriented paradigm by doing: Classes, objects, methods, inheritance...
   * Learn how to separate programs into different files
 * **Duration**: 2h
-* **Date**: Week 2: Tuesday, Feb-5th-2019
+* **Date**: Week 3: Tuesday, Feb-5th-2019
 
 ## Contents
 
