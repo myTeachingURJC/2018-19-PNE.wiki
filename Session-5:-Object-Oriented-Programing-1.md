@@ -75,6 +75,8 @@ This sequence is 11 bases in length
 The percentages of As is 27.3%
 ```
 
+* Add this file to your **github project**. Commit it and push it
+
 ## Activity 2: Debugging the example 1
 
 **Debugging** is the word we use in computer science to mean: "make sure the program is working ok by executing it step by step". When we find errors in the code, we call them **bugs**. So, debugging is the **art** of **finding bugs** in your code, and fixing them
@@ -104,6 +106,12 @@ Notice that during the previous step by step execution of the example 1, we did 
 * Once the return instruction is executed on the **count_a()** function, the program will continue its execution on the same line were the function was invoked
 * Continue the step by step execution until the program is finished
 
+The program seems to work ok. **Do you think it is bug-free?**
+
+## Activity 4: Sequence enter by the user
+
+* Modify the previous program so that **the sequence is manually enter by the user**. Save this program as **ex-1-user.py**
+* Run the program for different sequences (For example: AAAAAA,  TGTCTC, TTAA...)
 
 (TODO)
 
