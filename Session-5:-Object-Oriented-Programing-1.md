@@ -25,7 +25,7 @@
   * [Adding data: attribute strbases](#adding-data-attribute-strbases)
   * [Adding methods: len()](#adding-methods-len)
   * [Inheritance](#inheritance)
-* (TODO)
+* [Working in separate files: import](#working-in-separate-files-import)
 * [Authors](#authors)
 * [Credits](#credits)
 * [License](#license)
