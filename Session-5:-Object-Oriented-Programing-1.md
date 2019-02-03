@@ -17,6 +17,7 @@
   * [Activity 3: Debugging the count_a function](#activity-3-debugging-the-count_a-function) 
   * [Activity 4: Sequence enter by the user](#activity-4-sequence-enter-by-the-user) 
   * [Exercise 1: Counting all the bases](#exercise-1-counting-all-the-bases)
+  * [Exercise 2: Working with two sequences](#exercise-2-working-with-two-sequences)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
