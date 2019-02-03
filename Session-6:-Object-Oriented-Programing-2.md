@@ -55,13 +55,6 @@ Sequence 4: ACCAGTGTACT
   Bases percentage: A:27.3%, T:27.3%, C:27.3%, G:18.2%
 ```
 
-
-# Practice 1-extra (Optional)
-
-## Extra exercise 1
-
-## Extra exercise 2
-
 # Authors
 
 * [Boni García](https://github.com/bonigarcia)
