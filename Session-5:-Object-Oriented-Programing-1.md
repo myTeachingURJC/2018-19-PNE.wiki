@@ -26,6 +26,7 @@
   * [Adding methods: len()](#adding-methods-len)
   * [Inheritance](#inheritance)
 * [Working in separate files: import](#working-in-separate-files-import)
+  * [Exercise 3: Sequence examples in separated files](#exercise-3-sequence-examples-in-separated-files)
 * [Authors](#authors)
 * [Credits](#credits)
 * [License](#license)
