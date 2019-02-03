@@ -500,7 +500,9 @@ hello()
 print("End")
 ```
 
+* Pycharm will complaint about the Hello module: It cannot find it. Right click on the session-5 folder and open the option menu **mark directory as**. Select **Sources Root** 
 
+* **Execute the Hello_main.py** program and check that everything is working fine
 
 (TODO)
 
