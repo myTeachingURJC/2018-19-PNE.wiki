@@ -211,6 +211,15 @@ Let's model the previous **sequence problem** in a different way: using the **ob
 
 It is better to think of a sequence as an **object** with some attributes (like the sequence name, the type of sequence or whatever). The objetcs also have **methods**, which are actions that they can perform, like counting the number of a base, or calculating its complement sequence
 
+### Examples of use
+
+Image that we have already defined an **object** called **Seq** (we still do not know how to do it), that represent a sequence of bases. Here there are some examples of how these objects can be used:
+
+```
+# Create an new sequence and store it in the s1 object
+s1 = Seq("AGTACACTGGT")
+```
+
 
 
 # Draft
