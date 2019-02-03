@@ -137,6 +137,30 @@ This sequence is 0 bases in length
 The percentages of As is 0%
 ```
 
+## Exercise 1: counting all the bases
+
+* Modify the program ex-1-user.py so that it counts the 4 bases in the sequence: As, Cs, Ts and Gs
+* Save this program as **exercise-1.py**, inside the session 5 folder in your project
+* The program **must have** the function **count_bases(seq)** that counts all the bases in the sequence seq and **returns** a **dictionary** with 4 entries. The keys of the entries are the bases names: 'A', 'T', 'C' and 'G', and the values are the number of that base in the sequence (the counter)
+* The main program should ask the user for the sequence, print the total length, the number of bases and their percentage. This is an example of the output:
+
+```
+Enter the sequence: ACTGG
+This sequence is 5 bases in length
+Base A
+  Counter: 1
+  Percentage: 20.0
+Base T
+  Counter: 1
+  Percentage: 20.0
+Base C
+  Counter: 1
+  Percentage: 20.0
+Base G
+  Counter: 2
+  Percentage: 40.0
+```
+
 
 (TODO)
 
