@@ -19,6 +19,7 @@
   * [Exercise 1: Counting all the bases](#exercise-1-counting-all-the-bases)
   * [Exercise 2: Working with two sequences](#exercise-2-working-with-two-sequences)
 * [Modelling the sequences with object oriented programming](#modelling-the-sequences-with-object-oriented-programming)
+  * [Examples of use](#examples-of-use)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
