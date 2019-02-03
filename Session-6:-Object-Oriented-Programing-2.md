@@ -22,7 +22,7 @@
   * **reverse()**: Return a new sequence that is the reverse of the current sequence
   * **count(base)**: Return the number of times the base "base" appears in the sequence
   * **percentage(base)**: Return the percentage of the base "base" over the total bases
-* The **Seq** class should implement the attribute strbase, with the sequence as a string (the same that is shown in the exaples)
+* The **Seq** class should implement the attribute **strbase**, with the sequence as a string (the same that is shown in the examples)
 
 # Practice 1-extra (Optional)
 
