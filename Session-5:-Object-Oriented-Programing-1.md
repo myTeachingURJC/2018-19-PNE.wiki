@@ -21,6 +21,7 @@
 * [Modelling the sequences with object oriented programming](#modelling-the-sequences-with-object-oriented-programming)
   * [Examples of use](#examples-of-use)
   * [The classes](#the-classes)
+  * [The init method](#the-init-method)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
