@@ -209,7 +209,7 @@ Base G
 
 Let's model the previous **sequence problem** in a different way: using the **object oriented paradigm**. It is a way of organizing better our programs. Instead of working with functions and data, we will combine them all together into an **object**:  **The sequence object**
 
-It is better to think of the sequence as an **object** with some attributes (like the sequence name, the type of sequence or whatever). The objetcs also have **methods**, which are actions that they can perform, like counting the number of a base, or calculaing them complement sequence
+It is better to think of a sequence as an **object** with some attributes (like the sequence name, the type of sequence or whatever). The objetcs also have **methods**, which are actions that they can perform, like counting the number of a base, or calculating its complement sequence
 
 
 
