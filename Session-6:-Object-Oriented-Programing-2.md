@@ -16,7 +16,7 @@
 * Place all the files in your **P1 Folder** in your **2018-19-PNE repo** in github
 * Create the class Seq for working with sequences. It should be stored in the **Seq.py** file
 * The **Seq** class should implement the following **methods**:
-  * Class initialization: The string with the sequence is passed when creating the object (as we have seen in the examples)
+  * **Class initialization**: The string with the sequence is passed when creating the object (as we have seen in the examples)
   * **len()**: It returns the length of the sequence
   * **complement()**:  It returns a new sequence, that is the complement of the object's sequence (Tip: Calculate first the complement string and then return a object created from this string. Use a diccionary calculating the complement
   * **reverse()**: Return a new sequence that is the reverse of the current sequence
