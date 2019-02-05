@@ -78,6 +78,8 @@
 * [Carlos Alcoba Nuñez](https://github.com/calcoba)
 * [Gema Benito Baz](https://github.com/gemabbaz)
 * [Adrian Espinosa Gomez](https://github.com/Adriespi) 
+* [Helena Sofia Yaben](https://github.com/helenyaben)
+* [Alejandro Ruiz Piñera](https://github.com/alexruizpinera) (empty repo)
 
 # Authors
 
