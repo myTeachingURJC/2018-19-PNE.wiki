@@ -26,7 +26,7 @@
 * The **main program** is located in the file: **Seq_main.py**
 * The **main program** should create 4 sequences. The first two are created directly my invoking the Seq method with their string sequence
 * The sequence 3 is created by invoking the complement() method in the sequence 1
-* The sequence 4 is created by invoking the reverse() method in the sequence 4
+* The sequence 4 is created by invoking the reverse() method in the sequence 3
 * The **main program** should print the following **information** for every sequence:
   * The sequence string
   * The total length
