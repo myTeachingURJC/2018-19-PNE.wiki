@@ -12,3 +12,4 @@
 [S6: OOP-2](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-6:-Object-Oriented-Programing-2)  
 
 ### Week 4: Practice 2
+[S7: Client-Server-1](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-7:-Client-server-model)
