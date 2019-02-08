@@ -16,6 +16,9 @@
 ## Introduction
 
 (TODO)
+* Reviewing input-ouput with files
+* Part I: Introduction to Internet and networks
+* IP
 
 
 # Authors
