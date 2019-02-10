@@ -15,6 +15,7 @@
 * [IP Address](#ip-address)
 * [Hi! Are you alive?](#hi-are-you-alive)
 * [Ports](#ports)
+* [Introduction to the programming of clients](#introduction-to-the-programming-of-clients)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
