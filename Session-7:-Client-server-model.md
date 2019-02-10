@@ -216,7 +216,7 @@ print("End")
 ```
 
 * **Activity 11**: Run it. And debug it
-* Setting our **first connection**. For connecting to a server we need to specify the **IP address** and the **port**
+* **Activity 12**: Setting our **first connection**. For connecting to a server we need to specify the **IP address** and the **port**
 
 ```python
 import socket
@@ -234,10 +234,18 @@ s.connect((IP, PORT))
 
 print(s)
 print("End")
+s.close()
 
 ```
+* When the client is executes it connects to the server. And the server will show the following message:
+
+```
+Waiting for connections at 192.168.1.36, 8080 
+CONNECTION: 1. From the IP: ('192.168.1.36', 39092)
+Message from client: 
+```
  
-* Read some data from the server
+* **Activity 13**: Send some data to the server
 
 ```python
 TODO
