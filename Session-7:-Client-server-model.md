@@ -9,6 +9,7 @@
 ## Contents
 
 * [Setting your environment](#setting-your-environment)
+* [Introduction to client server model](#introduction-to-client-server-model)
 * [Introduction](#introduction)
 * (TODO)
 * [Authors](#authors)
