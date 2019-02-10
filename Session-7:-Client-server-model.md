@@ -225,25 +225,16 @@ import socket
 IP = "192.168.1.36"
 PORT = 8080
 
-# Primero creamos el socket
-# Siempre utilizaremos esos parámetros:
-#  tipo de socket: AF_INET y SOCK_STREAM
+# First, create the socket
+# We will always use this parameters: AF_INET y SOCK_STREAM
 s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
-# Obtener informacion sobre el socket creado
-print()
-print("Socket creado:")
-print(s)
-
-
-# Ahora nos conectamos al servidor 
+# establish the connection to the Server (IP, PORT)
 s.connect((IP, PORT))
 
-# Imprimimos de nuevo el Socket para ver como ha cambiado
-print()
-print("Conexión establecida. Socket: ")
 print(s)
 print("End")
+
 ```
  
 * Read some data from the server
