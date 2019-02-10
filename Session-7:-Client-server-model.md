@@ -96,16 +96,115 @@ print("The end!")
 
 * For communicating with a program that is running in another computer we used the socket concept. Instead of opening a local file, it opens a "channel" for communicationg with the other programs. The socket is an object, and as such, it has properties and methods for managing that channel
 
+* Launch the server in the teacher's computer (Teacher). Do not worry about this code. You do not have to undestand it yet
 
+```
+import socket
+
+# Configure the Server's IP and PORT
+PORT = 8080
+IP = "192.168.1.36"
+MAX_OPEN_REQUESTS = 5
+
+# Counting the number of connections
+number_con = 0
+
+# create an INET, STREAMing socket
+serversocket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+try:
+    serversocket.bind((IP, PORT))
+    # become a server socket
+    # MAX_OPEN_REQUESTS connect requests before refusing outside connections
+    serversocket.listen(MAX_OPEN_REQUESTS)
+
+    while True:
+        # accept connections from outside
+        print("Waiting for connections at {}, {} ".format(IP, PORT))
+        (clientsocket, address) = serversocket.accept()
+
+        # Another connection!e
+        number_con += 1
+
+        # Print the conection number
+        print("CONNECTION: {}. From the IP: {}".format(number_con, address))
+
+        # Send the messag
+        message = "Hello from the teacher's server"
+        send_bytes = str.encode(message)
+        # We must write bytes, not a string
+        clientsocket.send(send_bytes)
+        clientsocket.close()
+
+except socket.error:
+    print("Problemas using port {}. Do you have permission?".format(PORT))
+```
+
+It will wait for the clients. Once one client is connected, It will send him a greeting message
+
+Let's create the client
+
+* Example: Creating a socket. For comunicating with a server, the first step is to create a socket
+
+```
+import socket
+
+# Primero creamos el socket
+# Siempre utilizaremos esos parámetros:
+#  tipo de socket: AF_INET y SOCK_STREAM
+s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# Obtener informacion sobre el socket creado
+print()
+print("Socket creado:")
+print(s)
+print("End")
+
+```
+
+* Run it. And debug it
+
+* Setting a conection:
+
+```python
+import socket
+
+# SERVER IP, PORT
+IP = "192.168.1.36"
+PORT = 8080
+
+# Primero creamos el socket
+# Siempre utilizaremos esos parámetros:
+#  tipo de socket: AF_INET y SOCK_STREAM
+s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# Obtener informacion sobre el socket creado
+print()
+print("Socket creado:")
+print(s)
+
+
+# Ahora nos conectamos al servidor 
+s.connect((IP, PORT))
+
+# Imprimimos de nuevo el Socket para ver como ha cambiado
+print()
+print("Conexión establecida. Socket: ")
+print(s)
+print("End")
+```
  
+* Read some data from the server
+
+```python
+TODO
+
+```
 
 
+* Exercise: write a python program for connecting to the Teachers servers every  second
+* Exercise: Work in pairs. One should launch the server and the other should connect.
+* Exercise: Change.
 
-
-(TODO)
-* Reviewing input-ouput with files
-* Part I: Introduction to Internet and networks
-* IP
 
 
 # Authors
