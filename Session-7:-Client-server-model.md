@@ -80,8 +80,9 @@ We will learn the **basic ideas*** used for communicating a **client an a server
 
 ### Local filesystem review
 
-* The communicationg model is very similar to the already know model of reading and writing local files in your computer
-* Let's review how to do that writing a python program for reading our mynotes.txt file, and printing the information on the console
+* The **communicating model** is very similar to the already know model of **reading** and **writing local** files in your computer
+* Let's review how to do that
+* **Activity 8**: write a python program for reading your mynotes.txt fine, and printing the information on the console. Call it **file_read.py**
 
 ```python
 # Example for reading a file located in our local filesystem
