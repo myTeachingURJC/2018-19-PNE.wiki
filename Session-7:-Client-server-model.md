@@ -5,12 +5,14 @@
 * **Duration**: 2h
 * **Date**: Week 4: Tuesday, Feb-12th-2019
 * These session consist of the teacher's **guidelines** for driving the Lecture, following the learn by doing approach
+* **NOTE**: **DON'T PANIC!** Many concepts will be introduce! But we will use then during all the course. Therefore, you will have time to learn them. What is important is that you practice. And do the exercises many times. The more you repeat the exercises, the more you will learn. **¡Let's get to work!** you will see that many exercises are redundant! (we are doing it on purpose!)
 
 ## Contents
 
 * [Setting your environment](#setting-your-environment)
 * [Introduction to client server model](#introduction-to-client-server-model)
 * [Introduction](#introduction)
+* [IP Address](#ip-address)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
