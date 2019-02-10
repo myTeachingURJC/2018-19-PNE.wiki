@@ -13,6 +13,7 @@
 * [Introduction to client server model](#introduction-to-client-server-model)
 * [Introduction](#introduction)
 * [IP Address](#ip-address)
+* [Hi! Are you alive?](#hi-are-you-alive)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
