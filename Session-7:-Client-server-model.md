@@ -196,13 +196,11 @@ except KeyboardInterrupt:
     serversocket.close()
 ```
 
-It will wait for the clients. Once one client is connected, It will send him a greeting message
+It will wait for the **clients to connect**. Once a client is connected, It will print the message given by the client (if any) and response with a greeting message
 
-Let's create the client
+* Let's create our first **socket**:
 
-* Example: Creating a socket. For comunicating with a server, the first step is to create a socket
-
-```
+```python
 import socket
 
 # Primero creamos el socket
