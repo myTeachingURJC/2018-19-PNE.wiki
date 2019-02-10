@@ -72,12 +72,11 @@ Notice that it returns also its IP address. Try to ping directly to that IP
 * There are some standard ports for some services. For example the 80 port is reserved for web servers
 * Try Some connections from the browser: to urjc.es:80, urjc:81... change the port
 
-
-# Introduction to the programming between client and servers
+## Introduction to the programming of clients
 
 We will learn the **basic ideas*** used for communicating a **client an a server** thought internet
 
-## Local filesystem review
+### Local filesystem review
 
 * The communicationg model is very similar to the already know model of reading and writing local files in your computer
 * Let's review how to do that writing a python program for reading our mynotes.txt file, and printing the information on the console
