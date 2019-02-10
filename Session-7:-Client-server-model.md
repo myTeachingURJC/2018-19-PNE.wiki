@@ -33,23 +33,25 @@
 
 ## IP Address
 * **IP address**: Numbers for identifying the network interfaces. IP examples: 216.58.201.174, 8.8.8.8
-* **Activity 1**: Find the IP address of your mobile phone. write it down in your mynotes.txt file
-* **Exercise 1**: Find the IP address of your mobiel phone at home, or in other place different than the URJC university. Compare the two IPs. ¿Are they the same?
-* **Activity 2**: Let's find the IP of your computer in the lab. Open the Terminal and execute this command:
+* **Activity 1**: Find the **IP address** of your **mobile phone**. write it down in your mynotes.txt file
+* **Exercise 1**: Find the IP address of your mobile phone at home, or in other place different than the URJC university. Compare the two IPs. ¿Are they the same?
+* **Activity 2**: Let's find the IP of your computer in the lab. Open the **Terminal** and **execute** this command:
 
 ```
 ifconfig
 ```
-Along with many other information, you will find your IP Address. Write it down in your notes (we will need it later)
+Along with many other information, you will find your **IP Address**. Write it down in your notes (we will need it later)
 
-* **Ping!**: Hi there! Are you alive?. Explain the ping command
+## Hi! Are you alive?
+
+* **Ping!**: Explain the ping command
 * **Activity 3**: Let's ping the computer at this IP address: 8.8.8.8
 
 ```ping 8.8.8.8```
 
 You **stop** it by pressing **ctr-C**. The ping command also informs you about the time it takes for the Ping message to reach the machine and return to your computer. Notice that the values are not the same. Write down some of them in your notes
 
-* **Activity 4**: Ping your own IP address. And write it down the time
+* **Activity 4**: Ping your own IP address. And write down the time
 * **Activity 5**: Ask one of your mates for their computer's IP address (in the lab). Ping the machine and write down the time
 * **Activity 6**: Ping your mobile phone!. Write down the time
 * Domain name: For getting the IP address of a machine we use its domain name
@@ -60,6 +62,8 @@ You **stop** it by pressing **ctr-C**. The ping command also informs you about t
 Notice that it returns also its IP address. Try to ping directly to that IP
 
 * **Activity 8**: Repeat the activity with another domain name (for example github.com, www.urjc.es....)
+
+## PORTS
 
 * **Port concept**: Selecting application inside one machine. App are identified as the (IP, port) pair
 * Try Some connections from the browser: to google, urjc.es... change the port
