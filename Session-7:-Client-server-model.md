@@ -13,7 +13,35 @@
 * [Credits](#credits)
 * [License](#license)
 
-## Introduction
+## Introduction to computer networks
+
+These are the **guidelines** for the teacher to drive the Lecture
+
+* Enter into your linux account. It is **important** that you work during this session in the Lab's computer: we need to execute the python applications inside Lab's local network in other to do the proposed activities
+* Do not forget to Update your contents form your github account, in order to have the latest version of your work
+* Create a new folder: Session-7 in your PNE repo
+* Create a new txt file for taking notes: mynotes.txt
+* Introduction to the client-server model: request, response
+* Client and servers are applicacions inside a computer (and there are more apps in the same computer)
+* Internet. How it works
+* **IP address**: Numbers for identifying the network interfaces. IP examples: 216.58.201.174, 8.8.8.8
+* **Activity 1**: Find the IP address of your mobile phone. write it down in your mynotes.txt file
+* **Exercise 1**: Find the IP address of your mobiel phone at home, or in other place different than the URJC university. Compare the two IPs. ¿Are they the same?
+* **Activity 2**: Let's find the IP of your computer in the lab. Open the Terminal and execute this command:
+
+```
+ifconfig
+```
+Along with many other information, you will find your IP Address. Write it down in your notes (we will need it later)
+
+* **Ping!**: Hi there! Are you alive?. Explain the ping command
+* **Activity 3**: Let's ping the computer at this IP address: 8.8.8.8
+
+```ping 8.8.8.8```
+
+
+
+
 
 (TODO)
 * Reviewing input-ouput with files
