@@ -15,7 +15,7 @@
 
 ## Introduction to computer networks
 
-These are the **guidelines** for the teacher to drive the Lecture
+These are the **guidelines** for the teacher to drive the Lecture. The concepts will be explained during the lecture
 
 * Enter into your linux account. It is **important** that you work during this session in the Lab's computer: we need to execute the python applications inside Lab's local network in other to do the proposed activities
 * Do not forget to Update your contents form your github account, in order to have the latest version of your work
@@ -38,6 +38,12 @@ Along with many other information, you will find your IP Address. Write it down 
 * **Activity 3**: Let's ping the computer at this IP address: 8.8.8.8
 
 ```ping 8.8.8.8```
+
+You **stop** it by pressing **ctr-C**. The ping command also informs you about the time it takes for the Ping message to reach the machine and return to your computer. Notice that the values are not the same. Write down some of them in your notes
+
+* **Activity 4**: Ping your own IP address. And write it down the time
+* **Activity 5**: Ask one of your mates for their computer's IP address (in the lab). Ping the machine and write down the time
+* **Activity 7**: Ping your mobile phone!. Write down the time
 
 
 
