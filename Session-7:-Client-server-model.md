@@ -66,8 +66,35 @@ We will learn the **basic ideas*** used for communicating a **client an a server
 * The communicationg model is very similar to the already know model of reading and writing local files in your computer
 * Let's review how to do that writing a python program for reading our mynotes.txt file, and printing the information on the console
 
+```python
+# Example for reading a file located in our local filesystem
 
+# -- Filename to read
+NAME = "mynotes.txt"
 
+# -- Open the file
+myfile = open(NAME, 'r')
+
+# -- myfile is an object!!! Let's see what it has inside
+
+# -- Print the filename
+print("Print: file opened: {}".format(myfile.name))
+
+# -- Read the whole file into a string
+contents = myfile.read()
+
+# -- Print the files's contents
+print("The file contents are: {}".format(contents))
+print("The end!")
+
+```
+
+* **Activity 9**: Run the program
+* **Activity 10**: Debug the program (step by step execution) Have a look at the objects created
+ 
+## Sockets
+
+* For communicating with a program that is running in another computer we used the socket concept. Instead of opening a local file, it opens a "channel" for communicationg with the other programs. The socket is an object, and as such, it has properties and methods for managing that channel
 
 
  
