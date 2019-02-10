@@ -109,9 +109,11 @@ print("The end!")
 
 * **Activity 9**: Run the program
 * **Activity 10**: Debug the program (step by step execution) Have a look at the objects created
- 
-## Sockets
+* **Notice** that the myfile is an **object**! It contains inside many **methods** and **properties**
 
+* **Activity 11**: Write a program, file_write.py, that do the same than the previous exercise but it add some information in the end of the mynotes.txt file
+ 
+## Socketsu
 * For communicating with a program that is running in another computer we used the socket concept. Instead of opening a local file, it opens a "channel" for communicationg with the other programs. The socket is an object, and as such, it has properties and methods for managing that channel
 
 * Launch the server in the teacher's computer (Teacher). Do not worry about this code. You do not have to undestand it yet
