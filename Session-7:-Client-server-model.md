@@ -20,7 +20,7 @@
 * [Introduction to the programming of clients](#introduction-to-the-programming-of-clients)  
   * [Local filesystem review](#local-filesystem-review)
   * [Sockets](#sockets)
-* (TODO)
+* [Classroom chat](#classrom-chat)
 * [Authors](#authors)
 * [Credits](#credits)
 * [License](#license)
