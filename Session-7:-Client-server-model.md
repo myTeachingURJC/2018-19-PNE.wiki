@@ -1,7 +1,9 @@
 # Session 7. Week 4: Client-server model
 
 * **Goals**:
-  * (todo)
+  * Lear about the client-server model
+  * Write our first client using sockets
+  * Understand some concepts related to computer networks
 * **Duration**: 2h
 * **Date**: Week 4: Tuesday, Feb-12th-2019
 * These session consist of the teacher's **guidelines** for driving the Lecture, following the learn by doing approach
@@ -299,12 +301,9 @@ print(msg)
 
 * **Exercise 2:** Write a python client for implementing a chat. It should ask the user to enter a string and then sending the message to the Teacher's server, were we all will see all the messages. The progra should run in a loop (for sending multiples messages)
 
+* **Exercise 3:** Work in pairs. One should launch the server and the other the chat client. Then change
 
-* Exercise: write a python program for connecting to the Teachers servers every  second
-* Exercise: Work in pairs. One should launch the server and the other should connect.
-* Exercise: Change.
-
-
+* **Exercise 4**: Execute the server and the client in your own computing. This is usually how we test the client and server
 
 # Authors
 
