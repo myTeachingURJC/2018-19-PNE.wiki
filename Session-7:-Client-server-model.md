@@ -65,10 +65,12 @@ Notice that it returns also its IP address. Try to ping directly to that IP
 
 * **Activity 8**: Repeat the activity with another domain name (for example github.com, www.urjc.es....)
 
-## PORTS
+## Ports
 
-* **Port concept**: Selecting application inside one machine. App are identified as the (IP, port) pair
-* Try Some connections from the browser: to google, urjc.es... change the port
+* IP identify the interface address of a **computer**. But inside a computer (or mobile, or tablet) there are many apps running at the same time
+* For indentifying app we use the pair (IP, port)
+* There are some standard ports for some services. For example the 80 port is reserved for web servers
+* Try Some connections from the browser: to urjc.es:80, urjc:81... change the port
 
 
 # Introduction to the programming between client and servers
