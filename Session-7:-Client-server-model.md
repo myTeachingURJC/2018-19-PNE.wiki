@@ -112,11 +112,39 @@ print("The end!")
 * **Notice** that the myfile is an **object**! It contains inside many **methods** and **properties**
 
 * **Activity 11**: Write a program, file_write.py, that do the same than the previous exercise but it add some information in the end of the mynotes.txt file
- 
-## Socketsu
-* For communicating with a program that is running in another computer we used the socket concept. Instead of opening a local file, it opens a "channel" for communicationg with the other programs. The socket is an object, and as such, it has properties and methods for managing that channel
 
-* Launch the server in the teacher's computer (Teacher). Do not worry about this code. You do not have to undestand it yet
+```
+FILENAME = "mynotes.txt"
+
+# -- Open the file for reading
+f = open(FILENAME, 'r')
+
+# -- Read the content of the file
+contents = f.read()
+
+# -- Print the contents
+print("File: {}".format(f.name))
+print("{}".format(contents))
+
+# -- Closing the file
+f.close()
+
+# -- Open again for adding
+f = open(FILENAME, "a")
+
+# -- write some information to the file
+f.write("Helllo!!!! just writing into your file!\n")
+
+f.close()
+
+print("End")
+
+```
+ 
+## Sockets
+* For communicating with a program that is running in another computer we used the **socket concept**. Instead of opening a local file, it opens a "channel" for communicating with the other programs. The **socket is an object**, and as such, it has **properties** and **methods** for managing that channel
+
+* Launch the server in the teacher's computer (Teacher). Do not worry about this code. You do not have to understand it yet
 
 ```
 import socket
@@ -147,6 +175,9 @@ try:
 
         # Print the conection number
         print("CONNECTION: {}. From the IP: {}".format(number_con, address))
+
+        # Read if the client has sent a message
+
 
         # Send the messag
         message = "Hello from the teacher's server"
