@@ -203,12 +203,11 @@ It will wait for the **clients to connect**. Once a client is connected, It will
 ```python
 import socket
 
-# Primero creamos el socket
-# Siempre utilizaremos esos parámetros:
-#  tipo de socket: AF_INET y SOCK_STREAM
+# First, create the socket
+# We will always use this parameters: AF_INET y SOCK_STREAM
 s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
-# Obtener informacion sobre el socket creado
+# Print some information about the socket
 print()
 print("Socket creado:")
 print(s)
@@ -216,9 +215,8 @@ print("End")
 
 ```
 
-* Run it. And debug it
-
-* Setting a conection:
+* **Activity 11**: Run it. And debug it
+* Setting our **first connection**. For connecting to a server we need to specify the **IP address** and the **port**
 
 ```python
 import socket
