@@ -17,6 +17,7 @@
 * [Ports](#ports)
 * [Introduction to the programming of clients](#introduction-to-the-programming-of-clients)  
   * [Local filesystem review](#local-filesystem-review)
+  * [Sockets](#sockets)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
