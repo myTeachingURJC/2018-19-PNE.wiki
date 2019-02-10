@@ -43,8 +43,23 @@ You **stop** it by pressing **ctr-C**. The ping command also informs you about t
 
 * **Activity 4**: Ping your own IP address. And write it down the time
 * **Activity 5**: Ask one of your mates for their computer's IP address (in the lab). Ping the machine and write down the time
-* **Activity 7**: Ping your mobile phone!. Write down the time
+* **Activity 6**: Ping your mobile phone!. Write down the time
+* Domain name: For getting the IP address of a machine we use its domain name
+* **Activity 7**: Ping the the www.google.com (URL)
 
+```ping www.google.com```
+
+Notice that it returns also its IP address. Try to ping directly to that IP
+
+* **Activity 8**: Repeat the activity with another domain name (for example github.com, www.urjc.es....)
+
+* **Port concept**: Selecting application inside one machine. App are identified as the (IP, port) pair
+* Try Some connections from the browser: to google, urjc.es... change the port
+
+
+
+
+ 
 
 
 
