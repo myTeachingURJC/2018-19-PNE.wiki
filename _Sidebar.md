@@ -13,3 +13,4 @@
 
 ### Week 4: Practice 2
 [S7: Client-Server-1](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-7:-Client-server-model)
+[S8: Client-Server-2]
