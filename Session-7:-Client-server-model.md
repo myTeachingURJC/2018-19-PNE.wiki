@@ -57,6 +57,17 @@ Notice that it returns also its IP address. Try to ping directly to that IP
 * Try Some connections from the browser: to google, urjc.es... change the port
 
 
+# Introduction to the programming between client and servers
+
+We will learn the **basic ideas*** used for communicating a **client an a server** thought internet
+
+## Local filesystem review
+
+* The communicationg model is very similar to the already know model of reading and writing local files in your computer
+* Let's review how to do that writing a python program for reading our mynotes.txt file, and printing the information on the console
+
+
+
 
 
  
