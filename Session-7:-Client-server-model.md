@@ -268,7 +268,7 @@ s.send(str.encode("HELLO FROM THE CLIENT!!!"))
 
 ```
 
-* **Activity 13**: Finally receive some data from the server
+* **Activity 14**: Finally receive some data from the server
 
 ``` python
 import socket
@@ -295,6 +295,9 @@ print(msg)
 
 ```
 
+## Classrom Chat
+
+* **Exercise 2:** Write a python client for implementing a chat. It should ask the user to enter a string and then sending the message to the Teacher's server, were we all will see all the messages. The progra should run in a loop (for sending multiples messages)
 
 
 * Exercise: write a python program for connecting to the Teachers servers every  second
