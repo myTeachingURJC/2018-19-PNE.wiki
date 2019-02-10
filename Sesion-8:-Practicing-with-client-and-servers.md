@@ -21,6 +21,7 @@
 
 * Study the Teachers server. Try to understand how it works and convert it into a server that calculates que complement sequence. Program a Client that ask the user for a sequence and send it to the server
 * In the server read the sequence string and create a Seq object. Calculate it complement and return the value to the client
+* Store all the files in the P2-Extra folder
 
 # Authors
 
