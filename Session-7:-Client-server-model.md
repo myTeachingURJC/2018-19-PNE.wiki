@@ -8,6 +8,7 @@
 
 ## Contents
 
+* [Setting your environment](#setting-your-environment)
 * [Introduction](#introduction)
 * (TODO)
 * [Authors](#authors)
