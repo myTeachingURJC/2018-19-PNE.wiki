@@ -147,11 +147,11 @@ print("End")
 
 * Launch the server in the teacher's computer (Teacher). Do not worry about this code. You do not have to understand it yet
 
-```
+```python
 import socket
 
 # Configure the Server's IP and PORT
-PORT = 8080
+PORT = 8081
 IP = "192.168.1.36"
 MAX_OPEN_REQUESTS = 5
 
@@ -177,8 +177,9 @@ try:
         # Print the conection number
         print("CONNECTION: {}. From the IP: {}".format(number_con, address))
 
-        # Read if the client has sent a message
-
+        # Read the message from the client, if any
+        msg = clientsocket.recv(2048).decode("utf-8")
+        print("Message from client: {}".format(msg))
 
         # Send the messag
         message = "Hello from the teacher's server"
@@ -188,7 +189,11 @@ try:
         clientsocket.close()
 
 except socket.error:
-    print("Problemas using port {}. Do you have permission?".format(PORT))
+    print("Problems using port {}. Do you have permission?".format(PORT))
+
+except KeyboardInterrupt:
+    print("Server stopped by the user")
+    serversocket.close()
 ```
 
 It will wait for the clients. Once one client is connected, It will send him a greeting message
