@@ -123,7 +123,7 @@ myfile.close()
 * **Activity 10**: Debug the program (step by step execution) Have a look at the objects created
 * **Notice** that the myfile is an **object**! It contains inside many **methods** and **properties**
 
-* **Activity 11**: Write a program, file_write.py, that do the same than the previous exercise but it add some information in the end of the mynotes.txt file
+* **Activity 11**: Write a program, file_write.py, that do the same than the previous exercise but it should add some information in the end of the mynotes.txt file
 
 ```
 FILENAME = "mynotes.txt"
