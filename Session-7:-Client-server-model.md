@@ -220,7 +220,7 @@ s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
 
 # Print some information about the socket
 print()
-print("Socket creado:")
+print("Socket created:")
 print(s)
 print("End")
 
