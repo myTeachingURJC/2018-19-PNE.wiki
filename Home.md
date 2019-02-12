@@ -80,7 +80,10 @@
 * [Adrian Espinosa Gomez](https://github.com/Adriespi) 
 * [Helena Sofia Yaben](https://github.com/helenyaben)
 * [Alejandro Ruiz Piñera](https://github.com/alexruizpinera) (empty repo)
-
+* [Jaime González Menocal](https://github.com/chuki50)
+* [Rafael Martinez Garcia](https://github.com/rafpaipa)
+* [Alba Castrillo Perote](https://github.com/albacastrillo)
+  
 # Authors
 
 * [Boni García](https://github.com/bonigarcia)
