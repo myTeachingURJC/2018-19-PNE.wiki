@@ -85,7 +85,7 @@ Notice that it returns also its IP address. Try to ping directly to that IP
 
 ## Introduction to the programming of clients
 
-We will learn the **basic ideas*** used for communicating a **client an a server** thought internet
+We will learn the **basic ideas** used for communicating a **client an a server** thought internet
 
 ### Local filesystem review
 
