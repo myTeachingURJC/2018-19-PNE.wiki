@@ -36,6 +36,7 @@
 
 * Introduction to the **client-server model**: request, response
 * Client and servers are applications inside a computer (and there are more apps in the same computer)
+* Client and servers can be in the same computer (we will do it for developing our clients and server from our computer, without having to use two different computers. Which is good, because you will be able to test your projects from your home)
 * Internet. How it works
 
 ## IP Address
