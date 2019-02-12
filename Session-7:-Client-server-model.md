@@ -125,7 +125,7 @@ myfile.close()
 
 * **Activity 11**: Write a program, file_write.py, that do the same than the previous exercise but it should add some information in the end of the mynotes.txt file
 
-```
+```python
 FILENAME = "mynotes.txt"
 
 # -- Open the file for reading
