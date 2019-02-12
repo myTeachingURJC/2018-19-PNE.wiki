@@ -114,6 +114,8 @@ contents = myfile.read()
 print("The file contents are: {}".format(contents))
 print("The end!")
 
+# -- Close the file
+myfile.close()
 ```
 
 * **Activity 9**: Run the program
