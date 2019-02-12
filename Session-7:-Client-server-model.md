@@ -16,6 +16,7 @@
 * [Introduction](#introduction)
 * [IP Address](#ip-address)
 * [Hi! Are you alive?](#hi-are-you-alive)
+* [URLs](#urls)
 * [Ports](#ports)
 * [Introduction to the programming of clients](#introduction-to-the-programming-of-clients)  
   * [Local filesystem review](#local-filesystem-review)
