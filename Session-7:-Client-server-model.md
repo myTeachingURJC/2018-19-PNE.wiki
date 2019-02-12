@@ -1,7 +1,7 @@
 # Session 7. Week 4: Client-server model
 
 * **Goals**:
-  * Lear about the client-server model
+  * Learn about the client-server model
   * Write our first client using sockets
   * Understand some concepts related to computer networks
 * **Duration**: 2h
