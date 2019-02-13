@@ -2,7 +2,7 @@
   * Practicing with clients and servers
   * Practicing with concepts introduced in previous sessions
 * **Duration**: 2h
-* **Date**: Week 3: Wednesday, Feb-13th-2019
+* **Date**: Week 4: Wednesday, Feb-13th-2019
 
 # Contents
 
