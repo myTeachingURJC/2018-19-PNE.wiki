@@ -133,6 +133,13 @@ Let's develop a server that just **send back** the request messages from the cli
 
 ```
 
+TODO
+  * Connect 2 clients to the server. The second one is blocked until the server has finish attending the first
+  * Show the error: First we prompt the user, and then connect to the server. If we do in reverse order.... You already know what was the effect
+  * Termcolor library
+  * Show how to configure the interpreter for virtual environment, and adding color libraries....
+
+
 (TODO)
 
 
