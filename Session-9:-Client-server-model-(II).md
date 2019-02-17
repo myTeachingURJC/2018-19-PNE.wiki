@@ -123,7 +123,15 @@ s.close()
 ```
 
 
-### Example 3: The eco server
+### Example 3: The echo server
+
+Once the server have the new socket for communicating with the client, the use is exactly the same than we did last week with the clients. We use the **send()** and **recv()** socket's method for communicating with the client.
+
+Let's develop a server that just **send back** the request messages from the clients. This is called an echo server (Because it echoed back all the received messsages)
+
+```python
+
+```
 
 (TODO)
 
