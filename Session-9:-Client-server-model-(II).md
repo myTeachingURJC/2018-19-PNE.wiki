@@ -101,6 +101,8 @@ while True:
 Attending connections from client: ('192.168.1.36', 51910)
 ```
 
+* Execute step by step
+
 (TODO)
 
 
