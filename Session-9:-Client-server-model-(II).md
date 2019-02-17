@@ -12,6 +12,7 @@
 * [Server side](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-9:-Client-server-model-(II)#the-server-side)
 * [Example 1: Configuring our first server](#example-1-configuring-our-first-server)
 * [Example 2: Waiting for connections](#example-2-waiting-for-connections)
+* [Example 3: The echo server](#example-3-the-echo-server)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
