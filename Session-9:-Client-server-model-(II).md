@@ -210,14 +210,96 @@ print("Response: {}".format(response))
 s.close()
 ```
 
-### Multiple requests
+### Client blocking the server
 
-TODO
-  * Connect 2 clients to the server. The second one is blocked until the server has finish attending the first
-  * Show the error: First we prompt the user, and then connect to the server. If we do in reverse order.... You already know what was the effect
-  * Termcolor library
-  * Show how to configure the interpreter for virtual environment, and adding color libraries....
+Try the following client. It connects to the server, ask the user to enter a message, send the message to the server, read the server's response (the echo) and repeat it again
 
+```python
+import socket
+
+# SERVER IP, PORT
+IP = "192.168.1.36"
+PORT = 8087
+
+
+
+while True:
+    s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+    # establish the connection to the Server (IP, PORT)
+    s.connect((IP, PORT))
+
+    # The client is blocking the server....  NOT A GOOD DESIGN!!!
+    msg = input("> ")
+
+    # Send the request message to the server
+    s.send(str.encode(msg))
+
+    # Receive the servers respoinse
+    response = s.recv(2048).decode()
+
+    # Print the server's response
+    print("Response: {}".format(response))
+
+    s.close()
+```
+
+* Run the echo server and the cliet. Can you see any problem??
+* YES! The client is not well design. It is blocking the server while the user is entering the message... that should be avoided. This is a better solution:
+
+```python
+import socket
+
+# SERVER IP, PORT
+IP = "192.168.1.36"
+PORT = 8087
+
+
+
+while True:
+
+    # Before connecting to the server, ask the user for the string
+    msg = input("> ")
+
+
+    # Now we can create the socket and connect to the servewr
+    s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+    # establish the connection to the Server (IP, PORT)
+    s.connect((IP, PORT))
+
+    # Send the request message to the server
+    s.send(str.encode(msg))
+
+    # Receive the servers respoinse
+    response = s.recv(2048).decode()
+
+    # Print the server's response
+    print("Response: {}".format(response))
+
+    s.close()
+```
+
+### Installing libraries: termcolor
+
+There are many **python libraries** available for you to use. You only have to install them. This installation depends on the type of python interpreter you have installed
+
+* Go to the **Settings/project-2018-19-PNE-practises/project interpreter**
+* on the top right, click on the gear icon to add a python interpreter
+* Click on **virtualenv environment** if that is not your current python interpreter. Click on OK
+* A new **venv** folder will appear in your project (make sure this folder is excluded from your project)
+
+Now we can install and use other libraries. Let's install [termcolor](https://pypi.org/project/termcolor/): a library for printing with color on the console
+
+* Create a new python file with the following test code:
+
+```python
+import termcolor
+
+termcolor.cprint("Hey! this is printed in green!", 'green')
+```
+* The termcolor word will be mark as an unknown module. Click on the red bulb and click on "Install package termcolor". It will automatically be installed
+* Run the example code. You will see the text printed in green color
 
 (TODO)
 
