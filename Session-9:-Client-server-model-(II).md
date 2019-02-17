@@ -14,7 +14,19 @@
 * [Credits](#credits)
 * [License](#license)
 
-## Setting your environment
+## The server side
+
+  * The servers initially create one socket, bound to the IP and the PORT where the clients should connect
+  * They wait, until a client connects
+  * In our examples: the server only can attend one client at a time
+  * Once the client is connected, a **new socket** is created: this sockets allows the server to communicate with the client
+  * The server reads the request message, process it and generates the response
+  * Then it waits for the next client
+  * The clients are queued
+
+## Example 1: configuring our first server
+
+
 
 (TODO)
 
