@@ -14,6 +14,7 @@
 * [Example 2: Waiting for connections](#example-2-waiting-for-connections)
 * [Example 3: The echo server](#example-3-the-echo-server)
 * [Client Blocking the server](#client-blocking-the-server)
+* [Installing libraries: termcolor](#installing-libraries-termcolor)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
