@@ -24,9 +24,74 @@
   * Then it waits for the next client
   * The clients are queued
 
-## Example 1: configuring our first server
+## Example 1: Configuring our first server
 
+This is the code for configuring our server's socket. first the socket should be created. Then bound to the IP and PORT and finally change to **listen mode**
 
+```python
+import socket
+
+# Configure the Server's IP and PORT
+PORT = 8085
+IP = "192.168.1.36"
+MAX_OPEN_REQUESTS = 5
+
+# Counting the number of connections
+number_con = 0
+
+# create an INET, STREAMing socket
+serversocket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# Bind the socket to the IP and PORT
+serversocket.bind((IP, PORT))
+
+# Configure the server sockets
+# MAX_OPEN_REQUESTS connect requests before refusing outside connections
+serversocket.listen(MAX_OPEN_REQUESTS)
+
+print("Socket ready: {}".format(serversocket))
+```
+* Run and execute step by step
+* Check that non of the configuration methods is blocking the server
+
+## Example 2: Waiting for connections
+
+```python
+import socket
+
+# Configure the Server's IP and PORT
+PORT = 8085
+IP = "192.168.1.36"
+MAX_OPEN_REQUESTS = 5
+
+# Counting the number of connections
+number_con = 0
+
+# create an INET, STREAMing socket
+serversocket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# Bind the socket to the IP and PORT
+serversocket.bind((IP, PORT))
+
+# Configure the server sockets
+# MAX_OPEN_REQUESTS connect requests before refusing outside connections
+serversocket.listen(MAX_OPEN_REQUESTS)
+
+print("Socket ready: {}".format(serversocket))
+
+while True:
+    # accept connections from outside
+    # The server is waiting for connections
+    print("Waiting for connections at {}, {} ".format(IP, PORT))
+    (clientsocket, address) = serversocket.accept()
+
+    # Connection received. A new socket is returned for communicating with the client
+    print("Attending connections from client: {}".format(address))
+
+    # This server do nothing. The new socket is closed
+    clientsocket.close()
+
+```
 
 (TODO)
 
