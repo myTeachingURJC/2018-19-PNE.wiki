@@ -56,6 +56,8 @@ print("Socket ready: {}".format(serversocket))
 
 ## Example 2: Waiting for connections
 
+Once the server is configured, we use the socket's **accept()** method for waiting for a client to communicate. Once the client is connected, a new socket is created (clientsocket). This new socket is **bound** to another port. And it is only use for communicating exclusiverly with that client
+
 ```python
 import socket
 
@@ -91,6 +93,12 @@ while True:
     # This server do nothing. The new socket is closed
     clientsocket.close()
 
+```
+
+* Run the server. You need to have a client that simply connects to the server. Whenever the clients is connected, a message like this is shown in the console:
+
+```
+Attending connections from client: ('192.168.1.36', 51910)
 ```
 
 (TODO)
