@@ -303,10 +303,13 @@ termcolor.cprint("Hey! this is printed in green!", 'green')
 * The termcolor word will be mark as an unknown module. Click on the red bulb and click on "Install package termcolor". It will automatically be installed
 * Run the example code. You will see the text printed in green color
 
-###  dddd
+### Exercise 1
 
-(TODO)
+Modify the echo server:
+* It should print the messages from the client in a different color in the console (using termcolor)
+* If the received message from the client is the word "EXIT", the server should finish
 
+Use a client that ask the user to enter a messsage, and then send the message to the echo server. The response is printed in a different color (using termcolor)
 
 # Authors
 
