@@ -3,6 +3,7 @@
   * Learn about the client-server model
   * Write our first server using sockets
   * Understand how the server works
+  * Learn how to install packages
 * **Duration**: 2h
 * **Date**: Week 5: Tuesday, Feb-19th-2019
 * These session consist of the teacher's **guidelines** for driving the Lecture, following the learn by doing approach
