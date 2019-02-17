@@ -13,7 +13,7 @@
 * [Example 1: Configuring our first server](#example-1-configuring-our-first-server)
 * [Example 2: Waiting for connections](#example-2-waiting-for-connections)
 * [Example 3: The echo server](#example-3-the-echo-server)
-* [Client Blocking the server(#client-blocking-the-server)
+* [Client Blocking the server](#client-blocking-the-server)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
