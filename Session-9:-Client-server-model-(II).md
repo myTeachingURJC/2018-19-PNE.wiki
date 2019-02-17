@@ -210,7 +210,7 @@ print("Response: {}".format(response))
 s.close()
 ```
 
-
+### Multiple requests
 
 TODO
   * Connect 2 clients to the server. The second one is blocked until the server has finish attending the first
