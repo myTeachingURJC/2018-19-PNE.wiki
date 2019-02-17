@@ -15,7 +15,7 @@
 * [Example 3: The echo server](#example-3-the-echo-server)
 * [Client Blocking the server](#client-blocking-the-server)
 * [Installing libraries: termcolor](#installing-libraries-termcolor)
-* (TODO)
+* [Exercise 1](#exercise-1)
 * [Authors](#authors)
 * [Credits](#credits)
 * [License](#license)
