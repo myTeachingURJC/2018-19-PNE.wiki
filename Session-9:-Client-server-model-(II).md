@@ -178,6 +178,36 @@ while True:
     process_client(clientsocket)
 ```
 
+This is the test program: a client that just connect to the server, send a message and print the echo from the server
+
+```python
+import socket
+
+# SERVER IP, PORT
+IP = "192.168.1.36"
+PORT = 8086
+
+s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# establish the connection to the Server (IP, PORT)
+s.connect((IP, PORT))
+
+msg = "Hello"
+
+# Send the request message to the server
+s.send(str.encode(msg))
+
+# Receive the servers respoinse
+response = s.recv(2048).decode()
+
+# Print the server's response
+print("Response: {}".format(response))
+
+s.close()
+```
+
+
+
 TODO
   * Connect 2 clients to the server. The second one is blocked until the server has finish attending the first
   * Show the error: First we prompt the user, and then connect to the server. If we do in reverse order.... You already know what was the effect
