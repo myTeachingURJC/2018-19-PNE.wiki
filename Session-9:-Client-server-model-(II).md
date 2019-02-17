@@ -103,6 +103,28 @@ Attending connections from client: ('192.168.1.36', 51910)
 
 * Execute step by step
 
+* This is an example of a client (the same we use the previous week). Just for you to copy&paste:
+
+```python
+import socket
+
+# SERVER IP, PORT
+IP = "192.168.1.36"
+PORT = 8086
+
+# Create the socket
+s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+# establish the connection to the Server (IP, PORT)
+s.connect((IP, PORT))
+
+# Close the socket
+s.close()
+```
+
+
+### Example 3: The eco server
+
 (TODO)
 
 
