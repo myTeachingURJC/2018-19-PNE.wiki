@@ -9,7 +9,9 @@
 
 ## Contents
 
+* [Server side](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-9:-Client-server-model-(II)#the-server-side)
 * (TODO)
+
 * [Authors](#authors)
 * [Credits](#credits)
 * [License](#license)
