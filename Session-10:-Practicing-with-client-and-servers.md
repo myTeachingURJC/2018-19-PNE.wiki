@@ -47,6 +47,7 @@ The server will return the following response:
 
 ```
 OK
+4
 TTGA
 ```
 
