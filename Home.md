@@ -83,7 +83,8 @@
 * [Jaime González Menocal](https://github.com/chuki50)
 * [Rafael Martinez Garcia](https://github.com/rafpaipa)
 * [Alba Castrillo Perote](https://github.com/albacastrillo)
-  
+* [Emilio Pareja Flores](https://github.com/emiliopf17)
+
 # Authors
 
 * [Boni García](https://github.com/bonigarcia)
