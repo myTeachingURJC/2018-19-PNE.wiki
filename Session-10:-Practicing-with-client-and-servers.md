@@ -17,7 +17,7 @@
 * Design a Server for performing operations on a sequence: **total length**, finding the **number of a base** and the **percentage of a base** in the sequence
 * The client could ask the server to perform many operations with one request
 * The client send a request message that is a string, divided into lines separated by '\n'
-  * if the first line is blanck (the null string "") the client wants to ask the server if it is alive. The server will response with a message with the work "ALIVE"
+  * if the first line is blank (the null string "") the client wants to ask the server if it is alive. The server will response with a message with the work "ALIVE"
   * The firs line (when not blank) should contain the sequence that will be used for the calculations
   * The next lines indicate the operation that we want the server to perform:
     * len: calculate the sequence length
