@@ -18,6 +18,7 @@
     * [Request messages](#request-messages)
     * [Response messages](#response-messages)
 * [Creating our first http server](#creating-our-first-http-server)
+  * [Reading the browser's request message](#reading-the-browsers-request-message)
 * [Authors](#authors)
 * [Credits](#credits)
 * [License](#license)
