@@ -15,6 +15,7 @@
     * [Step 4: the server sends a response message](#step-4-the-server-sends-a-response-message)
     * [Step 5: The browser renders the page on the screen](#step-5-the-browser-renders-the-page-on-the-screen)
   * [HTTP messages](#http-messages)
+    * [Request messages](#request-messages)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
