@@ -5,7 +5,7 @@
 * **Date**: Week 6: Tuesday, Feb-26th-2019
 * These session consist of the teacher's **guidelines** for driving the Lecture, following the learn by doing approach
 
-## Contents
+# Contents
 
 * [Introduction to the HTTP protocol](#introduction-to-the-http-protocol)
   * [Requesting a web page](#requesting-a-web-page)
@@ -14,7 +14,7 @@
 * [Credits](#credits)
 * [License](#license)
 
-## Introduction to the HTTP protocol
+# Introduction to the HTTP protocol
 
 * [HTTP protocol](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) is the language spoken between a **browser** (client) and a **web server**
 * This is our **general scenario**, in which there is a communication between one client and one server. There are two kinds of sockets: one just for listening to new connection on the server (Red dot), and others for interchanging data between the client and the server (blue dots)
