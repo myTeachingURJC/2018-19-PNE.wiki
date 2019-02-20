@@ -16,7 +16,7 @@
 ## Introduction to the HTTP protocol
 
 * [HTTP protocol](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) is the language spoken between a **browser** (client) and a **web server**
-* This is our **general scenario**, in which there is a communication between one client and one server. There are two kinds of sockets: one just for listening new connection on the server (Red dot), and others for interchanging data between the client and the server (blue dots)
+* This is our **general scenario**, in which there is a communication between one client and one server. There are two kinds of sockets: one just for listening to new connection on the server (Red dot), and others for interchanging data between the client and the server (blue dots)
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/client-server-sockets.svg?sanitize=true)
 
