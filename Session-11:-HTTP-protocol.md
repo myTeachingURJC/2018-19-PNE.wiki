@@ -11,6 +11,7 @@
   * [Requesting a web page](#requesting-a-web-page)
     * [Step 1: Connection establishment](#step-1-connection-establishment)
     * [Step 2: The client sends a request message for a web page](#step-2-the-client-sends-a-request-message-for-a-web-page)
+    * [Step 3: The server reads the page from the disk](#step-3-the-server-reads-the-page-from-the-disk)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
