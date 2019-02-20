@@ -2,67 +2,35 @@
   * Practicing with clients and servers
   * Practicing with concepts introduced in previous sessions
 * **Duration**: 2h
-* **Date**: Week 5: Wednesday, Feb-20th-2019
+* **Date**: Week 5: Wednesday, Feb-27th-2019
 
 # Contents
 
-* [Practice 3](#practice-3)
+* [Practice 4](#practice-4)
 * [Authors](#authors)
 * [Credits](#credits)
 * [License](#license)
 
-# Practice 3
+# Practice 4
 
-* Place all the files in your **P3 Folder** in your **2018-19-PNE repo** in github
-* Design a Server for performing operations on a sequence: **total length**, finding the **number of a base** and the **percentage of a base** in the sequence
-* The client could ask the server to perform many operations with one request
-* The client send a request message that is a string, divided into lines separated by '\n'
-  * if the first line is blank (the null string "") the client wants to ask the server if it is alive. The server will response with a message with the work "ALIVE"
-  * The firs line (when not blank) should contain the sequence that will be used for the calculations
-  * The next lines indicate the operation that we want the server to perform:
-    * len: calculate the sequence length
-    * complement: Calculate the complement
-    * reverse: Calculate the reverse sequence
-    * countA : Calculat the number of A bases in the sequence
-    * countT : Idem for T
-    * countG : Idem for G
-    * countC : Idem for C
-    * percA  : Calculate the percentage of A bases in the sequence
-    * percT  : Idem for T
-    * percG  : Idem for G
-    * percC  : Idem for C 
-* The server will generate a response that is also divided in lines:
-  * The first line will have the ALIVE word if the first line of the request was blank, or ERROR if the received sequence is NOT valid (For example if it contains characters different than A,C,T,G (a,c,t,g are also valid)). The the sequence is ok, it will contain the OK workd
-  * The next lines will have the answer to the given operations, or ERROR in case the operation is unknown
+* Place all the files in your **P4 Folder** in your **2018-19-PNE repo** in github
+* Program a web server that gives the user access to three different pages written in HTML and stored in the following files:
+  * index.html: Main page (yellow)
+  * blue.html: A different page with blue background
+  * pink.html: A different page with pink background
+  * error.html: An error page with red background
+* The server should work as follows:
+  * If the user request the / resource, it should return the index.html file
+  * If the user request the /blue resource, it should return the blue.html file
+  * If the user request the /pink resource, it should return the yellow.html file
+  * If the user request a different resource than the previous, It should return the error.html file
+* The index.html page should contanin a link to the /blue and /pink URLs. The blue.html and pink.html should containg a "home link" to return to the index.html page
 
-As an example, if the client send the following request message:
-
+* Tips:
+  * This is the **HTML example code** for including a **link**:
 ```
-AACT
-len
-complement
+<a href="www.urjc.es">Mi link a la URJC</a>
 ```
-
-The server will return the following response:
-
-```
-OK
-4
-TTGA
-```
-
-More examples:
-
-```
-ACFGA
-len
-countA
-```
-
-```
-Error
-```
-
 
 
 # Authors
