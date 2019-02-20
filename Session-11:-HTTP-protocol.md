@@ -99,7 +99,11 @@ This is an **example** of a response message:
 
 # Creating our first HTTP server
 
-Let's create our **first HTTP server**, step by step, learning while doing. We start from a **simple server**, from the previous week, that just **receives the request message** and print it on the console. It does no generates a response yet. We already know the code:
+Let's create our **first HTTP server**, step by step, learning while doing
+
+## Reading the browser's request message
+
+ We start from a **simple server**, from the previous week, that just **receives the request message** and print it on the console. It does no generates a response yet. We already know the code:
 
 ```python
 import socket
@@ -165,6 +169,21 @@ Now have a look at the **console** in pycharm. You can see in **green** the **re
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/webserver-01.png)
 
+**Notice** that there appear **many** request messages (all the same). This is because we have not generate a response to the client's request messages. The browser **re-sends** the request messages many times, until there is a **timeout** and the browser writes an **error message** 
+
+This is the **request message** received from the browser:
+
+```
+GET / HTTP/1.1
+Host: 192.168.124.41:8089
+User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:65.0) Gecko/20100101 Firefox/65.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Upgrade-Insecure-Requests: 1
+Cache-Control: max-age=0
+```
 
 (TODO)
 
