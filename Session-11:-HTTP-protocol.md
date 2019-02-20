@@ -15,8 +15,11 @@
 
 ## Introduction to the HTTP protocol
 
-* [HTTP protocol](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) is the one used for communicating with a web server. It is the protocol used for the **web**
-* When you connect to an **URL**, like: https://www.urjc.es/, from a browser, you are using the **HTTP protocol**. The browser sends information to the server using HTTP messages, and the server response back with another HTTP message
+* [HTTP protocol](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) is the language spoken between a **browser** (client) and a **web server**
+* This is our **general scenario**, in which there is a communication between one client and one server. There are two kinds of sockets: one just for listening new connection on the server (Red dot), and others for interchanging data between the client and the server (blue dots)
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/client-server-sockets.svg?sanitize=true)
+
 
 
 
