@@ -455,6 +455,7 @@ Now we will see a **different page** in the browser:
 
 * Modify the **green server** so that the HTML contents are read from the **index.html** file
 * Change the index.html to check that a new page is generated if this file is modified
+* If you finish this exercise, you can [start with the practice 4](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-12:-Practicing-with-web-servers)
 
 # Authors
 
