@@ -73,6 +73,18 @@ There are two types of messages in HTTP: **Request** and **response**. They both
 
 The lines are divided into two parts: the **heather** and the **body**. There is a **blank line** for separating both elements
 
+### Request messages
+
+This is the **format** of the Request messages
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/http-request-message.svg?sanitize=true)
+
+And this is an **example** of a real message:
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/http-request-message-example.svg?sanitize=true)
+
+In this exampe, there is no body (it is empty)
+
 (TODO)
 
 # Authors
