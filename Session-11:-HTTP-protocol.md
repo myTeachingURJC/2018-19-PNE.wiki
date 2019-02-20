@@ -20,7 +20,11 @@
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/client-server-sockets.svg?sanitize=true)
 
+## Requesting a web page
 
+Let's understand what is happening when a browser connects to a web server for viewing a web page. This is the **initial scenario**:
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/client-server-sockets-web-0.svg?sanitize=true)
 
 
 (TODO)
