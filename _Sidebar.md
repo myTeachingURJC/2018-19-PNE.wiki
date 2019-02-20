@@ -20,3 +20,6 @@
 [S10: Client-server-4](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-10:-Practicing-with-client-and-servers)
 
 ### Week 6: Practice 4
+[S11: HTTP protocol-1](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-11:-HTTP-protocol)   
+[S12: HTTP protocol-2](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-12:-Practicing-with-web-servers)  
+
