@@ -59,6 +59,12 @@ The server builds a **response message**, composed of different fields. The HTML
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/client-server-sockets-web-4.svg?sanitize=true)
 
+### Step 5: The browser renders the page on the screen
+
+The client receive the **html content** and shows it on the screen
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/client-server-sockets-web-5.svg?sanitize=true)
+
 (TODO)
 
 # Authors
