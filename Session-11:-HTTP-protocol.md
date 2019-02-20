@@ -156,6 +156,15 @@ while True:
 
 **Notice** that we are using the **termcolor** library for **highlighting** the message received from the client
 
+For testing it, open a **new tab** in your **browser** and type it:
+
+```
+http://192.168.124.41:8089/
+```
+Now have a look at the console in pycharm. You can see in **green** the **request message** sent by the browser
+
+(Picture)
+
 (TODO)
 
 # Authors
