@@ -1,6 +1,6 @@
 * **Goals**:
   * Learn about the HTTP protocol
-  * Write our first web server over sockets
+  * Write our first web server using sockets
 * **Duration**: 2h
 * **Date**: Week 6: Tuesday, Feb-26th-2019
 * These session consist of the teacher's **guidelines** for driving the Lecture, following the learn by doing approach
