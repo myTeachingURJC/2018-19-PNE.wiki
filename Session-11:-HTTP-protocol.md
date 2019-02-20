@@ -278,9 +278,52 @@ Now we can see the **answer in the browser!**. Our first mini-web server is work
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/webserver-02.png)
 
-(TODO)
-* Analyze the request. how many? 2 (1-favicon)
-* Analyze the request line (the first line): Method: GET, resource: /, http version
+Let's **analyze** the information we have in our **console**. We can see that we have received **two requests**. The first request message is:
+
+```
+GET / HTTP/1.1
+Host: 192.168.124.41:8090
+User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:65.0) Gecko/20100101 Firefox/65.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+Upgrade-Insecure-Requests: 1
+```
+
+The first line is the **request line**, the most important part. We can ignore the rest of the message. Our request line is this one:
+
+```
+GET / HTTP/1.1
+```
+
+It has **three parts**:
+
+* **The method**: This first word is called the method. It indicates the **operation** that the client needs. In this case is a **GET** method. It means that the client wants to **have access** to some **resource**
+* **The resource**: The second word is the resource. The meaning of the "/" resource is: "I want to have access to your main page"
+* The **HTTP version** that is being used
+
+In our case, the browser wants to get our main page with the first request
+
+The **second request message** is this one:
+
+```
+GET /favicon.ico HTTP/1.1
+Host: 192.168.124.41:8090
+User-Agent: Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:65.0) Gecko/20100101 Firefox/65.0
+Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+Accept-Language: en-US,en;q=0.5
+Accept-Encoding: gzip, deflate
+Connection: keep-alive
+```
+
+Let's focused only on the **request line**:
+
+```
+GET /favicon.ico HTTP/1.1
+```
+
+The server is asking for the resource **/favicon.ico**. The [favicon](https://en.wikipedia.org/wiki/Favicon) is a short image file that stores the **icon** of the webpage you are accessing. We are ignoring this request
 
 ## Response with HTML contents
 
