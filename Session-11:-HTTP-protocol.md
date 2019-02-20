@@ -278,9 +278,27 @@ Now we can see the **answer in the browser!**. Our first mini-web server is work
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/webserver-02.png)
 
+(TODO)
+* Analyze the request. how many? 2 (1-favicon)
+* Analyze the request line (the first line): Method: GET, resource: /, http version
+
 ## Response with HTML contents
 
 (TODO)
+* Green server
+
+# HTML
+
+Simple introduction
+
+# Exercises
+
+(TODO)
+
+# Practica 4: webserver
+
+(TODO)
+
 
 # Authors
 
