@@ -22,6 +22,7 @@
   * [Sending a simple response message](#sending-a-simple-response-message)
   * [Response with HTML contents](#response-with-html-contents)
 * [HTML](#html)
+* [Exercise 1](#exercise-1)
 * [Authors](#authors)
 * [Credits](#credits)
 * [License](#license)
