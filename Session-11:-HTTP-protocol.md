@@ -277,6 +277,8 @@ Now we can see the **answer in the browser!**. Our first mini-web server is work
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/webserver-02.png)
 
+## Response with HTML contents
+
 (TODO)
 
 # Authors
