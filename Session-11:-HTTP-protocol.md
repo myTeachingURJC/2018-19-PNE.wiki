@@ -99,6 +99,11 @@ This is an **example** of a response message:
 
 # Creating our first HTTP server
 
+Let's create our **first HTTP server**, step by step, learning while doing. We start from a **simple server**, from the previous week, that just **receives the request message** and print it on the console. It does no generates a response yet. We already know the code:
+
+```python
+```
+
 (TODO)
 
 # Authors
