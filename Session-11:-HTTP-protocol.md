@@ -415,7 +415,9 @@ while True:
     process_client(clientsocket)
 ```
 
-(TODO)
+Now we will see a **different page** in the browser:
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/webserver-03.png)
 
 # HTML
 
