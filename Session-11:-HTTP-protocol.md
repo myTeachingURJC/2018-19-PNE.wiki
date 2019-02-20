@@ -84,7 +84,17 @@ And this is an **example** of a real message:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/http-request-message-example.svg?sanitize=true)
 
-In this exampe, there is no body (it is empty)
+In this example, there is no body (it is empty)
+
+### Response messages
+
+This is the **format** of the response message. It is the same than for the request message
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/http-response-message.svg?sanitize=true)
+
+This is an **example** of a response message:
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/http-request-response-example.svg?sanitize=true)
 
 (TODO)
 
