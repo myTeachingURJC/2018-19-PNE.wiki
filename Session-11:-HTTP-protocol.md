@@ -161,9 +161,10 @@ For testing it, open a **new tab** in your **browser** and type it:
 ```
 http://192.168.124.41:8089/
 ```
-Now have a look at the console in pycharm. You can see in **green** the **request message** sent by the browser
+Now have a look at the **console** in pycharm. You can see in **green** the **request message** sent by the browser
 
-(Picture)
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/webserver-01.png)
+
 
 (TODO)
 
