@@ -38,6 +38,12 @@ When we write an **URL** in the browser, we are requesting a web page from the s
 
 Now the client and server can **communicate** by means of the "blue" sockets. When they **write** to the sockets, the data is **sent**. When they **read** from them, the data is **received**. There is a **bidirectional communication** channel established
 
+### Step 2: The client sends a request message for a web page
+
+The client takes the initiative (always) and sends a **request message** for obtaining the **web page** that the user wants to see
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/client-server-sockets-web-2.svg?sanitize=true)
+
 (TODO)
 
 # Authors
