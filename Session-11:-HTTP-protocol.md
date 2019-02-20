@@ -45,6 +45,12 @@ The client takes the initiative (always) and sends a **request message** for obt
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/client-server-sockets-web-2.svg?sanitize=true)
 
+### Step 3: The server reads the page from the disk
+
+The server receives the **request message** and reads the **html file** from the **hard disk**
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/client-server-sockets-web-3.svg?sanitize=true)
+
 (TODO)
 
 # Authors
