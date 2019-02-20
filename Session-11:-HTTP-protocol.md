@@ -450,9 +450,6 @@ Now we will see a **different page** in the browser:
 * You can learn more about html following this [tutorials from the w3school](https://www.w3schools.com/html/)
 * You also can learn more HTML in this [notes that I prepared for the CSAAI subject](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-2:-HTML) (in spanish)
 
-
-Simple introduction
-
 # Exercises
 
 (TODO)
