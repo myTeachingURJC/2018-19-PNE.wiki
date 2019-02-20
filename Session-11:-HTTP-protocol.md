@@ -20,6 +20,7 @@
 * [Creating our first http server](#creating-our-first-http-server)
   * [Reading the browser's request message](#reading-the-browsers-request-message)
   * [Sending a simple response message](#sending-a-simple-response-message)
+  * [Response with HTML contents](#response-with-html-contents)
 * [Authors](#authors)
 * [Credits](#credits)
 * [License](#license)
