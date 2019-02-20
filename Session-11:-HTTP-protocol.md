@@ -9,6 +9,7 @@
 
 * [Introduction to the HTTP protocol](#introduction-to-the-http-protocol)
   * [Requesting a web page](#requesting-a-web-page)
+    * [Step 1: Connection establishment](#step-1-connection-establishment)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
