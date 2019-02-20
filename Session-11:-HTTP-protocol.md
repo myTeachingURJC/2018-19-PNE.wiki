@@ -186,6 +186,9 @@ Upgrade-Insecure-Requests: 1
 Cache-Control: max-age=0
 ```
 
+## Sending a simple response message
+
+
 (TODO)
 
 # Authors
