@@ -422,6 +422,35 @@ Now we will see a **different page** in the browser:
 
 # HTML
 
+[HTML](https://en.wikipedia.org/wiki/HTML) is a special language used for defining the structure and the contents of the web pages. It consist of text inside tags. There is always an opening tag and a closing tag. This is the HTML code for the green server we used in the previous example ([green-server.html](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/download/green-server.html))
+
+```html
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>Green server</title>
+  </head>
+  <body style="background-color: lightgreen;">
+    <h1>GREEN SERVER</h1>
+    <p>I am the Green Server! :-)</p>
+  </body>
+</html>
+```
+
+* **HTML documents** should always start with the special tag: <!DOCTYPE html>
+* The rest of the html code is inside the **<html>** and **</html>** tags
+* Every html document consist of two parts: the **head** and the **body**
+* The head contains information about the document for the brower
+* The actual content is located in the body
+* In this example there are two elementos inside the body:
+  * The heading: GREEN SERVER. It is a bigger text
+  * A paragraph: "I am the green server"
+* The background color of the elements in the body is set inside the **style attribute**
+* You can learn more about html following this [tutorials from the w3school](https://www.w3schools.com/html/)
+* You also can learn more HTML in this [notes that I prepared for the CSAAI subject](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-2:-HTML) (in spanish)
+
+
 Simple introduction
 
 # Exercises
