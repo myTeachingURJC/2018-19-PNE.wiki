@@ -7,12 +7,18 @@
 
 ## Contents
 
+* [Introduction to the HTTP protocol](#introduction-to-the-http-protocol)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
 * [License](#license)
 
 ## Introduction to the HTTP protocol
+
+* [HTTP protocol](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol) is the one used for communicating with a web server. It is the protocol used for the **web**
+* When you connect to an **URL**, like: https://www.urjc.es/, from a browser, you are using the **HTTP protocol**. The browser sends information to the server using HTTP messages, and the server response back with another HTTP message
+
+
 
 (TODO)
 
