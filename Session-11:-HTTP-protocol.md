@@ -8,6 +8,7 @@
 ## Contents
 
 * [Introduction to the HTTP protocol](#introduction-to-the-http-protocol)
+  * [Requesting a web page](#requesting-a-web-page)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
