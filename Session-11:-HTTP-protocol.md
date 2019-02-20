@@ -450,14 +450,10 @@ Now we will see a **different page** in the browser:
 * You can learn more about html following this [tutorials from the w3school](https://www.w3schools.com/html/)
 * You also can learn more HTML in this [notes that I prepared for the CSAAI subject](https://github.com/myTeachingURJC/2018-19-CSAAI/wiki/Sesi%C3%B3n-2:-HTML) (in spanish)
 
-# Exercises
+# Exercise 1
 
-(TODO)
-
-# Practica 4: webserver
-
-(TODO)
-
+* Modify the **green server** so that the HTML contents are read from the **index.html** file
+* Change the index.html to check that a new page is generated if this file is modified
 
 # Authors
 
