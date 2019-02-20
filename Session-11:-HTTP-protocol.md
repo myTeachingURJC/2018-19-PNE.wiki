@@ -13,6 +13,7 @@
     * [Step 2: The client sends a request message for a web page](#step-2-the-client-sends-a-request-message-for-a-web-page)
     * [Step 3: The server reads the page from the disk](#step-3-the-server-reads-the-page-from-the-disk)
     * [Step 4: the server sends a response message](#step-4-the-server-sends-a-response-message)
+    * [Step 5: The browser renders the page on the screen](#step-5-the-browser-renders-the-page-on-the-screen)
 * (TODO)
 * [Authors](#authors)
 * [Credits](#credits)
