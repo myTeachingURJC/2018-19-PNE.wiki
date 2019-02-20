@@ -25,7 +25,6 @@
   * If the user request the /pink resource, it should return the yellow.html file
   * If the user request a different resource than the previous, It should return the error.html file
 * The index.html page should contanin a link to the /blue and /pink URLs. The blue.html and pink.html should containg a "home link" to return to the index.html page
-
 * Tips:
   * This is the **HTML example code** for including a **link**:
 ```
