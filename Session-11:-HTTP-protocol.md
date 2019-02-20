@@ -52,6 +52,12 @@ The server receives the **request message** and reads the **html file** from the
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/client-server-sockets-web-3.svg?sanitize=true)
 
+### Step 4: The server sends a response message
+
+The server builds a **response message**, composed of different fields. The HTML contents are located in the end of the message
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s11-http/src/client-server-sockets-web-4.svg?sanitize=true)
+
 (TODO)
 
 # Authors
