@@ -329,7 +329,7 @@ The server is asking for the resource **/favicon.ico**. The [favicon](https://en
 
 ## Response with HTML contents
 
-Let's response with our first web page written in [HTML](https://en.wikipedia.org/wiki/HTML). We nothing nothing about HTML. It is the **language** used for the creating **web pages**,that describes the structure of the document
+Let's response with our first web page written in [HTML](https://en.wikipedia.org/wiki/HTML). We know nothing about HTML. It is the **language** used for the creating **web pages**,that describes the structure of the document
 
 In our server we are changing the contents. Instead of responding with a **string**, we will send a **message in HTML**. It is important to change the **Content-type** header from **text/plain** to **text/html** for indicating that we are sending HTML code instead of plain text
 
