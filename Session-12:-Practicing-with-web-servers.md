@@ -1,6 +1,6 @@
 * **Goals**: 
-  * Practicing with clients and servers
-  * Practicing with concepts introduced in previous sessions
+  * Practicing with web servers
+  * Practicing with HTML
 * **Duration**: 2h
 * **Date**: Week 5: Wednesday, Feb-27th-2019
 
