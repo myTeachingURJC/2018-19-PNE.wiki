@@ -439,8 +439,8 @@ Now we will see a **different page** in the browser:
 </html>
 ```
 
-* **HTML documents** should always start with the special tag: <!DOCTYPE html>
-* The rest of the html code is inside the **<html>** and **</html>** tags
+* **HTML documents** should always start with the special tag: \<!DOCTYPE html\>
+* The rest of the html code is inside the **\<html\>** and **\</html\>** tags
 * Every html document consist of two parts: the **head** and the **body**
 * The head contains information about the document for the brower
 * The actual content is located in the body
