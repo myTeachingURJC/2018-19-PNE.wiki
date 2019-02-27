@@ -113,6 +113,8 @@ Initially a server socket is created, bound to our IP and port and changed to th
 
 * **Execute** it from pycharm. It should work exactly the same as the previous example
 
+# Web Server 2: Implementing our own handler
+
 (TODO)
 
 # Exercise 1
