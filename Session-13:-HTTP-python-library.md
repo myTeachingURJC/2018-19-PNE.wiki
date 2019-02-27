@@ -262,6 +262,9 @@ print("Server Stopped")
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-06.png)
 
+## Webserver 2-3: Generating the response message
+
+
 (TODO)
 
 # Exercise 1
