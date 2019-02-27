@@ -9,6 +9,7 @@
 * [Introduction](#introduction)
 * [HTTP module web server](#http-module-web-server) 
   * [Exercise 1: Linked servers](#exercise-1-linked-servers)
+* [Server 1: Using the http.server handler](#server-1-using-the-httpserver-handler)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
