@@ -85,50 +85,35 @@ When all the servers are linked, we have created our own small **world wide web*
 
 This is our first version of the web server using the **http.server** module. [Here you can find all the documentation of the http.server module](https://docs.python.org/3/library/http.server.html#module-http.server)
 
+The **Handler** is the name given to a function that is called when a client is connected and need to be attended. In this example we are using the **Handler function** provided by the **http.server module**
 
-(TODO)
-
-# Servidor 1: Manejador de la biblioteca HTTP
-
-Empezaremos a hacer nuestro **servidor web con código en python**. En esta primera versión, usaremos el propio **manejador que incorpora la biblioteca HTTP**. Será un servidor igual que el que hemos probado en el ejercicio 1, pero escrito en python
-
-[Esta es la documentación del módulo http.server](https://docs.python.org/3/library/http.server.html#module-http.server), para hacer servidores
-
-## Ejercicio 3: server1.py
-
-En este ejercicio pondremos en marcha este código, con la idea de entender qué es lo que hace
-
-* **Estudiar el código**
+* Create a new python file called **webserver1.py** and type this code
 
 ```python
 import http.server
 import socketserver
 
-# -- Puerto donde lanzar el servidor
+# Define the Server's port
 PORT = 8000
 
-# -- Establecer como manejador el propio de la biblioteca http
-# -- Es el objeto que se invocará cuando haya peticiones web
+# -- Use the http.server Handler
 Handler = http.server.SimpleHTTPRequestHandler
 
-# Bucle principal. Esperar conexiones web y atenderlas
+# -- Open the socket server
 with socketserver.TCPServer(("", PORT), Handler) as httpd:
-    print("serving at port", PORT)
 
-    # Entrar en el bucle principal
-    # Las peticiones se atienden desde el manejador
+    print("Serving at PORT", PORT)
+
+    # -- Main loop: Attend the client. Whenever there is a new
+    # -- clint, the handler is called
     httpd.serve_forever()
 ```
-* Crear el fichero **server1.py**. Guardarlo en la carpeta **server_web** y lanzarlo:
 
-```bash
-python3 server1.py
-```
+Initially a server socket is created, bound to our IP and port and changed to the listen mode. Then, **serve_forever()** method is called. It makes the server waits until a client is connected. When it happens, the handler function is called. 
 
-* Abrir el navegador y probarlo. El funcionamiento es el mismo que el del ejercicio 1, pero con nuestro código python
+* **Execute** it from pycharm. It should work exactly the same as the previous example
 
 (TODO)
-
 
 # Exercise 1
 
