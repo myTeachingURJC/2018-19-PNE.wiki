@@ -178,6 +178,13 @@ Notice that we are **not processing** the client **requests**. And we are not ge
 
 We have also **improved** how the server is **stopped**: whenever the **control-c** is detected (or the server is stopped within pycharm) the **server_close()** method is called and a message is printed on the script. This should **fix** the problem with our previous servers: **Port already in use**
 
+* Type the code in the **webserver2-1.py** file and execute it
+* In the server you should see an error like this:
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-04.png)
+
+In our console there should appear the message: **GET received!** (many times, because as the browser is not getting any response from the server, it is sending the request message many times)
+
 (TODO)
 
 # Exercise 1
