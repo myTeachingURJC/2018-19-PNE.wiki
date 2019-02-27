@@ -2,7 +2,7 @@
   * Practicing with web servers
   * Practicing with http python module
 * **Duration**: 2h
-* **Date**: Week 6: Wednesday, March-6th-2019
+* **Date**: Week 7: Wednesday, March-6th-2019
 
 # Contents
 
