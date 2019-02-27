@@ -364,6 +364,10 @@ The servers are sometimes **hard to debug**. Maybe one of our server is not work
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-09.png)
 
+* **Clicking** on the first request will give you **more information** about the response and request messages interchanged:
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-10.png)
+
 (TODO)
 
 # Exercise 1
