@@ -2,7 +2,7 @@
   * Practicing with web servers
   * Practicing with HTML
 * **Duration**: 2h
-* **Date**: Week 5: Wednesday, Feb-27th-2019
+* **Date**: Week 6: Wednesday, Feb-27th-2019
 
 # Contents
 
