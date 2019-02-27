@@ -1,5 +1,6 @@
 * **Goals**:
-  * TODO
+  * Learn how to implemente web servers using the HTTP python module
+  * Debugging the HTTP protocol with the Browser developer's tools
 * **Duration**: 2h
 * **Date**: Week 7: Tuesday, March-6th-2019
 * This session consist of the teacher's **guidelines** for driving the Lecture, following the learn by doing approach
