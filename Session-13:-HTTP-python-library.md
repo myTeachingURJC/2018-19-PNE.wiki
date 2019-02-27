@@ -12,6 +12,7 @@
 * [Web Server 1: Using the http.server handler](#web-server-1-using-the-httpserver-handler)
 * [Web Server 2: Implementing our own handler](#web-server-2-implementing-our-own-handler)
   * [Webserver 2-1: Detecing GET requests](#webserver-2-1-detecting-get-requests)
+  * [Webserver 2-2: Getting information from the request message](#webserver-2-2-getting-information-from-the-request-message)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
@@ -188,6 +189,7 @@ In our console there should appear the message: **GET received!** (many times, b
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-05.png)
 
 ## Webserver 2-2: Getting information from the request message
+
 
 (TODO)
 
