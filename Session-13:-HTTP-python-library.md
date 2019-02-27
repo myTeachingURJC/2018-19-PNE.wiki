@@ -10,6 +10,7 @@
 * [HTTP module web server](#http-module-web-server) 
   * [Exercise 1: Linked servers](#exercise-1-linked-servers)
 * [Web Server 1: Using the http.server handler](#web-server-1-using-the-httpserver-handler)
+* [Web Server 2: Implementing our own handler](#web-server-2-implementing-our-own-handler)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
