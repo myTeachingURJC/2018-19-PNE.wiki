@@ -13,6 +13,7 @@
 * [Web Server 2: Implementing our own handler](#web-server-2-implementing-our-own-handler)
   * [Webserver 2-1: Detecing GET requests](#webserver-2-1-detecting-get-requests)
   * [Webserver 2-2: Getting information from the request message](#webserver-2-2-getting-information-from-the-request-message)
+  * [Webserver 2-3: Generating the response message](#webserver-2-3-generating-the-response-message)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
