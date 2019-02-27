@@ -24,4 +24,5 @@
 [S12: HTTP protocol-2](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-12:-Practicing-with-web-servers)  
 
 ### Week 7: Practice 5
-
+[S13: HTTP module](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-13:-HTTP-python-library)  
+[S14: HTTP module](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-14:-Practicing-with-web-servers-and-the-http-module)  
