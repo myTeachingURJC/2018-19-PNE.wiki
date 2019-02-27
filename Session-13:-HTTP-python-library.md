@@ -83,6 +83,7 @@ When all the servers are linked, we have created our own small **world wide web*
 
 # Web Server 1: Using the http.server handler
 
+This is our first version of the web server using the **http.server** module. [Here you can find all the documentation of the http.server module](https://docs.python.org/3/library/http.server.html#module-http.server)
 
 
 (TODO)
