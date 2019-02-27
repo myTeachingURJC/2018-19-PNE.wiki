@@ -42,7 +42,7 @@ The server is showing the **index.html** (that is our main web page). You should
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-02.gif)
 
-## Exercise 1: linked serveours
+## Exercise 1: linked servers
 
 * Modify the **index.html** file for adding your **name** and your **IP address** in the **H1 tag**
 * **Add two links** in your **main page**: one to the server's of the classmate located at your **right**, and another to the one located on your left, following this scheme:
