@@ -34,38 +34,16 @@ The **HTTP module** includes a fully working web server. Let's test it
 ```
 python -m http.server 8000
 ```
-* It will launch the **web server**. Go to the browser and open this page: **localhost:8000**. You should see something like this:
+* It will launch the **web server**. Go to the browser and open this page: **http://localhost:8000**. This other URLs are equivalent: **http://0.0.0.0:8000/**, http://your-IP:8000**. You should see something like this:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-01.png)
 
 The server is showing the **index.html** (that is our main web page). You should be able to **navigate** to the other pages, just **clicking on the links**
 
-
-
-
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-02.gif)
 
 (TODO)
 
-La biblioteca HTTP incluye un **ejemplo de servidor web**. Lo lanzaremos y lo configuraremos para servir páginas
-
-## Ejercicio 1: Lanzar servidor y ponerlo en marcha
-
-* Crear un directorio nuevo que se llame **server_web**
-* Copiar en él las páginas web que queremos servidor. Aquí hay tres de ejemplo: [green.html](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/Download/green.html), [blue.html](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/Download/blue.html), [pink.html](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/Download/pink.html)
-* Lanzar el servidor desde el directorio **server_web**:
-```bash
-$ python3 -m http.server 8000
-Serving HTTP on 0.0.0.0 port 8000 (http://0.0.0.0:8000/) ...
-```
-* Abrir el navegador y conectarse a la URL: **http://0.0.0.0:8000/** Sería equivalente usar **http://localhost:8000** así como nuestra dirección IP y el puerto 8000:  **http://10.1.144.74:8000**
-
-Nos aparecerá un listado con todos los ficheros disponibles en el directorio **server_web**:
-
-![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/pant-01.png)
-
-Si pinchamos por ejemplo en la página **pink.html**, nos aparecerá esto
-
-![](https://github.com/Obijuan/URJC-Gsyc-2018-Programacion-en-Entornos-de-Red/raw/master/wiki/L6/pant-02.png)
 
 # Exercise 1
 
