@@ -185,7 +185,7 @@ We have also **improved** how the server is **stopped**: whenever the **control-
 
 In our console there should appear the message: **GET received!** (many times, because as the browser is not getting any response from the server, it is sending the request message many times)
 
-(TODO)
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-05.png)
 
 # Exercise 1
 
