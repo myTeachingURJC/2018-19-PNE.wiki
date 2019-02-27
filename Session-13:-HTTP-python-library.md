@@ -74,6 +74,10 @@ You can use the following template for the **index.html** page
 </html>
 ```
 
+This page looks like this (you can change the background color if you want)
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-03.png)
+
 (TODO)
 
 
