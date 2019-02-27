@@ -187,6 +187,10 @@ In our console there should appear the message: **GET received!** (many times, b
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-05.png)
 
+## Webserver 2-2: Getting information from the request message
+
+(TODO)
+
 # Exercise 1
 
 (TODO)
