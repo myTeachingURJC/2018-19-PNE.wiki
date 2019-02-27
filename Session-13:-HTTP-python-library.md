@@ -78,6 +78,8 @@ This page looks like this (you can change the background color if you want)
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-03.png)
 
+When all the servers are linked, we have created our own small **world wide web**: html documents located in different machines and linked one to each other
+
 (TODO)
 
 
