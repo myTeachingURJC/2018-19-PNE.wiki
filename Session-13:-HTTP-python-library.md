@@ -136,8 +136,7 @@ PORT = 8002
 # It means that our class inheritates all his methods and properties
 class TestHandler(http.server.BaseHTTPRequestHandler):
 
-    @staticmethod
-    def do_GET():
+    def do_GET(self):
         """This method is called whenever the client invokes the GET method
         in the HTTP protocol request"""
 
