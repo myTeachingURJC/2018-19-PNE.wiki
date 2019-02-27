@@ -22,11 +22,14 @@ We will use a **top-down** approach: starting with the fully-working server prov
 
 The **HTTP module** includes a fully working web server. Let's test it
 
-* Create a new folder in your **2018-19-PNE-practices** project. Call it: **session-13**
-* Download these html example pages and store them into the session-13 folder:
+* **Create a new folder** in your **2018-19-PNE-practices** project. Call it: **session-13**
+* **Download** these **html example files** and store them into the **session-13** folder:
   * [index.html](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/examples/index.html)
+  * [green.html](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/examples/green.html)
+  * [blue.html](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/examples/blue.html)
+  * [pink.html](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/examples/pink.html)
 
-# Servidor web de la biblioteca HTTP
+(TODO)
 
 La biblioteca HTTP incluye un **ejemplo de servidor web**. Lo lanzaremos y lo configuraremos para servir páginas
 
