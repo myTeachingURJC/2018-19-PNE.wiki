@@ -29,6 +29,20 @@ The **HTTP module** includes a fully working web server. Let's test it
   * [green.html](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/examples/green.html)
   * [blue.html](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/examples/blue.html)
   * [pink.html](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/examples/pink.html)
+* Select the session-13 folder. Right-click on it and chose the **Open in terminal** entry
+* From that terminal **execute** the following command:
+```
+python -m http.server 8000
+```
+* It will launch the **web server**. Go to the browser and open this page: **localhost:8000**. You should see something like this:
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-01.png)
+
+The server is showing the **index.html** (that is our main web page). You should be able to **navigate** to the other pages, just **clicking on the links**
+
+
+
+
 
 (TODO)
 
