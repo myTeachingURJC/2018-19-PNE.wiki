@@ -81,7 +81,9 @@ This page looks like this (you can change the background color if you want)
 
 When all the servers are linked, we have created our own small **world wide web**: html documents located in different machines and linked one to each other
 
-# Server 1: Using the http.server handler
+# Web Server 1: Using the http.server handler
+
+
 
 (TODO)
 
