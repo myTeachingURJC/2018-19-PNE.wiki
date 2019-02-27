@@ -351,6 +351,8 @@ And this is what you get in the **pycharm** console:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-08.png)
 
+# Debugging the HTTP protocol
+
 (TODO)
 
 # Exercise 1
