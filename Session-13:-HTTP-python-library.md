@@ -258,6 +258,10 @@ print("")
 print("Server Stopped")
 ```
 
+* **Execute** the new web server and connects from the browser. Check your **console messages**:
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-06.png)
+
 (TODO)
 
 # Exercise 1
