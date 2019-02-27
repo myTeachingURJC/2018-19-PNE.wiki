@@ -8,6 +8,7 @@
 
 * [Introduction](#introduction)
 * [HTTP module web server](#http-module-web-server) 
+  * [Exercise 1: Linked servers](#exercise-1-linked-servers)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
