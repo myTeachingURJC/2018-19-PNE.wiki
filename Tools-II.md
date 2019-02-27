@@ -2,7 +2,7 @@
 
 * **Goals**: Learn how to use Github inside pycharm
 * **Time**: 2h
-* **Date**: Wednesday, Jan-2erd-2019
+* **Date**: Wednesday, Jan-2nd-2019
 
 # Contents
 
