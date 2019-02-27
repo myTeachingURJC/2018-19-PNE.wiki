@@ -368,11 +368,9 @@ The servers are sometimes **hard to debug**. Maybe one of our server is not work
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-10.png)
 
-(TODO)
+# Exercise 2
 
-# Exercise 1
-
-(TODO)
+Modify the previous server for send back the **index.html** file when the **/** resource is requested. It should send the **error.html** page (and the correspoding error code) if any other resource is requested
 
 # Authors
 
