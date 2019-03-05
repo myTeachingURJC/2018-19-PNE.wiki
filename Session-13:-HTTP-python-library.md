@@ -91,7 +91,7 @@ When all the servers are linked, we have created our own small **world wide web*
 
 This is our first version of the web server using the **http.server** module. [Here you can find all the documentation of the http.server module](https://docs.python.org/3/library/http.server.html#module-http.server)
 
-The **Handler** is the name given to an object that is called when a client is connected and need to be attended. In this example we are using the **Handler function** provided by the **http.server module**
+The **Handler** is the name given to an object that is called when a client is connected and need to be attended. In this example we are using the **Handler** provided by the **http.server module**
 
 * Create a new python file called **webserver1.py** and type this code
 
