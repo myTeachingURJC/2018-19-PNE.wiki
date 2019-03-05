@@ -42,7 +42,7 @@ The **HTTP module** includes a fully working web server. Let's test it
 ```
 python -m http.server 8000
 ```
-* It will launch the **web server**. Go to the browser and open this page: **http://localhost:8000**. This other URLs are equivalent: **http://0.0.0.0:8000/**, http://your-IP:8000**. You should see something like this:
+* It will launch the **web server**. Go to the browser and open this page: **http://localhost:8000**. This other URLs are equivalent: **http://0.0.0.0:8000/**, **http://your-IP:8000**. You should see something like this:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/http-mod-01.png)
 
