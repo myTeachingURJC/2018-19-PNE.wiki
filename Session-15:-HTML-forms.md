@@ -123,6 +123,8 @@ print("")
 print("Server Stopped")
 ```
 * **Write** the previous html page in the **form1.html** file, in the **session-15** folder
+* **Run** the server and try with the Browser
+
 
 
 TODO
