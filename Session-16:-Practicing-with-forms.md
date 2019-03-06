@@ -13,7 +13,7 @@
 # Practice 6
 
 * Place all the files in your **P6 Folder** in your **2018-19-PNE repo** in github
-* Design a Server for performing operations ona sequence: total length, finding the number of a base and the percentage of a base in the sequence (same operations than in practice 3)
+* Design a **Web Server** for performing operations on a **sequence**: total length, finding the number of a base and the percentage of a base in the sequence (same operations than in practice 3)
 * The server will send the **main page** whenever the / resource is requested
 * The **main page** consist of the following input elements:
   * **Text input**, for typing the sequence to be processed
