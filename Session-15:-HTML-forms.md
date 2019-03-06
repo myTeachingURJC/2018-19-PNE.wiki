@@ -184,9 +184,11 @@ There are many different type of **inputs elements** you can use in your **forms
 
 This is how the looks like in the **browser**:
 
-(Picture)
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s15-html-forms/form-05.png)
 
-(animation)
+In this **animated gif** you can see how the work:
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s15-html-forms/form-06.gif)
 
 
 TODO
