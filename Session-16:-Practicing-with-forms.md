@@ -18,7 +18,7 @@
 * The **main page** consist of the following input elements:
   * **Text input**, for typing the sequence to be processed
   * A **checkbutton** for the operation **len**. If it is check, the total length of the given sequence will be calculated in the response
-  * An **option element** that let you chose between the count or percentage operations
+  * An **option element** that let you chose between the **count** or **percentage** operations
   * **4 radio buttons** for choosing the base to use for the previous operation: A, C, T, G
   * A submit button
 * The response should be an html page with the result of the operations
