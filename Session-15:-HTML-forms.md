@@ -1,6 +1,6 @@
 * **Goals**:
   * Learn how to create simple forms in HTML
-  * Learn how to send information from the client to the server using both GET and POST methods
+  * Learn how to send information from the client to the server using the GET method
 * **Duration**: 2h
 * **Date**: Week 8: Tuesday, March-12th-2019
 * This session consist of the teacher's **guidelines** for driving the Lecture, following the learn by doing approach
@@ -8,6 +8,11 @@
 # Contents
 
 * [Introduction](#introduction)
+
+The **clients** can not only **request** resources from a web server, but also **submit data** to them. For sending information from the client to the server we use the **html forms**
+
+
+
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
