@@ -206,7 +206,9 @@ If the requested resource is different form **/** or **/echo**, the server will 
 
 ## Exercise 2: Echo server with check button
 
-TODO
+Modify the echo server for including a **check button**. When it is checked, the echo should be converted into **capital letters**
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s15-html-forms/form-08.gif)
 
 # Authors
 
