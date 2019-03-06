@@ -158,6 +158,13 @@ TODO
 
 TODO
 
+# Authors
+
+* [Boni García](https://github.com/bonigarcia)
+* [Juan González-Gómez](https://github.com/Obijuan) (Obijuan)
+
+![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/logos-urjc-gsyc-peloto-jderobot.png)
+
 # Credits
 
 * [Alvaro del Castillo](https://github.com/acs). He designed and created the original content of this subject. Thanks a lot :-)
