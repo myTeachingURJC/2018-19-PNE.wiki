@@ -10,7 +10,7 @@
 * [Introduction](#introduction)
 * [Our first form](#our-first-form)
 * [Happy web server](#happy-web-server)
-* [Type of inputs](#type-of-inputs-on-the-forms)
+* [Type of inputs](#type-of-inputs)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
