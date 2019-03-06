@@ -10,7 +10,7 @@
 * [Introduction](#introduction)
 * [Our first form](#our-first-form)
 * [Happy web server](#happy-web-server)
-* [Type of inputs on the forms](#type-of-inputs-on-the-forms)
+* [Type of inputs](#type-of-inputs-on-the-forms)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
@@ -144,7 +144,7 @@ The second one is for submitting the information from the client
 GET /eco?msg=abcdef HTTP/1.1
 ```
 
-# Type of inputs on the forms
+# Type of inputs
 
 There are many different type of **inputs elements** you can use in your **forms**. In this HTML example you can see some of them:
 
