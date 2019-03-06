@@ -190,9 +190,19 @@ In this **animated gif** you can see how the work:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s15-html-forms/form-06.gif)
 
-# Exercise 1: Echo Server
+# Exercises
 
+The only way of learning is practicing...
 
+## Exercise 1: Echo Server
+
+Develop an **Echo Server with forms**. When you ask the server for the main page (/ resource) it should return a form with a **text input** and a **submit button**. When a **text message** is sent to the echo server, it will generate a **response html page** that contains the **user message**. With a **link** in the bottom it should be possible to return to the main form. The message will be processed though the **echo action**
+
+If the requested resource is different form **/** or **/echo**, the server will return an **error page**, with a **link** in the bottom for returning to the form
+
+(Animation)
+
+## Exercise 2: Echo server with check button
 
 TODO
 
