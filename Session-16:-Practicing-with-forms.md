@@ -22,10 +22,10 @@
   * **4 radio buttons** for choosing the base to use for the previous operation: A, C, T, G
   * A submit button
 * The **response** should be an html page with the result of the operations
-  * If the sequence is NOT valid, an error message should be notified (and no operations are done)
-  * If the sequence is OK, the response html page should containg the following information:
+  * If the sequence is **NOT valid**, an **error message** should be notified (and no operations are done)
+  * If the sequence is **OK**, the response html page should contain the following information:
     * The Sequence given by the user
-    * The sequence len (only if the checkbutton len was checked)
+    * The sequence's length (only if the checkbutton len was checked)
     * The operation performed with the chosen base:
       * Ex: Operation percentage on the A base
     * The result of the operation
