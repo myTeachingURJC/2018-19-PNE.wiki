@@ -21,7 +21,7 @@
   * An **option element** that let you chose between the **count** or **percentage** operations
   * **4 radio buttons** for choosing the base to use for the previous operation: A, C, T, G
   * A submit button
-* The response should be an html page with the result of the operations
+* The **response** should be an html page with the result of the operations
   * If the sequence is NOT valid, an error message should be notified (and no operations are done)
   * If the sequence is OK, the response html page should containg the following information:
     * The Sequence given by the user
