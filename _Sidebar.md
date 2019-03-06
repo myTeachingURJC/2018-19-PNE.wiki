@@ -26,3 +26,7 @@
 ### Week 7: Practice 5
 [S13: HTTP module](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-13:-HTTP-python-library)  
 [S14: HTTP module](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-14:-Practicing-with-web-servers-and-the-http-module)  
+
+### Week 8: Practice 6
+[S15: HTML forms](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-15:-HTML-forms)  
+[S16: HTML forms](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-16:-Practicing-with-forms)  
