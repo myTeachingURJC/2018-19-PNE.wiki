@@ -9,6 +9,7 @@
 
 * [Introduction](#introduction)
 * [Our first form](#our-first-form)
+* [Happy web server](#happy-web-server)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
