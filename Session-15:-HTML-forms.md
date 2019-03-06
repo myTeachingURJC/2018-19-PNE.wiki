@@ -11,6 +11,7 @@
 * [Our first form](#our-first-form)
 * [Happy web server](#happy-web-server)
 * [Type of inputs](#type-of-inputs)
+* [Exercises](#exercises)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
