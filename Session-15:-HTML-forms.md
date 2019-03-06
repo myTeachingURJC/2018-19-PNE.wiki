@@ -44,6 +44,10 @@ If you **open** it in the **browser** you will see:
 
 We have created **two inputs**. Each input is define with the **\<input\> html tag**. With the **attribute type** we define how is the input. The first one is a **text input**. The second one is a button for **submitting** the information
 
+The text input has been named as **msg**. Also notice the **action attribute** on the **form tag**. Their value is "eco". This means that when the **submit button** is pressed, the client will emit a request message for the **/eco** resource
+
+(Picture)
+
 TODO
 
 # Exercise x
