@@ -146,11 +146,48 @@ GET /eco?msg=abcdef HTTP/1.1
 
 # Type of inputs
 
-There are many different type of **inputs elements** you can use in your **forms**. In this HTML example you can see some of them:
+There are many different type of **inputs elements** you can use in your **forms**. In this **HTML example** you can see some of them:
 
 ```html
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title>FORM 2</title>
+  </head>
+  <body>
+    <h3>Example of different input elements</h3>
 
+    <form action="myserver" method="get">
+      Text input  <input type="text" name="msg">
+      <br><br>
+      Check button:
+      <input type="checkbox" name="chk">
+      <br><br>
+      Radio buttons:
+      <input type="radio" name="base" value="A" checked> A
+      <input type="radio" name="base" value="C"> C
+      <input type="radio" name="base" value="T"> T
+      <input type="radio" name="base" value="G"> G
+      <br><br>
+      Options: <br>
+      Choose operation:
+      <select name="operation">
+        <option value="count">Count</option>
+        <option value="perc">Percentage</option>
+      </select>
+    </form>
+
+  </body>
+</html>
 ```
+
+This is how the looks like in the **browser**:
+
+(Picture)
+
+(animation)
+
 
 TODO
 
