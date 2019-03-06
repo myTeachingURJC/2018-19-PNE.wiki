@@ -13,7 +13,7 @@
 * [Type of inputs](#type-of-inputs)
 * [Exercises](#exercises)
   * [Exercise 1: Echo server](#exercise-1-echo-server)
-* TODO
+  * [Exercise 2](#exercise-2-echo-server-with-check-button)
 * [Authors](#authors)
 * [Credits](#credits)
 * [License](#license)
