@@ -122,6 +122,7 @@ with socketserver.TCPServer(("", PORT), Handler) as httpd:
 print("")
 print("Server Stopped")
 ```
+* **Write** the previous html page in the **form1.html** file, in the **session-15** folder
 
 
 TODO
