@@ -29,6 +29,8 @@
     * The operation performed with the chosen base:
       * Ex: Operation percentage on the A base
     * The result of the operation
+* Use the **resource /seq** for sending the information from the client to the server
+* If the client request a resource different than **/** or **/seq** it should return an **error web page**
 * You **must use** the **Seq** class
 
 
