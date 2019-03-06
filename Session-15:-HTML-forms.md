@@ -12,6 +12,7 @@
 * [Happy web server](#happy-web-server)
 * [Type of inputs](#type-of-inputs)
 * [Exercises](#exercises)
+  * [Exercise 1: Echo server](#exercise-1-echo-server)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
