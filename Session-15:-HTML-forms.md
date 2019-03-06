@@ -200,7 +200,7 @@ Develop an **Echo Server with forms**. When you ask the server for the main page
 
 If the requested resource is different form **/** or **/echo**, the server will return an **error page**, with a **link** in the bottom for returning to the form
 
-(Animation)
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s15-html-forms/form-07.gif)
 
 ## Exercise 2: Echo server with check button
 
