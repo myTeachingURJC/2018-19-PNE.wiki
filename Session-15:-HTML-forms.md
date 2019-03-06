@@ -42,6 +42,7 @@ If you **open** it in the **browser** you will see:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s15-html-forms/form-01.png)
 
+We have created **two inputs**. Each input is define with the **\<input\> html tag**. With the **attribute type** we define how is the input. The first one is a **text input**. The second one is a button for **submitting** the information
 
 TODO
 
