@@ -143,6 +143,14 @@ The second one is for submitting the information from the client
 GET /eco?msg=abcdef HTTP/1.1
 ```
 
+# Type of inputs on the forms
+
+There are many different type of **inputs elements** you can use in your **forms**. In this HTML example you can see some of them:
+
+```html
+
+```
+
 TODO
 
 # Exercise x
