@@ -178,6 +178,8 @@ There are many different type of **inputs elements** you can use in your **forms
         <option value="count">Count</option>
         <option value="perc">Percentage</option>
       </select>
+       <br>
+        <input type="submit"/>
     </form>
 
   </body>
