@@ -35,7 +35,7 @@
 (March-19th: JSON and clients with the http library)  
 
 ### Week 10: Practice 8
-(March-26th: API Resto)  
+(March-26th: API Rest)  
 
 ### Final project
 (April-2nd)  
