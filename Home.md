@@ -79,7 +79,7 @@
 * [Gema Benito Baz](https://github.com/gemabbaz)
 * [Adrian Espinosa Gomez](https://github.com/Adriespi) 
 * [Helena Sofia Yaben](https://github.com/helenyaben)
-* [Alejandro Ruiz Piñera](https://github.com/alexruizpinera) (empty repo)
+* [Alejandro Ruiz Piñera](https://github.com/alexruizpinera) (11th-March: Only 3 commits up to now)
 * [Jaime González Menocal](https://github.com/chuki50)
 * [Rafael Martinez Garcia](https://github.com/rafpaipa)
 * [Alba Castrillo Perote](https://github.com/albacastrillo)
