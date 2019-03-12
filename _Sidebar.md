@@ -30,3 +30,14 @@
 ### Week 8: Practice 6
 [S15: HTML forms](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-15:-HTML-forms)  
 [S16: HTML forms](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-16:-Practicing-with-forms)  
+
+### Week 9: Practice 7
+(March-19th: JSON and clients with the http library)  
+
+### Week 10: Practice 8
+(March-26th: API Resto)  
+
+### Final project
+(April-2nd)  
+
+
