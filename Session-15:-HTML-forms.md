@@ -20,7 +20,7 @@
 
 # Introduction
 
-The **clients** can not only **request** resources from a web server, but also **submit data** to them. For sending information from the client to the server we use the **html forms**
+The **clients** can **request** resources from a web server, but also **submit data** to them. For sending information from the client to the server we use the **html forms**
 
 # Our first form
 
