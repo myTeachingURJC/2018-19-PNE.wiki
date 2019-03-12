@@ -84,6 +84,7 @@
 * [Rafael Martinez Garcia](https://github.com/rafpaipa)
 * [Alba Castrillo Perote](https://github.com/albacastrillo)
 * [Emilio Pareja Flores](https://github.com/emiliopf17)
+* [Pablo Gómez de Salazar Méndez](https://github.com/pabsmendez) (github user Sent on March-11th)
 
 # Authors
 
