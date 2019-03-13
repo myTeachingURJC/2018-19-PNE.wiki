@@ -42,7 +42,7 @@ Let's save this information in the **person.json** file, and open it with the **
 
 Let's learn how to read that information from our python programs. We will use the **json python library**
 
-Our program will open the **person.json** and create the **person** variable with all the data. Then the information is printed on the console
+Our program will open the **person.json** and create the **person** variable with all the data. Then the information is **printed** on the **console**
 
 ```python
 import json
