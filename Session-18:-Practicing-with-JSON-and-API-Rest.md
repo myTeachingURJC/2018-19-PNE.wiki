@@ -1,6 +1,7 @@
 * **Goals**: 
   * Practicing with JSON and the API REST
   * Reading information from the [Ensembl project](http://www.ensembl.org/index.html)
+  * Face our first Challenge!
 * **Duration**: 2h
 * **Date**: Week 9: Wednesday, March-20th-2019
 
