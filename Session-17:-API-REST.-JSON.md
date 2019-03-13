@@ -13,6 +13,7 @@
   * [Example 3: Array of objects](#example-3-array-of-objects)
   * [Exercise 1](#exercise-1)
 * [API Rest](#api-rest)
+  * [Example 4: JSON server](#example-4--json-server)
 * TODO
 * [Exercises](#exercises)
 * [Authors](#authors)
