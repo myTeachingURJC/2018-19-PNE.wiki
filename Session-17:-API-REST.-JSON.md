@@ -415,7 +415,7 @@ for i, num in enumerate(phoneNumbers):
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/api-rest-04.png)
 
-Congrats! You've read your first remote json object!!
+Congrats! You've read your first **remote json object**!!
 
 # Exercises
 
