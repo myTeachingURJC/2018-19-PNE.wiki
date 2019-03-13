@@ -1,5 +1,7 @@
 * **Goals**:
-  * TODO
+  * Learning about JSON
+  * Learning about API REST
+  * Testing our first python program capable of getting remote objects
 * **Duration**: 2h
 * **Date**: Week 8: Tuesday, March-19th-2019
 * This session consist of the teacher's **guidelines** for driving the Lecture, following the learn by doing approach
