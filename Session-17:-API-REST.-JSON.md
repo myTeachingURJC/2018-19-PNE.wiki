@@ -412,7 +412,9 @@ for i, num in enumerate(phoneNumbers):
 
 **Run** the json server and **execute** the client. This is what should be obtained:
 
-TODO
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/api-rest-04.png)
+
+Congrats! You've read your first remote json object!!
 
 # Exercises
 
