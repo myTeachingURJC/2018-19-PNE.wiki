@@ -19,6 +19,12 @@ TODO
 
 # JSON Format
 
+The [JSON](https://en.wikipedia.org/wiki/JSON) format is a **standard** for managing **data** very easily. It allow us to define the **structure of our data**
+
+Imaging that we need to store information about people in our application: Firstname, lastname and ID. Initially we only have one person. We create an object in JSON, with the information of this person:
+
+
+
 TODO
 
 # Exercises
