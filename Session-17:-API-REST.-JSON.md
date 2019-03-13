@@ -336,9 +336,11 @@ print(data1)
 
 ```
 
-**Run** the previous server (json-server) and **execute** the client
+**Run** the previous server (json-server) and **execute** the client. In the client's console you should see something like this:
 
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/api-rest-02.png)
 
+**Change** the requested resource to **/listusers** and **execute** the client again. What you get now is:
 
 TODO
 
