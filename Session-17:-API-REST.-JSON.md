@@ -86,7 +86,7 @@ Let's change the **person.json** file for adding a new attribute called **phoneN
 ```
 The phone number 0 is "1111" and the phone number 1 is "2222". Let's change our program for printing the new information. The variable **phoneNumbers** contains the **list of phone numbers**. Using a **for loop** we read all the phone numbers and print them on the console
 
-```pythonn
+```python
 import json
 import termcolor
 
