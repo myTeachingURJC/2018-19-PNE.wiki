@@ -12,6 +12,7 @@
   * [Example 2: Arrays](#example-2-arrays)
   * [Example 3: Array of objects](#example-3-array-of-objects)
   * [Exercise 1](#exercise-1)
+* [API Rest](#api-rest)
 * TODO
 * [Exercises](#exercises)
 * [Authors](#authors)
