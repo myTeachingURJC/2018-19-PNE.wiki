@@ -69,6 +69,55 @@ print(person['age'])
 
 Congrats! You've read your first **JSON file** from python!
 
+## Example 2: Arrays
+
+The JSON format let us define **arrays** of elements, stored in order. The first element is 0, the second 1, and so on. The arrays are created using the **brackets []**
+
+Let's change the **person.json** file for adding a new attribute called **phoneNumber** that is an **array** of the phone numbers of that person:
+
+```json
+{
+    "Firstname": "Troll",
+    "Lastname": "Face",
+    "age": 20,
+    "phoneNumber": ["1111", "2222"]
+}
+```
+The phone number 0 is "1111" and the phone number 1 is "2222". Let's change our program for printing the new information. The variable **phoneNumbers** contains the **list of phone numbers**. Using a **for loop** we read all the phone numbers and print them on the console
+
+```pythonn
+import json
+import termcolor
+
+# -- Open the json file
+f = open("person.json", 'r')
+
+# Read the data from the file
+# Now person is a dictionary with all the information
+person = json.load(f)
+
+# Print the information in the object
+print()
+termcolor.cprint("Name: ", 'green', end="")
+print(person['Firstname'], person['Lastname'])
+
+termcolor.cprint("Age: ", 'green', end="")
+print(person['age'])
+
+# Get the phoneNumber list
+phoneNumbers = person['phoneNumber']
+
+# Print the number of elements int the list
+termcolor.cprint("Phone numbers: ", 'green', end='')
+print(len(phoneNumbers))
+
+# Print all the numbers
+for i, num in enumerate(phoneNumbers):
+    termcolor.cprint("  Phone {}:".format(i), 'blue', end='')
+    print(num)
+
+```
+
 TODO
 
 # Exercises
