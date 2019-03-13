@@ -25,7 +25,7 @@
 
 # Introduction
 
-TODO
+We are about to finish our main goal: being capable of building **python programs** for connecting to **remote computers** and getting information from them. We still need to know an important tool: the **JSON format**. We also need to know how to create clients capable of **reading remote JSON objects** 
 
 # JSON Format
 
