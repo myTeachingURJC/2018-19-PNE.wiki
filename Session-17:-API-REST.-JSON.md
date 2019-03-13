@@ -344,6 +344,13 @@ print(data1)
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/api-rest-03.png)
 
+## Reading the JSON object from the client
+
+Now we are ready for implementing a **client** that connects to the server through its **REST API**. It should read the **JSON data** and print it on the console. We will use as an example the previous server and print the list of users:
+
+```python
+```
+
 TODO
 
 # Exercises
