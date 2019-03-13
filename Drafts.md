@@ -6,3 +6,7 @@
 * Practice 7: JSON and clients with the http library
 * Practica 8: API rest
 
+* Ej. consulta para leer una secuencia:
+
+http://rest.ensembl.org/sequence/id/ENSG00000157764?content-type=application/json
+
