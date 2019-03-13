@@ -11,6 +11,7 @@
   * [Example 1: Reading the person's info from python](#example-1-reading-the-persons-info-from-python)
   * [Example 2: Arrays](#example-2-arrays)
   * [Example 3: Array of objects](#example-3-array-of-objects)
+  * [Exercise 1](#exercise-1)
 * TODO
 * [Exercises](#exercises)
 * [Authors](#authors)
