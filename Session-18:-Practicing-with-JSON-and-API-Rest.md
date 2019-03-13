@@ -21,12 +21,8 @@
   * Which base is the most popular in the FRAT1 gene? What is its percentage?
   * Calculate the percentage of all the bases in the FRAT1 gene
 * This is the complete **API Rest** from ensembl: [http://rest.ensembl.org/](http://rest.ensembl.org/)
-* 
-
-http://rest.ensembl.org/sequence/id/ENSG00000157764?content-type=application/json
-
-
-
+* The resource for getting a sequence is **sequence/id/**. Find it in the API rest and search for more information and examples
+* The ensemble project can return the information in many different formats. Remember: **WE ARE USING JSON!**
 
 # Authors
 
