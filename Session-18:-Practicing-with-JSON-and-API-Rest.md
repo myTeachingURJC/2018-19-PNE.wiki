@@ -1,5 +1,6 @@
 * **Goals**: 
-  * Practicing JSON and the API REST
+  * Practicing with JSON and the API REST
+  * Reading information from the [Ensembl project](http://www.ensembl.org/index.html)
 * **Duration**: 2h
 * **Date**: Week 9: Wednesday, March-20th-2019
 
@@ -12,26 +13,15 @@
 
 # Practice 7
 
-* Place all the files in your **P6 Folder** in your **2018-19-PNE repo** in github
-* Design a **Web Server** for performing operations on a **sequence**: total length, finding the number of a base and the percentage of a base in the sequence (same operations than in practice 3)
-* The server will send the **main page** whenever the / resource is requested
-* The **main page** consist of the following input elements:
-  * **Text input**, for typing the sequence to be processed
-  * A **checkbutton** for the operation **len**. If it is check, the total length of the given sequence will be calculated in the response
-  * An **option element** that let you chose between the **count** or **percentage** operations
-  * **4 radio buttons** for choosing the base to use for the previous operation: A, C, T, G
-  * A submit button
-* The **response** should be an html page with the result of the operations
-  * If the sequence is **NOT valid**, an **error message** should be notified (and no operations are done)
-  * If the sequence is **OK**, the response html page should contain the following information:
-    * The Sequence given by the user
-    * The sequence's length (only if the checkbutton len was checked)
-    * The operation performed with the chosen base:
-      * Ex: Operation percentage on the A base
-    * The result of the operation
-* Use the **resource /seq** for sending the information from the client to the server
-* If the client request a resource different than **/** or **/seq** it should return an **error web page**
-* You **must use** the **Seq** class
+* Place all the files in your **P7 Folder** in your **2018-19-PNE repo** in github
+* Review the [Ensemble database](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Sessions-3-and-4:-Practicing-with-the-tools#introduction-to-the-ensemble-web-database), from practice 0, to get familiar with it
+* **Challenge**: Build a **python client** that connects to the **ensemble database** (using its REST API) for getting the **FRAT1 gene**
+* This is the complete **API Rest** from ensembl: (http://rest.ensembl.org/)[http://rest.ensembl.org/]
+* 
+
+http://rest.ensembl.org/sequence/id/ENSG00000157764?content-type=application/json
+
+
 
 
 # Authors
