@@ -183,6 +183,14 @@ for i, num in enumerate(phoneNumbers):
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/json-04.png)
 
+### Exercise 1
+
+Modify the **person.json**. Add **two more people** (fake people) using the same attributes (Tip: You should create and array of people). Change the python program for printing the information of all the people. Initially it should print the **total number of people** in the database
+
+The **output** should be something like this:
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/json-05.png)
+
 
 TODO
 
