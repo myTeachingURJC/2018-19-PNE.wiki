@@ -301,6 +301,9 @@ When the **/listusers** resource is requested, the json file is sent to the brow
 
 ## HTTP.client python library
 
+The python **HTTP.client** library allow us to implement python clients **easily**.
+
+La biblioteca HTTP.client nos permite implementar clientes web de manera muy sencilla. Aquí hay un ejemplo de un cliente que realiza una petición de tipo GET, del recurso raiz: "/"
 TODO
 
 # Exercises
