@@ -22,7 +22,7 @@ TODO
 
 The [JSON](https://en.wikipedia.org/wiki/JSON) format is a **standard** for managing **data** very easily. It allow us to define the **structure of our data**
 
-Imaging that we need to **store information** about **people** in our application: Firstname, lastname and age. Initially we only have one person. We create an **object** in JSON, with the information of this person:
+Imagine that we need to **store information** about **people** in our application: Firstname, lastname and age. Initially we only have one person. We create an **object** in JSON, with the information of this person:
 
 ```json
 {
@@ -43,6 +43,24 @@ Let's learn how to read that information from our python programs. We will use t
 
 Our program will open the **person.json** and create the **person** variable with all the data. Then the information is printed on the console
 
+```python
+import json
+import termcolor
+
+# -- Open the json file
+f = open("person.json", 'r')
+
+# Read the data from the file
+# Now person is a dictionary with all the information
+person = json.load(f)
+
+# Print the information in the object
+print()
+termcolor.cprint("Name: ", 'green', end="")
+print(person['Firstname'], person['Lastname'])
+termcolor.cprint("Age: ", 'green', end="")
+print(person['age'])
+```
 
 
 TODO
