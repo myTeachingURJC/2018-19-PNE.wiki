@@ -21,8 +21,18 @@ TODO
 
 The [JSON](https://en.wikipedia.org/wiki/JSON) format is a **standard** for managing **data** very easily. It allow us to define the **structure of our data**
 
-Imaging that we need to store information about people in our application: Firstname, lastname and ID. Initially we only have one person. We create an object in JSON, with the information of this person:
+Imaging that we need to **store information** about **people** in our application: Firstname, lastname and age. Initially we only have one person. We create an **object** in JSON, with the information of this person:
 
+```json
+{
+    "Firstname": "Troll",
+    "Lastname": "Face",
+    "age": 20,
+    "phoneNumber": ["1111", "333"]
+}
+```
+
+We use the **curly brackets {}** to indicate it is an **object**
 
 
 TODO
