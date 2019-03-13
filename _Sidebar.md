@@ -32,7 +32,8 @@
 [S16: HTML forms](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-16:-Practicing-with-forms)  
 
 ### Week 9: Practice 7
-(March-19th: JSON and clients with the http library)  
+[S17: JSON and API REST](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-17:-API-REST.-JSON)  
+[S18: Practicing with JSON and API Rest](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-18:-Practicing-with-JSON-and-API-Rest)  
 
 ### Week 10: Practice 8
 (March-26th: API Rest)  
