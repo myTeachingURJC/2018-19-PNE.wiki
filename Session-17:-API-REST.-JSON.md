@@ -31,7 +31,10 @@ Imaging that we need to **store information** about **people** in our applicatio
 }
 ```
 
-We use the **curly brackets {}** to indicate that it is an **object**. Save this in the **person.json** file
+We use the **curly brackets {}** to indicate that it is an **object**
+Let's save this information in the **person.json** file, and open it with the browser. All the **fields** will shown in different colors
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/json-01.png)
 
 
 TODO
