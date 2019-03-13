@@ -14,6 +14,7 @@
   * [Exercise 1](#exercise-1)
 * [API Rest](#api-rest)
   * [Example 4: JSON server](#example-4--json-server)
+  * [HTTP.client python library](#httpclient-python-library)
 * TODO
 * [Exercises](#exercises)
 * [Authors](#authors)
