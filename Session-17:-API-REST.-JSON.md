@@ -342,6 +342,8 @@ print(data1)
 
 **Change** the requested resource to **/listusers** and **execute** the client again. What you get now is:
 
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/api-rest-03.png)
+
 TODO
 
 # Exercises
