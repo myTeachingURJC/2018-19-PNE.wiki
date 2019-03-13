@@ -27,12 +27,11 @@ Imaging that we need to **store information** about **people** in our applicatio
 {
     "Firstname": "Troll",
     "Lastname": "Face",
-    "age": 20,
-    "phoneNumber": ["1111", "333"]
+    "age": 20
 }
 ```
 
-We use the **curly brackets {}** to indicate it is an **object**
+We use the **curly brackets {}** to indicate that it is an **object**. Save this in the **person.json** file
 
 
 TODO
