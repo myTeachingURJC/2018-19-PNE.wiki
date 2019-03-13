@@ -67,7 +67,7 @@ print(person['age'])
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/json-02.png)
 
-Congrats! You've read your first JSON file!
+Congrats! You've read your first **JSON file** from python!
 
 TODO
 
