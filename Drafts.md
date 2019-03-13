@@ -23,4 +23,10 @@ http://rest.ensembl.org/sequence/id/ENSG00000157764?content-type=application/jso
   "id":"ENSG00000157764"
 }
 ```
+* practice 7:
+  * Client: local
+  * Json examples (simple)
+  * json server. It just returns a json file to the browser
+  * python client that ask for the same information
+  * Practice: Get the gnome from a ensemble and performs calculations
 
