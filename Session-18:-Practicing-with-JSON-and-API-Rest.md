@@ -25,6 +25,12 @@
 * The resource for getting a sequence is **sequence/id/**. Find it in the API rest and search for more information and examples
 * The ensemble project can return the information in many different formats. Remember: **WE ARE USING JSON!**
 
+## IMPORTANT!!
+
+**DON'T ASK QUESTIONS** after 5 seconds of reading the practice!! Read it again. Think. Search. You want to be an engineer! You have to learn how to find the answer for yourself!
+
+YES! Your are going to have many doubts! Welcome to the real world! 
+
 # Authors
 
 * [Boni García](https://github.com/bonigarcia)
