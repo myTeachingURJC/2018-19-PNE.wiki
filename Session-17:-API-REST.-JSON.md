@@ -195,7 +195,20 @@ The **output** should be something like this:
 
 # API Rest
 
+The **web** was initially created for humans: we can get html pages with images, information and so on. However, many web servers have another **interface** for the **applications** to connect and get data, using the **HTTP protocol**. A very extended interface is the **API Rest**. The clients (Apps) **request information** to the servers. The latter return that information as **json files**
 
+### Example 4:  JSON server
+
+Let's create a **server** with a special **entry point** called **/listusers**. When the client request that resource, the server will return a json file with all the users. For this example, our list will only have one user: the same that we used for the examples 1 to 3 (trollface)
+
+The **server** is exactly the same than the servers we have been programming so far, but when the /listuser is requested, instead of an html file, what will be returned is the **person.json**. It will be very important to set the **Content-Type** header to **application/json**
+
+When the **main page** is requested, the server will return the **index.html** file, with information about its API REST
+
+This is the server's **code**
+
+```python
+```
 
 TODO
 
