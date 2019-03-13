@@ -7,6 +7,7 @@
 # Contents
 
 * [Introduction](#introduction)
+* [JSON format](#json-format)
 * TODO
 * [Exercises](#exercises)
 * [Authors](#authors)
