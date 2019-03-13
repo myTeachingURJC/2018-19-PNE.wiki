@@ -15,7 +15,11 @@
 
 * Place all the files in your **P7 Folder** in your **2018-19-PNE repo** in github
 * Review the [Ensemble database](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Sessions-3-and-4:-Practicing-with-the-tools#introduction-to-the-ensemble-web-database), from practice 0, to get familiar with it
-* **Challenge**: Build a **python client** that connects to the **ensemble database** (using its REST API) for getting the **FRAT1 gene**
+* **Challenge**: Build a **python client** that connects to the **ensemble database** (using its REST API) for getting the **FRAT1 gene**. It should perform the following calcultions:
+  * How many bases are there in the FRAT1 gene?
+  * Howm many T bases are there in the FRAT1 gene?
+  * Which base is the most popular in the FRAT1 gene? What is its percentage?
+  * Calculate the percentage of all the bases in the FRAT1 gene
 * This is the complete **API Rest** from ensembl: (http://rest.ensembl.org/)[http://rest.ensembl.org/]
 * 
 
