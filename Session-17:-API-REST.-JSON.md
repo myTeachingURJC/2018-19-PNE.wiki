@@ -417,9 +417,9 @@ for i, num in enumerate(phoneNumbers):
 
 Congrats! You've read your first **remote json object**!!
 
-# Exercises
+## Exercise 2
 
-TODO
+Modify the server for returning the **json file** created on the **Exercise 1**, with the information of 3 people. Modify the client for printing the information of all the people received
 
 # Authors
 
