@@ -8,6 +8,7 @@
 
 * [Introduction](#introduction)
 * [JSON format](#json-format)
+  * [Example 1: Reading the person's info from python](#example-1-reading-the-persons-info-from-python)
 * TODO
 * [Exercises](#exercises)
 * [Authors](#authors)
