@@ -14,6 +14,7 @@ http://rest.ensembl.org/sequence/id/ENSG00000157764?content-type=application/jso
 
 * Ejemplo sencillo de JSON:
 
+```json
 {"query":"ENSG00000157764",
   "molecule":"dna",
   "version":13,
@@ -21,5 +22,5 @@ http://rest.ensembl.org/sequence/id/ENSG00000157764?content-type=application/jso
   "desc":"chromosome:GRCh38:7:140719327:140924928:-1",
   "id":"ENSG00000157764"
 }
-
+```
 
