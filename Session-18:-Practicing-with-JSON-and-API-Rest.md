@@ -20,7 +20,7 @@
   * Howm many T bases are there in the FRAT1 gene?
   * Which base is the most popular in the FRAT1 gene? What is its percentage?
   * Calculate the percentage of all the bases in the FRAT1 gene
-* This is the complete **API Rest** from ensembl: (http://rest.ensembl.org/)[http://rest.ensembl.org/]
+* This is the complete **API Rest** from ensembl: [http://rest.ensembl.org/](http://rest.ensembl.org/)
 * 
 
 http://rest.ensembl.org/sequence/id/ENSG00000157764?content-type=application/json
