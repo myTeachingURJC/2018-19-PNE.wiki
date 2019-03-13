@@ -118,6 +118,9 @@ for i, num in enumerate(phoneNumbers):
     print(num)
 
 ```
+**Run** the program. This is what is shown in the console
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/json-03.png)
 
 TODO
 
