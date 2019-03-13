@@ -8,5 +8,7 @@
 
 * Ej. consulta para leer una secuencia:
 
+Web donde ver más ejemplos: http://rest.ensembl.org/documentation/info/sequence_id
+
 http://rest.ensembl.org/sequence/id/ENSG00000157764?content-type=application/json
 
