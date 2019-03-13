@@ -15,6 +15,7 @@
 * [API Rest](#api-rest)
   * [Example 4: JSON server](#example-4--json-server)
   * [HTTP.client python library](#httpclient-python-library)
+  * [Reading the json object from the client](#reading-the-json-object-from-the-client)
 * TODO
 * [Exercises](#exercises)
 * [Authors](#authors)
