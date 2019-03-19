@@ -337,6 +337,25 @@ print(data1)
 
 ```
 
+This is the index.html file:
+
+```html
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>API REST</title>
+</head>
+<body>
+    <p>JSON Server. My API REST is: </p>
+    <ul>
+        <li>GET listusers</a></li>
+        <p>Get the list of all my users</p>
+        <a href="listusers">Test</a>
+    </ul>
+</body>
+</html>
+```
+
 **Run** the previous server (json-server) and **execute** the client. In the client's console you should see something like this:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s17-json/api-rest-02.png)
