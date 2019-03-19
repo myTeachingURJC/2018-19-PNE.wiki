@@ -190,7 +190,7 @@ for i, num in enumerate(phoneNumbers):
 
 ### Exercise 1
 
-Modify the **person.json**. Add **two more people** (fake people) using the same attributes (Tip: You should create and array of people). Change the python program for printing the information of all the people. Initially it should print the **total number of people** in the database
+Modify the **person.json** file. Add **two more people** (fake people) using the same attributes (Tip: You should create and array of people). Change the python program for printing the information of all the people. Initially it should print the **total number of people** in the database
 
 The **output** should be something like this:
 
@@ -204,7 +204,7 @@ The **web** was initially created for humans: we can get html pages with images,
 
 Let's create a **server** with a special **entry point** called **/listusers**. When the client request that resource, the server will return a json file with all the users. For this example, our list will only have one user: the same that we used for the examples 1 to 3 (trollface)
 
-The **server** is exactly the same than the servers we have been programming so far, but when the /listuser is requested, instead of an html file, what will be returned is the **person.json**. It will be very important to set the **Content-Type** header to **application/json**
+The **server** is exactly the same than the servers we have been programming so far, but when the /listuser is requested, instead of an html file, what will be returned is the **person.json** file. It will be very important to set the **Content-Type** header to **application/json**
 
 When the **main page** is requested, the server will return the **index.html** file, with information about its API REST
 
