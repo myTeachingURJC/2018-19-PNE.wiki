@@ -49,7 +49,7 @@ We use the **curly brackets {}** to indicate that it is an **object**. Let's sav
 
 Let's learn how to read that information from our python programs. We will use the **json python library**
 
-Our program will open the **person.json** and create the **person** variable with all the data. Then the information is **printed** on the **console**
+Our program will open the **person.json** file and create the **person** variable with all the data. Then the information is **printed** on the **console**
 
 ```python
 import json
@@ -62,7 +62,7 @@ f = open("person.json", 'r')
 # Now person is a dictionary with all the information
 person = json.load(f)
 
-# Print the information in the object
+# Print the information of the object
 print()
 termcolor.cprint("Name: ", 'green', end="")
 print(person['Firstname'], person['Lastname'])
