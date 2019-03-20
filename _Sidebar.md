@@ -36,7 +36,8 @@
 [S18: JSON and API REST](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-18:-Practicing-with-JSON-and-API-Rest)  
 
 ### Week 10: Practice 8
-(March-26th: API Rest)  
+
+[S19: API REST](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-19:-API-REST)  
 
 ### Final project
 (April-2nd)  
