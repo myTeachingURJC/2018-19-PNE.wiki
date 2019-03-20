@@ -264,9 +264,10 @@ Using the [Metaweather](https://www.metaweather.com/api/) server, write a python
 
 The program should first **find the woeid** of the city, and then accessing to the weather info. If the woeid is not know, the program you show an error message
 
+## Getting information from Github
+
 TODO
 
-* Github
 
 
 
