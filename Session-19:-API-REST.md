@@ -15,6 +15,18 @@
 
 # Introduction
 
+It is time to develop simple **python clients** for getting data from **servers** around the world. **We will learn by practicing**
+
+# Accessing to remote data: API REST
+
+For accessing to **remote data**, first we need to know **what servers are available**, and what is the **web interface** they provide
+
+## Finding public APIs
+
+Here you can find a **list of public APIs** for accessing the data: weather, animals, human gnome, drugs, github...
+
+[List of public web APIs](https://github.com/toddmotto/public-apis/blob/master/README.md)
+
 TODO
 
 
