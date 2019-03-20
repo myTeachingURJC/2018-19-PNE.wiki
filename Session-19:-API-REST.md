@@ -74,11 +74,20 @@ Let's **open** this URL in the browser: [RandomCat](https://aws.random.cat/meow)
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s19-api-rest/api-rest-01.png)
 
-We analyze it and write down all the required information for accessing to it:
+We **analyze** it and write down all the required information for accessing to it:
 
 * **Protocol**: HTTPS. We can see it in the URL
 * **Host name**: aws.random.cat. Also from the URL
 * **HTTP method**: We do not know. Let's check the **headers**:
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s19-api-rest/api-rest-02.png)
+
+Now we can see more information:
+
+* **HTTP method**: GET. This is what the header **Access-Control-Allow-Methods** say
+* **DATA FORMAT: JSON. We have checked in on the Content-Type header: **application/json**
+* **Endpoint**: /meow
+* **Parameters**: none
 
 (image)
 
