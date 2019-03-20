@@ -54,7 +54,7 @@ For accessing to the **services/data** provided by the server, we should read it
 
 * **The parameters**: Some endpoints require parameters. Some parameters are **optional**, others **mandatory**. Parameters can be given in two places:
   * **As part of the endpoint name**: For example, for accessing to the user repos in github, the endpoint is like this:  **/users/:user/repo**. In this example, **:user** is the parameter and should be changed for the real username
-  * **As a external parameter**: This parameters are located after the **?** symbol, in the end of the endpoint. The syntax is: "parameter=value". Different parameters are separated by the **&** or **+** symbols. For example: /sequence/id/ENSG00000157764?content-type=application/json
+  * **As an external parameter**: This parameters are located after the **?** symbol, in the end of the endpoint. The syntax is: "parameter=value". Different parameters are separated by the **&** or **+** symbols. For example: /sequence/id/ENSG00000157764?content-type=application/json
 
 # Practicing
 
