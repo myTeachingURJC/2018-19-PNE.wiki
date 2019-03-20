@@ -167,6 +167,9 @@ https://api.icndb.com
 
 TODO
 
+* Weather
+* Github
+
 
 
 # Authors
