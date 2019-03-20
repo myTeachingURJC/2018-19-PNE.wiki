@@ -144,7 +144,10 @@ print("Cat image: ", cat['file'])
 
 ```
 
-(image)
+**Run** the program. This is what you should get (with a differnt URL)
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s19-api-rest/api-rest-03.png)
+
 
 TODO
 
