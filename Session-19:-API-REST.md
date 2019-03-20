@@ -169,7 +169,13 @@ In this **animation** you can see how the program works
 
 ## Playing with the weather
 
-There are many **servers** that let us to get information about the **weather**. One of them is [Metaweather](https://www.metaweather.com/api/)
+There are many **servers** that let us getting information about the **weather**. One of them is [Metaweather](https://www.metaweather.com/api/)
+
+The **Endpoint** /api/location/:woeid/ is used for retrieving the data. The **input parameter** is the [woeid](https://en.wikipedia.org/wiki/WOEID) identifier
+
+For example, the Madrid WOEID is 766273. Let's test it first in the brower, accessing to the following URL: [https://www.metaweather.com/api/location/766273/](https://www.metaweather.com/api/location/766273/)
+
+
 
 
 
