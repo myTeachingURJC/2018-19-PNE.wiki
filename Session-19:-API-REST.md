@@ -173,7 +173,7 @@ There are many **servers** that let us getting information about the **weather**
 
 The **Endpoint** /api/location/:woeid/ is used for retrieving the data. The **input parameter** is the [woeid](https://en.wikipedia.org/wiki/WOEID) identifier
 
-For example, the Madrid WOEID is 766273. Let's test it first in the browser, accessing to the following URL: [https://www.metaweather.com/api/location/766273/](https://www.metaweather.com/api/location/766273/)
+For example, the **Madrid** WOEID is 766273. Let's test it first in the browser, accessing to the following URL: [https://www.metaweather.com/api/location/766273/](https://www.metaweather.com/api/location/766273/)
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s19-api-rest/api-rest-05.png)
 
@@ -243,12 +243,17 @@ print("Place: {}".format(place))
 print("Time: {}".format(time))
 print("Weather description: {}".format(description))
 print("Current temp: {} degrees".format(temp))
-
 ```
 
 **Run the program**. You should get something like this:
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s19-api-rest/api-rest-06.png)
+
+Using the **endpoint /api/location/search/** with the **argument query** it is possible to find the **woeid** of some cities (Not all the cities are available. Try with the capitals)
+
+Let's find the woeid of Rome. This is the URL used: [https://www.metaweather.com/api/location/search/?query=rome](https://www.metaweather.com/api/location/search/?query=rome). We get this **information** in the browser:
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s19-api-rest/api-rest-07.png)
 
 TODO
 
