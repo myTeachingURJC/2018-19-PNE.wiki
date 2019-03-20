@@ -13,6 +13,7 @@
   * [Accessing the services](#accessing-the-services)
 * [Practicing](#practicing)
   * [RandomCat](#randomcat)
+  * [Exercise 1: Chuck Norris](#exercise-1-chuck-norris)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
