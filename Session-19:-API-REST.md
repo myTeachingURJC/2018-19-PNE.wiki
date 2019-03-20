@@ -334,7 +334,7 @@ print("Name: {}".format(name))
 print("Repos: {}".format(nrepos))
 print("Bio: \n{}".format(bio))
 ```
-**Run the program**. This is what you will seen on the console:
+**Run the program**. This is what you will seen on the **console**:
 
 
 
