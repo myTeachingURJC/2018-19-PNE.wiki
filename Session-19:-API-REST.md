@@ -17,6 +17,7 @@
   * [Playing with the weather](#playing-with-the-weather)
     * [Exercise 2: What's the weather like i the capitals of the world?](#exercise-2-whats-the-weather-like-in-the-capitals-of-the-world)
   * [Getting information from github](#getting-information-from-github)
+    * [Exercise 3: Informtion about a github user](#exercise-3-information-about-a-github-user)
 * [Authors](#authors)
 * [Credits](#credits)
 * [License](#license)
