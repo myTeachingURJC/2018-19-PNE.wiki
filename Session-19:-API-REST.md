@@ -255,6 +255,14 @@ Let's find the woeid of Rome. This is the URL used: [https://www.metaweather.com
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s19-api-rest/api-rest-07.png)
 
+With the woeid we can get the information about the weather in Rome
+
+### Exercise 2: What's the weather like in the capitals of the world?
+
+Using the [Metaweather](https://www.metaweather.com/api/) server, write a python program that ask the user for a capital and print on the console the information about the current time, the temperature and the sunset in that city
+
+The program should first **find the woeid** of the city, and then accessing to the weather info. If the woeid is not know, the program you show an error message
+
 TODO
 
 * Github
