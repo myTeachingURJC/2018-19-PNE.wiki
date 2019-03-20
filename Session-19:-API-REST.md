@@ -37,6 +37,7 @@ On the left we find the **link** to the **server** that provides the **service**
 
 * **AUTH**: For using some APIs, authentication is required. Other APIs, like github, have some data available without authentication, and is required for another. The authentication can be: 
   * [OAuth](https://en.wikipedia.org/wiki/OAuth) 
+  * [API Key](https://en.wikipedia.org/wiki/Application_programming_interface_key)
 
 TODO
 
