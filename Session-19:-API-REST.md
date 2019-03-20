@@ -159,11 +159,13 @@ In this **animation** you can see how the program works
 
 ## Exercise 1: Chuck Norris
 
-https://api.icndb.com
+**Study** this API: [http://www.icndb.com/api/](http://www.icndb.com/api/) and **write** a python program that should do the following, each time you execute it:
 
-* Total number of jokes in the database
-* printing the categories
-* Printing one random joke
+* **Print** on the **console** the following information:
+  * The **number** of total **jokes** about **Chuck Norris** avaiable at the database
+  * The number and names of the different **categories**
+  * A random joke :-)
+
 
 TODO
 
