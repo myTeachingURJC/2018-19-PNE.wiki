@@ -166,10 +166,10 @@ In this **animation** you can see how the program works
   * The number and names of the different **categories**
   * A random joke :-)
 
+## Playing with weather
 
 TODO
 
-* Weather
 * Github
 
 
