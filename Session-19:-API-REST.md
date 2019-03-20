@@ -144,10 +144,13 @@ print("Cat image: ", cat['file'])
 
 ```
 
-**Run** the program. This is what you should get (with a differnt URL)
+**Run** the program. This is what you should get (with a different URL)
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s19-api-rest/api-rest-03.png)
 
+If you **click** on the URL, the image will be opened in the **browser**
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s19-api-rest/api-rest-04.png)
 
 TODO
 
