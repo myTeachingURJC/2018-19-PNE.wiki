@@ -15,6 +15,7 @@
   * [RandomCat](#randomcat)
   * [Exercise 1: Chuck Norris](#exercise-1-chuck-norris)
   * [Playing with the weather](#playing-with-the-weather)
+    * [Exercise 2: What's the weather like i the capitals of the world?](#exercise-2-whats-the-weather-like-in-the-capitals-of-the-world)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
