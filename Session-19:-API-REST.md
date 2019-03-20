@@ -246,6 +246,10 @@ print("Current temp: {} degrees".format(temp))
 
 ```
 
+**Run the program**. You should get something like this:
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s19-api-rest/api-rest-06.png)
+
 TODO
 
 * Github
