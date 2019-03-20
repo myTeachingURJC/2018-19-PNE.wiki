@@ -39,6 +39,12 @@ On the left we find the **link** to the **server** that provides the **service**
   * [OAuth](https://en.wikipedia.org/wiki/OAuth) 
   * [API Key](https://en.wikipedia.org/wiki/Application_programming_interface_key)
 
+## Accessing the services provided
+
+For accessing to the **services/data** provided by the server, we should read its **API documentation** carefully. Every server defines its own names and parameters. It is important to understand the terminology:
+
+* **Hostname**: We need to know the **hostname** of the server we want to access. This name should **NOT** include **http://** or a **slash** in the end. This is an example of a correct hostname: aws.random.cat
+
 TODO
 
 
