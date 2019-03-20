@@ -31,6 +31,10 @@ Here you can find a **list of public APIs** for accessing the data: weather, ani
 
 **Let's have a look!**
 
+On the left we find the **link** to the **server** that provides the **service**. On the right we find some information on the type of access to the server:
+
+* **HTTPS**: Some services are provided through the HTTP protocol, that we already know, but others use the [HTTPS](https://en.wikipedia.org/wiki/HTTPS). It is similar to HTTP, but the information is **encrypted**, so its more secure. We should know if the service is provided by **HTTP** or **HTTPS** in order to program our clients 
+
 TODO
 
 
