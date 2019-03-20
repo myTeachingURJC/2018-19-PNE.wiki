@@ -272,6 +272,7 @@ The **github API** is available here:  [https://developer.github.com/v3/](https:
 
 You can find information about a **github user** with the **endpoint /users/:username**. This is an **example** of use: (https://api.github.com/users/Obijuan)[https://api.github.com/users/Obijuan] 
 
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s19-api-rest/api-rest-08.png)
 (image)
 
 This is an **example** of a client that get some information about a **github user**:
@@ -332,8 +333,9 @@ print("User: {}".format(login))
 print("Name: {}".format(name))
 print("Repos: {}".format(nrepos))
 print("Bio: \n{}".format(bio))
-
 ```
+**Run the program**. This is what you will seen on the console:
+
 
 
 
