@@ -10,6 +10,7 @@
 * [Introduction](#introduction)
 * [Accessing to remote data: API REST](#accessing-to-remote-data-api-rest)
   * [Finding public APIs](#finding-public-apis)
+  * [Accessing the services](#accessing-the-services)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
