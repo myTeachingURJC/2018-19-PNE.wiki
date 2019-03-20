@@ -169,6 +169,10 @@ In this **animation** you can see how the program works
 
 ## Playing with the weather
 
+There are many **servers** that let us to get information about the **weather**. One of them is [Metaweather](https://www.metaweather.com/api/)
+
+
+
 TODO
 
 * Github
