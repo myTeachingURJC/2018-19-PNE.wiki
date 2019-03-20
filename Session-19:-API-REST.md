@@ -35,6 +35,9 @@ On the left we find the **link** to the **server** that provides the **service**
 
 * **HTTPS**: Some services are provided through the HTTP protocol, that we already know, but others use the [HTTPS](https://en.wikipedia.org/wiki/HTTPS). It is similar to HTTP, but the information is **encrypted**, so its more secure. We should know if the service is provided by **HTTP** or **HTTPS** in order to program our clients 
 
+* **AUTH**: For using some APIs, authentication is required. Other APIs, like github, have some data available without authentication, and is required for another. The authentication can be: 
+  * [OAuth](https://en.wikipedia.org/wiki/OAuth) 
+
 TODO
 
 
