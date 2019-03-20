@@ -14,6 +14,7 @@
 * [Practicing](#practicing)
   * [RandomCat](#randomcat)
   * [Exercise 1: Chuck Norris](#exercise-1-chuck-norris)
+  * [Playing with the weather](#playing-with-the-weather)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
