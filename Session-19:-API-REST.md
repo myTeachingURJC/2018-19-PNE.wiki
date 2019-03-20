@@ -77,6 +77,7 @@ Let's **open** this URL in the browser: [RandomCat](https://aws.random.cat/meow)
 We analyze it and write down all the required information for accessing to it:
 
 * **Protocol**: HTTPS. We can see it in the URL
+* **Host name**: aws.random.cat. Also from the URL
 
 TODO
 
