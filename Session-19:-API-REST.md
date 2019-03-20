@@ -336,13 +336,15 @@ print("Bio: \n{}".format(bio))
 ```
 **Run the program**. This is what you will seen on the **console**:
 
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s19-api-rest/api-rest-09.png)
 
+### Exercise 3: Information about a github user
 
+Create a **python program** that ask the user for a **github username** and print on the console the following information about that username:
 
-TODO
-
-
-
+* Real name
+* The list with the names of all the repos the user has
+* The total number of commits to the 2018-19-PNE-repo
 
 # Authors
 
