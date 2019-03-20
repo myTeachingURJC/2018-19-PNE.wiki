@@ -68,6 +68,15 @@ Practicing is everything in the programer's world. So, Let's practice!
 
 We all know that the fast development of Internet was due to the **cats**. It is a fact! :-) If we have a look at the public APIs we will find some of them related to cats. Let's chose this one: [RandomCat](https://aws.random.cat). This is a services that returns the **URL** of a **random cat image**. So, everytime we invoke the service, we will receive a different URL (that correspond to a different image)
 
+The service provided by the RandomCat server is so simple, that **there is not have any documentation**. So, let's try to **figure out** the information by ourselves. Before programming anything, it is important to **test the API** with the **Browser**, to check if we understand it correctly. Then we can proceed to program the client
+
+Let's **open** this URL in the browser: [RandomCat](https://aws.random.cat/meow)
+
+![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s19-api-rest/api-rest-01.png)
+
+We analyze it and write down all the required information for accessing to it:
+
+* **Protocol**: HTTPS. We can see it in the URL
 
 TODO
 
