@@ -89,6 +89,13 @@ Now we can see more information:
 * **Endpoint**: /meow
 * **Parameters**: none
 
+**Analyzing the JSON file**, we see that it represents an **object**, which has the **file property**. The **value** of this property is the URL where the image is located
+
+Now that we have collected all the informatio, we can proceed to **program the client**. It will **connect** to the server, get the **URL** and **print** it on the **console**
+
+```python
+```
+
 (image)
 
 TODO
