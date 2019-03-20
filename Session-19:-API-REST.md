@@ -39,7 +39,7 @@ On the left we find the **link** to the **server** that provides the **service**
   * [OAuth](https://en.wikipedia.org/wiki/OAuth) 
   * [API Key](https://en.wikipedia.org/wiki/Application_programming_interface_key)
 
-## Accessing the services provided
+## Accessing the services
 
 For accessing to the **services/data** provided by the server, we should read its **API documentation** carefully. Every server defines its own names and parameters. It is important to understand the terminology:
 
