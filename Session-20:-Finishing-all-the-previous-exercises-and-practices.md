@@ -9,6 +9,8 @@
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s19-api-rest/gandalf.gif)
 
+Just finish all the pending exercises. Next week we will start with the final project
+
 # Authors
 
 * [Boni García](https://github.com/bonigarcia)
