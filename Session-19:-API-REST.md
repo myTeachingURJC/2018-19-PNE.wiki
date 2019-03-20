@@ -156,6 +156,14 @@ In this **animation** you can see how the program works
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s19-api-rest/api-rest-05.gif)
 
+## Exercise 1: Chuck Norris
+
+https://api.icndb.com
+
+* Total number of jokes in the database
+* printing the categories
+* Printing one random joke
+
 TODO
 
 
