@@ -30,3 +30,9 @@ http://rest.ensembl.org/sequence/id/ENSG00000157764?content-type=application/jso
   * python client that ask for the same information
   * Practice: Get the gnome from a ensemble and performs calculations
 
+
+## List of public APIs
+
+* https://github.com/toddmotto/public-apis/blob/master/README.md
+
+
