@@ -78,6 +78,9 @@ We analyze it and write down all the required information for accessing to it:
 
 * **Protocol**: HTTPS. We can see it in the URL
 * **Host name**: aws.random.cat. Also from the URL
+* **HTTP method**: We do not know. Let's check the **headers**:
+
+(image)
 
 TODO
 
