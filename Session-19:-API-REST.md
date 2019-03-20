@@ -12,7 +12,7 @@
   * [Finding public APIs](#finding-public-apis)
   * [Accessing the services](#accessing-the-services)
 * [Practicing](#practicing)
-  * [Randomcat](#randomcat)
+  * [RandomCat](#randomat)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
@@ -64,7 +64,7 @@ For accessing to the **services/data** provided by the server, we should read it
 
 Practicing is everything in the programer's world. So, Let's practice!
 
-## Randomcat
+## RandomCat
 
 We all know that the fast development of Internet was due to the **cats**. It is a fact! :-) If we have a look at the public APIs we will find some of them related to cats. Let's chose this one: [RandomCat](https://aws.random.cat). This is a services that returns the **URL** of a **random cat image**. So, everytime we invoke the service, we will receive a different URL (that correspond to a different image)
 
