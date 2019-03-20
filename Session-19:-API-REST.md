@@ -12,6 +12,7 @@
   * [Finding public APIs](#finding-public-apis)
   * [Accessing the services](#accessing-the-services)
 * [Practicing](#practicing)
+  * [Randomcat](#randomcat)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
