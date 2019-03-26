@@ -89,7 +89,7 @@ We **analyze** it and write down all the required information for accessing to i
 Now we can see **more information**:
 
 * **HTTP method**: GET. This is what the header **Access-Control-Allow-Methods** say
-* **DATA FORMAT: JSON. We have checked in on the Content-Type header: **application/json**
+* **DATA FORMAT**: JSON. We have checked in on the Content-Type header: **application/json**
 * **Endpoint**: /meow
 * **Parameters**: none
 
