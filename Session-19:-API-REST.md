@@ -54,7 +54,7 @@ For accessing to the **services/data** provided by the server, we should read it
 
 * **HTTP method**: We should know the method used for the request: **GET** or **POST**
 
-* **Heathers**: Some services require the client to send information on the request heathers
+* **Headers**: Some services require the client to send information on the request heathers
 
 * **The endpoints**: This is the name given to the resources provided by the server. For example: "/meow", or "/users"
 
