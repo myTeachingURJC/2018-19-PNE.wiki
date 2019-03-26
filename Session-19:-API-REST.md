@@ -271,7 +271,7 @@ You can also access to the information stored in **Github**. You will need **aut
 
 The **github API** is available here:  [https://developer.github.com/v3/](https://developer.github.com/v3/)
 
-You can find information about a **github user** with the **endpoint /users/:username**. This is an **example** of use: (https://api.github.com/users/Obijuan)[https://api.github.com/users/Obijuan] 
+You can find information about a **github user** with the **endpoint /users/:username**. This is an **example** of use: [https://api.github.com/users/Obijuan](https://api.github.com/users/Obijuan) 
 
 ![](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s19-api-rest/api-rest-08.png)
 
