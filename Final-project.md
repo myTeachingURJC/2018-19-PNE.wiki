@@ -14,7 +14,9 @@
 
 Let's practice all the concepts we have learnt so far by doing a final project. You should develop a **python application** for getting information about the human and other vertebrates **genome**
 
-The application **user interface** is a **web page** with **forms** for querying the genome database
+The application **user interface** is a **web page** with **forms** for querying the genome database. We will use the database from the [ensembl project](http://www.ensembl.org/index.html). The API REST can be found in this link: [Ensembl REST API Endpoints](http://rest.ensembl.org/)
+
+It is **important** that you **spend time** understanding this **API** and all the information available before you begin to code. There are many details and definitions involved that are necessary for a complete understanding of all the services provided by your application
 
 # Authors
 
