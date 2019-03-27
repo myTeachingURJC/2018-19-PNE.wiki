@@ -5,6 +5,7 @@
 ## Contents
 
 * [Introduction](#introduction)
+* [Project structure](#project-structure)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
