@@ -55,7 +55,27 @@ http://rest.ensembl.org/info/assembly/homo_sapiens?content-type=application/json
 
 Aparece el carotipo y las regiones top-level
 
+### Información sobre las regiones toplevel:
 
+Muestra la información sobre el cromosoma 22:
+
+http://rest.ensembl.org/info/assembly/human/22?content-type=application/json
+
+```json
+{
+  "length": 50818468,
+  "assembly_name": "GRCh38",
+  "assembly_exception_type": "REF",
+  "is_chromosome": 1,
+  "is_circular": 0,
+  "coordinate_system": "chromosome"
+}
+```
+
+La única información útil es su longitud
+
+### Especies:
+* Humanos: homo_sapiens/human
 
 
 
