@@ -1,4 +1,4 @@
-# Final project: Browsing human and vertebrates gnome
+# Final project: Browsing human and vertebrates genome
 
 * **Date**: Week 11: Tuesday, April-2th-2019
 * **Deadline**: On **may the 6th**, at 23:59h, a script will connect to github and download all your final projects. Changes made after that date will not be evaluated
