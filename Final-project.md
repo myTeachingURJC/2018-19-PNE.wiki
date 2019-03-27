@@ -53,6 +53,8 @@ Your application is a **web server** that should provided some **services** usin
 | /chromosomeLength | specie, chromo | Return the Length of the chromosome named "chromo" of the given specie |
 | /         | none | **Main endpoint**. The server should return an HTML page with the forms for accessing to all the previous services |
 
+If other endpoint different than the previous is introduce, the server should response with an **HTML** error page
+
 #### Examples
 
 These are examples of use of the previous endpoints
@@ -83,8 +85,14 @@ Some endpoints are implemented directly using the REST API from ensamble but for
 * http://localhost:8000/geneCalc?gene=FRAT1
 * http://localhost:8000/geneList?chromo=1&stat=0&end=30000
 
+### Advance level
 
-TODO
+* **Maximum score**: 10 points
+* **Requirements**: You should have finished the Medium level (with an score equal or greater than 7)
+
+Convert the previous user API into a **REST API**. If the parameter **json=1** is included, the server will create a json object with the requested data and send it to the client. When the json parameter is not present, the server response with the previous HTML pages (It should behaves the same as in the basic and medium levels).
+
+In order to test the server, you should create a **client** that makes request to the server, process the received json file and print the information on the console
 
 # Authors
 
