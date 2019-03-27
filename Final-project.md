@@ -10,7 +10,6 @@
 * [Application API](#application-api)
   * [Basic level](#basic-level)
     * [Examples](#examples)
-   
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
