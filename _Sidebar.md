@@ -41,7 +41,5 @@
 [S20: API REST](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Session-20:-Finishing-all-the-previous-exercises-and-practices)
 
 ### Final project
-(April-2nd)  
-(Deadline: may-6th)  
 
-
+[S21: Final project specification]  
