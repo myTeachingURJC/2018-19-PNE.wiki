@@ -81,6 +81,8 @@ La única información útil es su longitud
 ### Especies:
 * Humanos: homo_sapiens/human
 * Mosca fruta: Fruitfly
+* Chicken
+* Mouse
 
 Listado de todas las especies:
 
