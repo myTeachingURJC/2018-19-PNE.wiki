@@ -31,7 +31,7 @@ It is **important** that you **spend time** understanding this **API** and all t
 
 Your application is a **web server** that should provided the following **services** using the **HTTP protocol**. The response should be an **HTML page** with the required information
 
-|  Entry point  |  Parameters | Description | Examples |
+|  Entry point  |  Parameters | Description | Example  |
 |---------------|-------------|-------------|----------|
 |  /listSpecies | limit (optional) | List the names of all the species available in the database. The limit parameter (optional) indicates the maximum number of species to show. If it is not specified, all the species will be listed | localhost:8000/listSpecies?limit=10 |
 
