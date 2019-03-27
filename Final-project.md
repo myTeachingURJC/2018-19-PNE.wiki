@@ -39,7 +39,7 @@ Your application is a **web server** that should provided the following **servic
 | /geneSeq | gene | Return the sequence of a given **human gene** |
 | /geneInfo | gene | Return information about a **human gene**: start, end, Length, id and Chromose |
 | /geneCal  | gene | Performs some calculations on the given human gene and returns the total length and the percentage of all its bases |
-| /geneList | chromo, start, end | Return the names of the genes located in the chromosome "chromo" in from the start to end positions |
+| /geneList | chromo, start, end | Return the names of the genes located in the chromosome "chromo" from the start to end positions |
 
 ### Examples of using the API
 
