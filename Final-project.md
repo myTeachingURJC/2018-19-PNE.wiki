@@ -36,7 +36,8 @@ Your application is a **web server** that should provided the following **servic
 |  /listSpecies | limit (optional) | List the names of all the species available in the database. The limit parameter (optional) indicates the maximum number of species to show. If it is not specified, all the species will be listed | 
 |  /karyotype   | specie (mandatory) | Return information about the [karyotype](https://en.wikipedia.org/wiki/Karyotype) of a specie: The name (usually a number) of all the chromosomes |
 | /chromosomeLength | specie, chromo | Return the Length of the chromosome named "chromo" of the given specie |
-| /geneSeq | gene | Return the sequence of a given gene |
+| /geneSeq | gene | Return the sequence of a given **human gene** |
+| /geneInfo | gene | Return information about a **human gene**: start, end, Length, id and Chromose |
 
 ### Examples of using the API
 
@@ -45,6 +46,7 @@ Your application is a **web server** that should provided the following **servic
 * http://localhost:8000/karyotype?specie=mouse
 * http://localhost:8000/chromosomeLength?specie=mouse&chromo=18
 * http://localhost:8000/geneSeq?gene=FRAT1
+* http://localhost:8000/geneInfo?gene=FRAT1
 
 
 TODO
