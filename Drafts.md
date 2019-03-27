@@ -53,6 +53,10 @@ El Carotipo es el patrón cromosómico de una especie. En los humanos está form
 
 http://rest.ensembl.org/info/assembly/homo_sapiens?content-type=application/json
 
+Info del cromosoma de la mosca de la fruta:
+
+http://rest.ensembl.org/info/assembly/Fruitfly?content-type=application/json
+
 Aparece el carotipo y las regiones top-level
 
 ### Información sobre las regiones toplevel:
@@ -76,6 +80,11 @@ La única información útil es su longitud
 
 ### Especies:
 * Humanos: homo_sapiens/human
+* Mosca fruta: Fruitfly
+
+Listado de todas las especies:
+
+http://rest.ensembl.org/info/species?content-type=application/json
 
 
 
