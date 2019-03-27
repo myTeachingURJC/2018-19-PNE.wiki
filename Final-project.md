@@ -38,8 +38,8 @@ Your application is a **web server** that should provided some **services** usin
 
 ### Basic LEVEL
 
-* **Maximum score**: 6 pointshub
-* **Requirements**: You should have finished all the practices (P0 - P7) and have more than 4 weeks of activity on git
+* **Maximum score**: 6 points
+* **Requirements**: You should have finished all the practices (P0 - P7) and have more than 6 weeks of activity on github
 
 |  Endpoint  |  Parameters | Description |
 |---------------|-------------|-------------|
@@ -47,15 +47,7 @@ Your application is a **web server** that should provided some **services** usin
 |  /karyotype   | specie (mandatory) | Return information about the [karyotype](https://en.wikipedia.org/wiki/Karyotype) of a specie: The name (usually a number) of all the chromosomes |
 | /chromosomeLength | specie, chromo | Return the Length of the chromosome named "chromo" of the given specie |
 
-
-|  Endpoint  |  Parameters | Description |
-| /geneSeq | gene | Return the sequence of a given **human gene** |
-| /geneInfo | gene | Return information about a **human gene**: start, end, Length, id and Chromose |
-| /geneCal  | gene | Performs some calculations on the given human gene and returns the total length and the percentage of all its bases |
-| /geneList | chromo, start, end | Return the names of the genes located in the chromosome "chromo" from the start to end positions |
-| /         | none | **Main endpoint**. The server should return an HTML page with the forms for accessing to all the previous services |
-
-### Examples
+#### Examples
 
 These are examples of use of the previous endpoints
 
@@ -63,6 +55,19 @@ These are examples of use of the previous endpoints
 * http://localhost:8000/listSpecies
 * http://localhost:8000/karyotype?specie=mouse
 * http://localhost:8000/chromosomeLength?specie=mouse&chromo=18
+
+### Medium level
+
+|  Endpoint     |  Parameters | Description |
+|---------------|-------------|-------------|
+| /geneSeq | gene | Return the sequence of a given **human gene** |
+| /geneInfo | gene | Return information about a **human gene**: start, end, Length, id and Chromose |
+| /geneCal  | gene | Performs some calculations on the given human gene and returns the total length and the percentage of all its bases |
+| /geneList | chromo, start, end | Return the names of the genes located in the chromosome "chromo" from the start to end positions |
+| /         | none | **Main endpoint**. The server should return an HTML page with the forms for accessing to all the previous services |
+
+#### Examples
+
 * http://localhost:8000/geneSeq?gene=FRAT1
 * http://localhost:8000/geneInfo?gene=FRAT1
 * http://localhost:8000/geneCalc?gene=FRAT1
