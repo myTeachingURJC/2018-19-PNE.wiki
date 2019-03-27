@@ -36,6 +36,8 @@ It is **important** that you **spend time** understanding this **API** and all t
 
 The project is divided into three levels: **Basic**, **medium** and **advanced**. You decide were to stop. But, you can only access to the next level if the previous one is **working perfectly**
 
+**Important!** For every level you should include a **Test report**: a text file in which you show the endpoints tested, the argument passed and the response from the server. This is a document that demonstrate that your endpoints are working. Only the **endpoints** shown in this report will be evaluated
+
 ## Application API
 
 Your application is a **web server** that should provided some **services** using the **HTTP protocol**. The response should be an **HTML page** with the required information
@@ -63,10 +65,6 @@ These are examples of use of the previous endpoints
 * http://localhost:8000/listSpecies
 * http://localhost:8000/karyotype?specie=mouse
 * http://localhost:8000/chromosomeLength?specie=mouse&chromo=18
-
-#### Testing report
-
-TODO
 
 ### Medium level
 
