@@ -88,5 +88,10 @@ Listado de todas las especies:
 
 http://rest.ensembl.org/info/species?content-type=application/json
 
+### Obtención del id a partir del nombre:
+
+http://rest.ensembl.org/lookup/symbol/homo_sapiens/FRAT1?content-type=application/json
+
+
 
 
