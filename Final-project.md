@@ -102,7 +102,7 @@ In order to test the server, you should create a **client** that makes request t
 
 For preventing the common error: "Port already in use" you should add this line. This way, you do not have to change manually the port for testing the server
 
-```
+```python
 socketserver.TCPServer.allow_reuse_address = True
 ```
 
