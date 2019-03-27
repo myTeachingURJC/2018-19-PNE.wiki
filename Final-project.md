@@ -14,6 +14,7 @@
   * [Medium level](#medium-level)
     * [Examples](#examples-1)
   * [Advance level](#advance-level)
+  * [Aditional information](#aditional-information)
 * [Authors](#authors)
 * [Credits](#credits)
 * [License](#license)
