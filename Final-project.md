@@ -28,15 +28,27 @@ It is **important** that you **spend time** understanding this **API** and all t
 * Your application **filename** must be **server.py**. It must be listening on **port 8000**
 * You can include any other addition files you need
 
+## Project levels
+
+The project is divided into three levels: **Basic**, **medium** and **advanced**. You decide were to stop. But, you can only access to the next level if the previous one is working perfectly
+
 ## Application API
 
-Your application is a **web server** that should provided the following **services** using the **HTTP protocol**. The response should be an **HTML page** with the required information
+Your application is a **web server** that should provided some **services** using the **HTTP protocol**. The response should be an **HTML page** with the required information
+
+### Basic LEVEL
+
+* **Maximum score**: 6 pointshub
+* **Requirements**: You should have finished all the practices (P0 - P7) and have more than 4 weeks of activity on git
 
 |  Endpoint  |  Parameters | Description |
 |---------------|-------------|-------------|
 |  /listSpecies | limit (optional) | List the names of all the species available in the database. The limit parameter (optional) indicates the maximum number of species to show. If it is not specified, all the species will be listed | 
 |  /karyotype   | specie (mandatory) | Return information about the [karyotype](https://en.wikipedia.org/wiki/Karyotype) of a specie: The name (usually a number) of all the chromosomes |
 | /chromosomeLength | specie, chromo | Return the Length of the chromosome named "chromo" of the given specie |
+
+
+|  Endpoint  |  Parameters | Description |
 | /geneSeq | gene | Return the sequence of a given **human gene** |
 | /geneInfo | gene | Return information about a **human gene**: start, end, Length, id and Chromose |
 | /geneCal  | gene | Performs some calculations on the given human gene and returns the total length and the percentage of all its bases |
