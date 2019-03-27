@@ -31,7 +31,7 @@ It is **important** that you **spend time** understanding this **API** and all t
 
 ## Project levels
 
-The project is divided into three levels: **Basic**, **medium** and **advanced**. You decide were to stop. But, you can only access to the next level if the previous one is working perfectly
+The project is divided into three levels: **Basic**, **medium** and **advanced**. You decide were to stop. But, you can only access to the next level if the previous one is **working perfectly**
 
 ## Application API
 
