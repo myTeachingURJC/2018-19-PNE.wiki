@@ -40,6 +40,7 @@ Your application is a **web server** that should provided the following **servic
 | /geneInfo | gene | Return information about a **human gene**: start, end, Length, id and Chromose |
 | /geneCal  | gene | Performs some calculations on the given human gene and returns the total length and the percentage of all its bases |
 | /geneList | chromo, start, end | Return the names of the genes located in the chromosome "chromo" from the start to end positions |
+/ /         | none | **Main entry point**. The server should return an HTML page with the forms for accessing to all the previous services |
 
 ### Examples of using the API
 
