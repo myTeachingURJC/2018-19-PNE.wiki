@@ -92,6 +92,11 @@ http://rest.ensembl.org/info/species?content-type=application/json
 
 http://rest.ensembl.org/lookup/symbol/homo_sapiens/FRAT1?content-type=application/json
 
+### Obtener nombres de los genes que están en una región
+
+Por ejemplo, todos los genes que están en el cromosoma 1, desde el inicio hasta la posición 15000
+
+http://rest.ensembl.org/overlap/region/human/1:00000000-00014000?content-type=application/json;feature=gene
 
 
 
