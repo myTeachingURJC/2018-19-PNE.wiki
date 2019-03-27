@@ -6,6 +6,7 @@
 
 * [Introduction](#introduction)
 * [Project structure](#project-structure)
+* [Application API](#application-api)
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
