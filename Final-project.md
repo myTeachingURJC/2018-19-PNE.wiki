@@ -12,7 +12,7 @@
 
 # Introduction
 
-TODO
+Let's practice all the concepts we have learnt so far by doing a final project. You should develop a **python application** for getting information about the human and other vertebrates **genome**
 
 # Authors
 
