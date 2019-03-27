@@ -50,6 +50,7 @@ Your application is a **web server** that should provided some **services** usin
 |  /listSpecies | limit (optional) | List the names of all the species available in the database. The limit parameter (optional) indicates the maximum number of species to show. If it is not specified, all the species will be listed | 
 |  /karyotype   | specie (mandatory) | Return information about the [karyotype](https://en.wikipedia.org/wiki/Karyotype) of a specie: The name (usually a number) of all the chromosomes |
 | /chromosomeLength | specie, chromo | Return the Length of the chromosome named "chromo" of the given specie |
+| /         | none | **Main endpoint**. The server should return an HTML page with the forms for accessing to all the previous services |
 
 #### Examples
 
@@ -68,7 +69,7 @@ These are examples of use of the previous endpoints
 | /geneInfo | gene | Return information about a **human gene**: start, end, Length, id and Chromose |
 | /geneCal  | gene | Performs some calculations on the given human gene and returns the total length and the percentage of all its bases |
 | /geneList | chromo, start, end | Return the names of the genes located in the chromosome "chromo" from the start to end positions |
-| /         | none | **Main endpoint**. The server should return an HTML page with the forms for accessing to all the previous services |
+
 
 #### Examples
 
