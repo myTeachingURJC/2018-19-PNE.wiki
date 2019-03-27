@@ -44,6 +44,18 @@ http://rest.ensembl.org/sequence/id/ENSG00000157764?content-type=application/jso
 * Parámetro end recorta y te saca solo las primeras bases: [http://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=application/json;end=5](http://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=application/json;end=5)
 * La descripción del gen es: chromosome:GRCh38:10:97319267:97321915:1
 
+### Carotipo
+El Carotipo es el patrón cromosómico de una especie. En los humanos está formado por los cromosomas 1-22 y X
+
+### Información sobre los cromosomas de una especie
+
+* Para los humanos:
+
+http://rest.ensembl.org/info/assembly/homo_sapiens?content-type=application/json
+
+Aparece el carotipo y las regiones top-level
+
+
 
 
 
