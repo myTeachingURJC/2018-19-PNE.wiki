@@ -41,7 +41,8 @@ Your application is a **web server** that should provided some **services** usin
 ### Basic LEVEL
 
 * **Maximum score**: 6 points
-* **Requirements**: You should have finished all the practices (P0 - P7) and have more than 6 weeks of activity on github
+* **Requirements**: You should have finished all the practices (P0 - P7) and have more than **6 weeks** of activity on github
+
 
 |  Endpoint  |  Parameters | Description |
 |---------------|-------------|-------------|
