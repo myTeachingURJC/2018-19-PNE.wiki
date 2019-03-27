@@ -35,6 +35,7 @@ Your application is a **web server** that should provided the following **servic
 |---------------|-------------|-------------|----------|
 |  /listSpecies | limit (optional) | List the names of all the species available in the database. The limit parameter (optional) indicates the maximum number of species to show. If it is not specified, all the species will be listed | /listSpecies?limit=10 |
 |  /karyotype   | specie (mandatory) | Return information about the [karyotype](https://en.wikipedia.org/wiki/Karyotype) of a specie: The name (usually a number) of all the chromosomes |  /karyotype?specie=mouse |
+| /chromosomeLength | specie, chromo | Return the Length of the chromosome named "chromo" of the given specie | /chromosomeLength?specie=mouse&chromo=18 |
 
 TODO
 
