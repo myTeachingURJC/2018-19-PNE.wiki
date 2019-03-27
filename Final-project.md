@@ -8,7 +8,9 @@
 * [Project structure](#project-structure)
 * [Project levels](#project-levels)
 * [Application API](#application-api)
-  * [Examples](#examples)
+  * [Basic level](#basic-level)
+    * [Examples](#examples)
+   
 * TODO
 * [Authors](#authors)
 * [Credits](#credits)
