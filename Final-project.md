@@ -31,7 +31,7 @@ It is **important** that you **spend time** understanding this **API** and all t
 
 Your application is a **web server** that should provided the following **services** using the **HTTP protocol**. The response should be an **HTML page** with the required information
 
-|  Entry point  |  Parameters | Description |
+|  End point  |  Parameters | Description |
 |---------------|-------------|-------------|
 |  /listSpecies | limit (optional) | List the names of all the species available in the database. The limit parameter (optional) indicates the maximum number of species to show. If it is not specified, all the species will be listed | 
 |  /karyotype   | specie (mandatory) | Return information about the [karyotype](https://en.wikipedia.org/wiki/Karyotype) of a specie: The name (usually a number) of all the chromosomes |
@@ -44,7 +44,7 @@ Your application is a **web server** that should provided the following **servic
 
 ### Examples
 
-This are examples of valid entryPoints
+These are examples of use of the previous endpoints
 
 * http://localhost:8000/listSpecies?limit=10
 * http://localhost:8000/listSpecies
