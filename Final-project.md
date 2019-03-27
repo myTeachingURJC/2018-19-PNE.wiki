@@ -98,7 +98,7 @@ Convert the previous user API into a **REST API**. If the parameter **json=1** i
 
 In order to test the server, you should create a **client** that makes request to the server, process the received json file and print the information on the console
 
-### Aditional information
+## Aditional information
 
 For preventing the common error: "Port already in use" you should add this line. This way, you do not have to change manually the port for testing the server
 
