@@ -37,4 +37,8 @@ http://rest.ensembl.org/sequence/id/ENSG00000157764?content-type=application/jso
 
 ## Final project
 
+* Gen de referencia: [FRAT1](https://en.wikipedia.org/wiki/FRAT1)
+* id: ENSG00000165879
+* [http://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=application/json](http://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=application/json)
+
 
