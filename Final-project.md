@@ -38,6 +38,7 @@ Your application is a **web server** that should provided the following **servic
 | /chromosomeLength | specie, chromo | Return the Length of the chromosome named "chromo" of the given specie |
 | /geneSeq | gene | Return the sequence of a given **human gene** |
 | /geneInfo | gene | Return information about a **human gene**: start, end, Length, id and Chromose |
+| /geneCal  | gene | Performs some calculations on the given human gene and returns the total length and the percentage of all its bases |
 
 ### Examples of using the API
 
@@ -47,6 +48,7 @@ Your application is a **web server** that should provided the following **servic
 * http://localhost:8000/chromosomeLength?specie=mouse&chromo=18
 * http://localhost:8000/geneSeq?gene=FRAT1
 * http://localhost:8000/geneInfo?gene=FRAT1
+* http://localhost:8000/geneCalc?gene=FRAT1
 
 
 TODO
