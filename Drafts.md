@@ -98,5 +98,9 @@ Por ejemplo, todos los genes que están en el cromosoma 1, desde el inicio hasta
 
 http://rest.ensembl.org/overlap/region/human/1:00000000-00014000?content-type=application/json;feature=gene
 
+### Obtener la secuencia de una región:
+
+http://rest.ensembl.org/sequence/region/human/1:0010000..00100000:1?content-type=application/json
+
 
 
