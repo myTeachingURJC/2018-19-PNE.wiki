@@ -2,6 +2,10 @@
   * TODO
 * **Date**: Week 11: Tuesday, April-2th-2019
 
+# Final project: Browsing human and vertebrates gnome
+
+(TODO)
+
 # Contents
 
 * [Introduction](#introduction)
