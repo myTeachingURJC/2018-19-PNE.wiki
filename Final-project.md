@@ -2,8 +2,6 @@
 
 * **Date**: Week 11: Tuesday, April-2th-2019
 
-(TODO)
-
 ## Contents
 
 * [Introduction](#introduction)
