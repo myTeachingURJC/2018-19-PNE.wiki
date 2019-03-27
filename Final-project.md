@@ -64,6 +64,9 @@ These are examples of use of the previous endpoints
 
 ### Medium level
 
+* **Maximum score**: 8 points
+* **Requirements**: You should have finished the Basic level (with an score equal or greater than 5)
+
 |  Endpoint     |  Parameters | Description |
 |---------------|-------------|-------------|
 | /geneSeq | gene | Return the sequence of a given **human gene** |
@@ -71,6 +74,7 @@ These are examples of use of the previous endpoints
 | /geneCal  | gene | Performs some calculations on the given human gene and returns the total length and the percentage of all its bases |
 | /geneList | chromo, start, end | Return the names of the genes located in the chromosome "chromo" from the start to end positions |
 
+Some endpoints are implemented directly using the REST API from ensamble but for others is neccesary to perform some calculations on the data
 
 #### Examples
 
