@@ -39,6 +39,11 @@ http://rest.ensembl.org/sequence/id/ENSG00000157764?content-type=application/jso
 
 * Gen de referencia: [FRAT1](https://en.wikipedia.org/wiki/FRAT1)
 * id: ENSG00000165879
+* Cromosoma: 10
 * [http://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=application/json](http://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=application/json)
+* Parámetro end recorta y te saca solo las primeras bases: [http://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=application/json;end=5](http://rest.ensembl.org/sequence/id/ENSG00000165879?content-type=application/json;end=5)
+* La descripción del gen es: chromosome:GRCh38:10:97319267:97321915:1
+
+
 
 
