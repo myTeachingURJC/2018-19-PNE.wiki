@@ -64,6 +64,10 @@ These are examples of use of the previous endpoints
 * http://localhost:8000/karyotype?specie=mouse
 * http://localhost:8000/chromosomeLength?specie=mouse&chromo=18
 
+#### Testing report
+
+TODO
+
 ### Medium level
 
 * **Maximum score**: 8 points
