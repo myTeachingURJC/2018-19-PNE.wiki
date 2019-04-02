@@ -32,7 +32,7 @@ It is **important** that you **spend time** understanding this **API** and all t
 * The project will be developed in your **github** account
 * It should be stored in the **2018-19-PNE-Final-project** repository
 * Your application **filename** must be **server.py**. It must be listening on **port 8000**
-* You can include any other addition files you need
+* You can include any other additional files you need
 
 ## Project levels
 
