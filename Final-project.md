@@ -57,7 +57,7 @@ Your application is a **web server** that should provided some **services** usin
 | /chromosomeLength | specie, chromo | Return the Length of the chromosome named "chromo" of the given specie |
 | /         | none | **Main endpoint**. The server should return an HTML page with the forms for accessing to all the previous services |
 
-If other endpoint different than the previous is introduce, the server should response with an **HTML error page**
+If other endpoint different than the previous is introduced, the server should response with an **HTML error page**
 
 #### Examples
 
