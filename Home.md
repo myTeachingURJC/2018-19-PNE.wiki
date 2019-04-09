@@ -52,7 +52,7 @@
 * [Alba Gomez](https://github.com/albagomezz)
 * [Milei Solbes Kitagaki](https://github.com/msolbes)
 * [Irene Acevedo Gallego](https://github.com/ireneacevedo)
-* [Lucia Schmidt Santiago](https://github.com/schmidtlucia)
+* [Lucia Schmidt Santiago](https://github.com/schmidtlucia) (+1)
 * [Blanca Delgado Bonet](https://github.com/BlancaDelgado)
 * [Maria Eugenia Carrillo](https://github.com/marucg)
 * [Claudia Helena Pérez García](https://github.com/clauhp)
