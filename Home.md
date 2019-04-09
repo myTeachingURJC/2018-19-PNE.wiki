@@ -31,7 +31,7 @@
 * [Elena María Martinez Carrasco](https://github.com/elenamartinezc)
 * [Angele Carole Biloah Ntsama](https://github.com/angelecarole)
 * [Paula Garcia Ramos](https://github.com/paugarciar)    
-* [Dafne Lozano Paredes](https://github.com/dafnelp)
+* [Dafne Lozano Paredes](https://github.com/dafnelp) (+1)
 * [Marta Ojeda Velázquez](https://github.com/martaojeda) 
 * [Robert Inigo Kusina](https://github.com/RobertKusina) 
 * [Aldo Ojeda](https://github.com/Aldo512) 
