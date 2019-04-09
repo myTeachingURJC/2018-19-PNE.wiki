@@ -70,7 +70,7 @@
 * [Eduardo Martínez Mariño](https://github.com/edumarmar)
 * [Hugo Alcalde](https://github.com/hugoalcalde)(+1)
 * [Natalia Trigueros Alegre](https://github.com/nattrigueros) 
-* [Esther Enríquez Díaz](https://github.com/estherenrdi)
+* [Esther Enríquez Díaz](https://github.com/estherenrdi)(+1)
 * [Alberto Caballero Vinuesa](https://github.com/albertocv24)
 * [David Castro Pérez](https://github.com/Castro99)
 * [Ramón Sánchez Quijada](https://github.com/ramonsq)
