@@ -48,7 +48,7 @@
 * [Andrea Matamoros Alonso](https://github.com/amapy)
 * [Sara Valiente Jaén](https://github.com/saravalij)
 * [Alba Ruiz Vinuesa](https://github.com/albaruvi)
-* [Pablo Martínez](https://github.com/paabblo)
+* [Pablo Martínez](https://github.com/paabblo) (+1)
 * [Alba Gomez](https://github.com/albagomezz)
 * [Milei Solbes Kitagaki](https://github.com/msolbes)
 * [Irene Acevedo Gallego](https://github.com/ireneacevedo)
