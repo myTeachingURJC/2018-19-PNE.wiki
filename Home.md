@@ -43,7 +43,7 @@
 * [Paula Canora Rhodes](https://github.com/canorapaula)
 * [Claudia Ramos](https://github.com/claudiar00)
 * [Juan Basilio de la Torre Mosquera](https://github.com/baasi)
-* [Ana Guil](https://github.com/anaguil)
+* [Ana Guil](https://github.com/anaguil)(+1)
 * [Blanca Rodríguez González](https://github.com/brodgon)
 * [Andrea Matamoros Alonso](https://github.com/amapy)
 * [Sara Valiente Jaén](https://github.com/saravalij)
