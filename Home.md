@@ -46,7 +46,7 @@
 * [Ana Guil](https://github.com/anaguil)(+1)
 * [Blanca Rodríguez González](https://github.com/brodgon)
 * [Andrea Matamoros Alonso](https://github.com/amapy)
-* [Sara Valiente Jaén](https://github.com/saravalij)
+* [Sara Valiente Jaén](https://github.com/saravalij) (+1)
 * [Alba Ruiz Vinuesa](https://github.com/albaruvi)
 * [Pablo Martínez](https://github.com/paabblo) (+1)
 * [Alba Gomez](https://github.com/albagomezz)
