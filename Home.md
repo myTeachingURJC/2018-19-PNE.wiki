@@ -68,7 +68,7 @@
 * [Paula Penedo Denche](https://github.com/paulapenedo)
 * [Paola Paradas](https://github.com/paolaparadas29)
 * [Eduardo Martínez Mariño](https://github.com/edumarmar)
-* [Hugo Alcalde](https://github.com/hugoalcalde)
+* [Hugo Alcalde](https://github.com/hugoalcalde)(+1)
 * [Natalia Trigueros Alegre](https://github.com/nattrigueros) 
 * [Esther Enríquez Díaz](https://github.com/estherenrdi)
 * [Alberto Caballero Vinuesa](https://github.com/albertocv24)
