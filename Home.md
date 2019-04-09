@@ -75,7 +75,7 @@
 * [David Castro Pérez](https://github.com/Castro99)
 * [Ramón Sánchez Quijada](https://github.com/ramonsq)
 * [Marta Martín](https://github.com/martamartiin)
-* [Carlos Alcoba Nuñez](https://github.com/calcoba) (Good Caught! +)
+* [Carlos Alcoba Nuñez](https://github.com/calcoba) (Good Caught! +, +)
 * [Gema Benito Baz](https://github.com/gemabbaz)
 * [Adrian Espinosa Gomez](https://github.com/Adriespi) 
 * [Helena Sofia Yaben](https://github.com/helenyaben)
