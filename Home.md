@@ -36,7 +36,7 @@
 * [Robert Inigo Kusina](https://github.com/RobertKusina) 
 * [Aldo Ojeda](https://github.com/Aldo512) 
 * [Amanda Roman Roman](https://github.com/aromanroman) (Wrong repo name)
-* [Eloy Pérez Gómez](https://github.com/epgomez)
+* [Eloy Pérez Gómez](https://github.com/epgomez) (+1)
 * [Luis Enrique Peñalver Prieto](https://github.com/luisen4)
 * [Sejin Yi Yoo](https://github.com/sejinwls)
 * [Antonio Manuel Ramirez Marquez](https://github.com/RealARamirez)
