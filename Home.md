@@ -39,7 +39,7 @@
 * [Eloy Pérez Gómez](https://github.com/epgomez) (+1)
 * [Luis Enrique Peñalver Prieto](https://github.com/luisen4)
 * [Sejin Yi Yoo](https://github.com/sejinwls)
-* [Antonio Manuel Ramirez Marquez](https://github.com/RealARamirez)
+* [Antonio Manuel Ramirez Marquez](https://github.com/RealARamirez)(+1)
 * [Paula Canora Rhodes](https://github.com/canorapaula)
 * [Claudia Ramos](https://github.com/claudiar00)
 * [Juan Basilio de la Torre Mosquera](https://github.com/baasi)
