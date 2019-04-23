@@ -28,7 +28,7 @@
 
 * [Miriam Vicente Jiménez](https://github.com/miriamvj)
 * [Patricia Crecis Molina](https://github.com/pcrecis)
-* [Elena María Martinez Carrasco](https://github.com/elenamartinezc)
+* [Elena María Martinez Carrasco](https://github.com/elenamartinezc) (+1)
 * [Angele Carole Biloah Ntsama](https://github.com/angelecarole)
 * [Paula Garcia Ramos](https://github.com/paugarciar)    (+1) 
 * [Dafne Lozano Paredes](https://github.com/dafnelp) (+1)
