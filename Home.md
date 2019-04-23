@@ -60,7 +60,7 @@
 * [Verónica López González](https://github.com/veronicalg)
 * [Gabriela Gutiérrez-Colomer](https://github.com/gcolomer)
 * [Aurelio Muñoz Fernandez](https://github.com/Aurelio99)
-* [Estela Sánchez Carballo](https://github.com/estelasc)
+* [Estela Sánchez Carballo](https://github.com/estelasc) (+1)
 * [Ana López-Maroto González-Pueblas](https://github.com/anlmgp)
 * [Vega Vázquez Ardid](https://github.com/vegavazquez)
 * [Sergio Carreras Salinas](https://github.com/ssxrgio)
