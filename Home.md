@@ -54,7 +54,7 @@
 * [Irene Acevedo Gallego](https://github.com/ireneacevedo)
 * [Lucia Schmidt Santiago](https://github.com/schmidtlucia) (+1)
 * [Blanca Delgado Bonet](https://github.com/BlancaDelgado)
-* [Maria Eugenia Carrillo](https://github.com/marucg)
+* [Maria Eugenia Carrillo](https://github.com/marucg) (+1)
 * [Claudia Helena Pérez García](https://github.com/clauhp)
 * [Paula Arias Martínez](https://github.com/paularimart) (+1)
 * [Verónica López González](https://github.com/veronicalg)
