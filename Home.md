@@ -66,7 +66,7 @@
 * [Sergio Carreras Salinas](https://github.com/ssxrgio)
 * [Gloria del Rocío Delicado Correa](https://github.com/glorodeco)
 * [Paula Penedo Denche](https://github.com/paulapenedo)
-* [Paola Paradas](https://github.com/paolaparadas29)
+* [Paola Paradas](https://github.com/paolaparadas29) (+1)
 * [Eduardo Martínez Mariño](https://github.com/edumarmar)
 * [Hugo Alcalde](https://github.com/hugoalcalde)(+1)
 * [Natalia Trigueros Alegre](https://github.com/nattrigueros) 
