@@ -30,7 +30,7 @@
 * [Patricia Crecis Molina](https://github.com/pcrecis)
 * [Elena María Martinez Carrasco](https://github.com/elenamartinezc)
 * [Angele Carole Biloah Ntsama](https://github.com/angelecarole)
-* [Paula Garcia Ramos](https://github.com/paugarciar)    
+* [Paula Garcia Ramos](https://github.com/paugarciar)    (+1) 
 * [Dafne Lozano Paredes](https://github.com/dafnelp) (+1)
 * [Marta Ojeda Velázquez](https://github.com/martaojeda) 
 * [Robert Inigo Kusina](https://github.com/RobertKusina) 
