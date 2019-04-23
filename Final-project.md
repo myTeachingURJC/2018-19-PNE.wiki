@@ -77,7 +77,7 @@ These are examples of use of the previous endpoints
 |---------------|-------------|-------------|
 | /geneSeq | gene | Return the sequence of a given **human gene** |
 | /geneInfo | gene | Return information about a **human gene**: start, end, Length, id and Chromose |
-| /geneCal  | gene | Performs some calculations on the given human gene and returns the total length and the percentage of all its bases |
+| /geneCalc  | gene | Performs some calculations on the given human gene and returns the total length and the percentage of all its bases |
 | /geneList | chromo, start, end | Return the names of the genes located in the chromosome "chromo" from the start to end positions |
 
 Some endpoints are implemented directly using the REST API from ensamble but for others is neccesary to perform some calculations on the data
@@ -87,7 +87,7 @@ Some endpoints are implemented directly using the REST API from ensamble but for
 * http://localhost:8000/geneSeq?gene=FRAT1
 * http://localhost:8000/geneInfo?gene=FRAT1
 * http://localhost:8000/geneCalc?gene=FRAT1
-* http://localhost:8000/geneList?chromo=1&stat=0&end=30000
+* http://localhost:8000/geneList?chromo=1&start=0&end=30000
 
 ### Advance level
 
