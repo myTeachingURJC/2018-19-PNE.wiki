@@ -56,7 +56,7 @@
 * [Blanca Delgado Bonet](https://github.com/BlancaDelgado)
 * [Maria Eugenia Carrillo](https://github.com/marucg)
 * [Claudia Helena Pérez García](https://github.com/clauhp)
-* [Paula Arias Martínez](https://github.com/paularimart)
+* [Paula Arias Martínez](https://github.com/paularimart) (+1)
 * [Verónica López González](https://github.com/veronicalg)
 * [Gabriela Gutiérrez-Colomer](https://github.com/gcolomer)
 * [Aurelio Muñoz Fernandez](https://github.com/Aurelio99)
