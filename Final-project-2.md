@@ -1,4 +1,4 @@
-# Final project 2 Specifications
+# Final project 2: Specifications
 
 * **Title**: Browsing human and vertebrates genome
 * **Date**: June-11th-2019
