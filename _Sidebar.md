@@ -43,3 +43,7 @@
 ### Final project
 
 [S21: Final project specification](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Final-project)  
+
+### Final project 2
+
+[Final project2 specifications](https://github.com/myTeachingURJC/2018-19-PNE/wiki/Final-project-2)
