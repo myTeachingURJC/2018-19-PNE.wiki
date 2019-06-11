@@ -71,10 +71,10 @@ In the endpoints with more than 2 arguments, the character ";" should be used as
 
 These are examples of use of the previous endpoints
 
-* http://localhost:8000/listSpecies?limit=10
-* http://localhost:8000/listSpecies
-* http://localhost:8000/karyotype?specie=mouse
-* http://localhost:8000/chromosomeLength?specie=mouse;chromo=18
+* http://localhost:8080/listSpecies?limit=10
+* http://localhost:8080/listSpecies
+* http://localhost:8080/karyotype?specie=mouse
+* http://localhost:8080/chromosomeLength?specie=mouse;chromo=18
 
 ### Medium level
 
@@ -92,10 +92,10 @@ Some endpoints are implemented directly using the REST API from ensamble but for
 
 #### Examples
 
-* http://localhost:8000/geneSeq?gene=FRAT1
-* http://localhost:8000/geneInfo?gene=FRAT1
-* http://localhost:8000/geneCalc?gene=FRAT1
-* http://localhost:8000/geneList?chromo=1;start=0;end=30000
+* http://localhost:8080/geneSeq?gene=FRAT1
+* http://localhost:8080/geneInfo?gene=FRAT1
+* http://localhost:8080/geneCalc?gene=FRAT1
+* http://localhost:8080/geneList?chromo=1;start=0;end=30000
 
 ### Advance level
 
