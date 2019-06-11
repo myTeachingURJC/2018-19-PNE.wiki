@@ -2,7 +2,7 @@
 
 * **Title**: Browsing human and vertebrates genome
 * **Date**: June-11th-2019
-* **Deadline**: On **July the 1st**, at 23:59h, a script will connect to github and download all your final projects. Changes made after that date will not be evaluated
+* **Deadline**: On **July the 2nd**, at 23:59h, a script will connect to github and download all your final projects. Changes made after that date will not be evaluated
 * **IMPORTANT**: You **must follow** all the project specifications. **Read them carefully** (many times). If this specification is broken in your project, you **will not pass** this subject (no matter how small the failure is). If you **break** any specification, your **maximum score** will be **2.0**
 
 ## Contents
