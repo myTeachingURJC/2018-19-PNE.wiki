@@ -31,16 +31,16 @@ We will use a **top-down** approach: starting with the fully-working server prov
 
 The **HTTP module** includes a fully working web server. Let's test it
 
-* **Create a new folder** in your **2018-19-PNE-practices** project. Call it: **session-13**
-* **Download** these **html example files** and store them into the **session-13** folder:
+* **Create a new folder** in your **2019-2020-PNE-practices** project. Call it: **Session-14**
+* **Download** these **html example files** and store them into the **Session-14** folder:
   * [index.html](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/examples/index.html)
   * [green.html](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/examples/green.html)
   * [blue.html](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/examples/blue.html)
   * [pink.html](https://github.com/myTeachingURJC/2018-19-PNE/raw/master/wiki/s13-http-module/examples/pink.html)
-* Select the session-13 folder. Right-click on it and chose the **Open in terminal** entry
+* Select the Session-14 folder. Right-click on it and chose the **Open in terminal** entry
 * From that terminal **execute** the following command:
 ```
-python -m http.server 8000
+python -m http.server 8080
 ```
 * It will launch the **web server**. Go to the browser and open this page: **http://localhost:8000**. This other URLs are equivalent: **http://0.0.0.0:8000/**, **http://your-IP:8000**. You should see something like this:
 
